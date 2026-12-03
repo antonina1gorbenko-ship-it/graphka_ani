@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 360" fill="none">
+  <g stroke="#fff" stroke-opacity=".28" stroke-width="1.2">
+    <path d="M40 300 L150 210 L270 250 L390 130 L490 190"/>
+    <path d="M150 210 L210 90 L330 60 L390 130"/>
+    <path d="M210 90 L270 250 M330 60 L470 40 L490 190 M270 250 L360 330 L490 190"/>
+    <path d="M40 300 L120 340 L270 250 M120 340 L360 330"/>
+    <path d="M330 60 L270 250" stroke-dasharray="4 6"/>
+  </g>
+  <g fill="#fff" fill-opacity=".85">
+    <circle cx="150" cy="210" r="4"/><circle cx="270" cy="250" r="5"/><circle cx="390" cy="130" r="4"/>
+    <circle cx="210" cy="90" r="3.5"/><circle cx="330" cy="60" r="4.5"/><circle cx="490" cy="190" r="3.5"/>
+    <circle cx="470" cy="40" r="3"/><circle cx="360" cy="330" r="3.5"/><circle cx="40" cy="300" r="3"/><circle cx="120" cy="340" r="3"/>
+  </g>
+  <g>
+    <rect x="372" y="112" width="36" height="36" rx="6" stroke="#FFD27A" stroke-width="2"/>
+    <circle cx="270" cy="250" r="16" stroke="#FF9BC8" stroke-width="2"/>
+    <path d="M196 76 h28 v28 h-28z" stroke="#fff" stroke-opacity=".6" stroke-width="1.5"/>
+    <path d="M318 48 l12 -18 l12 18 z" stroke="#FFD27A" stroke-opacity=".8" stroke-width="1.5"/>
+  </g>
+</svg>
