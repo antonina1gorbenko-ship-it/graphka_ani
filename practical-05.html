@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Практична робота № 5. Робота з текстом в редакторі Inkscape · Комп’ютерна графіка та анімація</title>
+<meta name="description" content="Електронний посібник «Комп’ютерна графіка та анімація»: Практична робота № 5. Робота з текстом в редакторі Inkscape">
+<meta name="theme-color" content="#4A1FA8">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>try{var t=localStorage.getItem('kga-theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+</head>
+<body data-page="practical-05">
+<a class="skip" href="#content">Перейти до змісту</a>
+
+<div class="course-bar">
+  <div class="course-bar-inner">
+    <button class="bar-btn menu-btn" id="menuToggle" type="button" aria-controls="sidebar" aria-expanded="false">☰ <span class="lbl">Меню</span></button>
+    <a class="course-home" href="index.html" title="На головну сторінку">
+      <span class="logo">КГА</span><span class="t">Комп’ютерна графіка та анімація<small>Електронний посібник</small></span>
+    </a>
+    <div class="course-actions">
+      <button class="bar-btn" id="themeToggle" type="button" aria-label="Змінити тему оформлення">◐ <span class="lbl">Тема</span></button>
+    </div>
+  </div>
+</div>
+
+<div class="layout">
+<aside class="sidebar" id="sidebar" aria-label="Розділи посібника">
+<div class="side-title">Розділи посібника</div><ul class="side-nav">
+<li><a href="index.html"><span class="ic">⌂</span>Головна</a></li>
+<li><a href="annotation.html"><span class="ic">✦</span>Анотація</a></li>
+<li><a href="program.html"><span class="ic">☷</span>Навчальна програма</a></li>
+<li><a href="criteria.html"><span class="ic">★</span>Критерії оцінювання</a></li>
+<li><details><summary><a href="theory.html"><span class="ic">▤</span>Теоретичний матеріал</a></summary><ul class="sub"><li><a href="lecture-01.html" class="" data-page="lecture-01"><span class="n">01</span>Поняття про комп’ютерну графіку та її види<span class="done">✓</span></a></li><li><a href="lecture-02.html" class="" data-page="lecture-02"><span class="n">02</span>Програмне забезпечення для створення та обробки зображень растрової графіки<span class="done">✓</span></a></li><li><a href="lecture-03.html" class="" data-page="lecture-03"><span class="n">03</span>Інструменти пошарової обробки та корекції зображень у растровій графіці<span class="done">✓</span></a></li><li><a href="lecture-04.html" class="" data-page="lecture-04"><span class="n">04</span>Програмне забезпечення для створення та обробки зображень векторної графіки<span class="done">✓</span></a></li><li><a href="lecture-05.html" class="" data-page="lecture-05"><span class="n">05</span>Композиція, шари та спецефекти у векторній графіці<span class="done">✓</span></a></li><li><a href="lecture-06.html" class="" data-page="lecture-06"><span class="n">06</span>Типографіка в графічному дизайні<span class="done">✓</span></a></li><li><a href="lecture-07.html" class="" data-page="lecture-07"><span class="n">07</span>Поняття тривимірної графіки та інтерфейс редактора Blender<span class="done">✓</span></a></li><li><a href="lecture-08.html" class="" data-page="lecture-08"><span class="n">08</span>Побудова та трансформація тривимірних об’єктів<span class="done">✓</span></a></li><li><a href="lecture-09.html" class="" data-page="lecture-09"><span class="n">09</span>Моделювання та текстурування<span class="done">✓</span></a></li><li><a href="lecture-10.html" class="" data-page="lecture-10"><span class="n">10</span>Основи двовимірної (2D) анімації<span class="done">✓</span></a></li><li><a href="lecture-11.html" class="" data-page="lecture-11"><span class="n">11</span>Основи тривимірної (3D) анімації<span class="done">✓</span></a></li><li><a href="lecture-12.html" class="" data-page="lecture-12"><span class="n">12</span>Анімація персонажів, ефекти та рендеринг тривимірної сцени<span class="done">✓</span></a></li></ul></details></li>
+<li><details open><summary><a href="practical.html"><span class="ic">⚒</span>Практичні роботи</a></summary><ul class="sub"><li><a href="practical-01.html" class="" data-page="practical-01"><span class="n">ПР1</span>Визначення колірних моделей та форматів графічних файлів<span class="done">✓</span></a></li><li><a href="practical-02.html" class="" data-page="practical-02"><span class="n">ПР2</span>Створення та редагування растрового зображення в GIMP/Photopea<span class="done">✓</span></a></li><li><a href="practical-03.html" class="" data-page="practical-03"><span class="n">ПР3</span>Пошарова обробка та корекція растрового зображення<span class="done">✓</span></a></li><li><a href="practical-04.html" class="" data-page="practical-04"><span class="n">ПР4</span>Створення векторної ілюстрації в Inkscape<span class="done">✓</span></a></li><li><a href="practical-05.html" class="active" data-page="practical-05"><span class="n">ПР5</span>Робота з текстом в редакторі Inkscape<span class="done">✓</span></a></li><li><a href="practical-06.html" class="" data-page="practical-06"><span class="n">ПР6</span>Створення текстової композиції з використанням правил типографіки<span class="done">✓</span></a></li><li><a href="practical-07.html" class="" data-page="practical-07"><span class="n">ПР7</span>Знайомство з інтерфейсом Blender. Створення геометричних примітивів<span class="done">✓</span></a></li><li><a href="practical-08.html" class="" data-page="practical-08"><span class="n">ПР8</span>Побудова та трансформація тривимірних об’єктів<span class="done">✓</span></a></li><li><a href="practical-09.html" class="" data-page="practical-09"><span class="n">ПР9</span>Моделювання та текстурування 3D-об’єкта<span class="done">✓</span></a></li><li><a href="practical-10.html" class="" data-page="practical-10"><span class="n">ПР10</span>Створення 2D-анімації за допомогою ключових кадрів<span class="done">✓</span></a></li><li><a href="practical-11.html" class="" data-page="practical-11"><span class="n">ПР11</span>Анімація персонажів та рендеринг тривимірної сцени<span class="done">✓</span></a></li></ul></details></li>
+<li><a href="self-study.html"><span class="ic">✎</span>Самостійна робота</a></li>
+<li><a href="control-work.html"><span class="ic">◎</span>Контрольна робота</a></li>
+<li><a href="glossary.html"><span class="ic">Аа</span>Глосарій</a></li>
+<li><a href="sources.html"><span class="ic">❏</span>Використані джерела</a></li>
+<li><a href="author.html"><span class="ic">☺</span>Укладач</a></li>
+</ul><div class="side-foot">Спеціальність 015 Професійна освіта (015.39 Цифрові технології) / А5.39<br>Фаховий молодший бакалавр</div></aside>
+<div class="scrim"></div>
+<div class="content" id="content">
+<header class="hero">
+  <img class="hero-net" src="assets/img/hero-net.svg" alt="" aria-hidden="true">
+  
+  <div class="hero-inner">
+    <span class="eyebrow">Практична робота № 5</span>
+    <h1>Робота з текстом в редакторі <span class="hl">Inkscape</span></h1>
+    
+    <div class="meta-row"><span class="meta-chip">◷ <b>2 год</b></span><a class="meta-chip" href="lecture-05.html">▤ Лекція <b>5</b></a><a class="meta-chip" href="practical.html#criteria">★ Критерії оцінювання</a></div>
+  </div>
+</header>
+<nav class="toc-bar" aria-label="Зміст сторінки">
+  <div class="toc-inner"><a href="#theory" data-toc="theory">Теоретичні відомості</a><a href="#work" data-toc="work">Хід виконання роботи</a><a href="#submit" data-toc="submit">Контрольні запитання</a><span class="toc-progress" id="tocProgress">прогрес: <b>0%</b></span></div>
+  <div class="progress-track"><div class="fill" id="progressFill"></div></div>
+</nav>
+<main><div class="goal"><h2>Мета та засоби</h2><dl><dt>Мета</dt><dd>Опанувати інструменти роботи з текстом, кривими Безьє та логічними операціями над контурами для створення об'ємного графічного ефекту. Навчитися прив'язувати текстові об'єкти до довільних векторних контурів і геометричних фігур, а також фіксувати їхню форму для подальшої роботи.</dd></dl></div><section class="topic" id="theory"><div class="topic-head"><span class="topic-num">01</span><h2>Теоретичні відомості</h2></div><p><strong>Inkscape</strong> — це безкоштовний редактор <strong>векторної графіки</strong>, який використовується для створення логотипів, макетів, ілюстрацій, постерів, банерів, типографічних композицій та інших дизайнерських Проєктів. На відміну від растрової графіки, векторні об’єкти будуються за допомогою математичних формул, тому можуть масштабуватися без втрати якості. Саме тому векторна графіка широко застосовується у поліграфії, вебдизайні та брендингу.</p><p>Основою роботи у Inkscape є створення та редагування <strong>векторних контурів</strong>. Контур складається з вузлів та сегментів, які можна редагувати, змінюючи форму об’єкта. Для роботи з такими елементами використовується інструмент <strong>Редагування контурів за вузлами (Edit paths by nodes)</strong>. Завдяки цьому дизайнер може створювати складні форми, змінювати вигляд літер, деформувати контури та створювати авторські графічні елементи.</p><p>Одним із ключових елементів сучасного графічного дизайну є <strong>типографіка</strong> — мистецтво оформлення тексту. Типографіка охоплює вибір шрифту, налаштування міжлітерного інтервалу, вирівнювання тексту та побудову візуальної ієрархії. У Inkscape текст створюється за допомогою інструмента <strong>Текст (Text)</strong>. Після введення тексту користувач може змінювати шрифт, розмір, колір, товщину накреслення та інші параметри на верхній панелі властивостей.</p><p>Для професійної роботи з текстом важливо розуміти різницю між звичайним текстовим об’єктом і векторним контуром. Поки текст не переведений у криві, його можна редагувати як звичайний напис. Проте для складних ефектів, деформацій та логічних операцій текст необхідно перетворити у вектор. Для цього використовується команда <strong>Контур → Об'єкт у контур (Path → Object to Path)</strong>. Після виконання цієї команди літери стають окремими векторними формами, які можна змінювати інструментом редагування вузлів.</p><p>Після перетворення тексту у контур дизайнер отримує можливість застосовувати до нього <strong>логічні операції над контурами</strong>. До таких операцій належать:</p><ul>
+<li><strong>Сума (Path → Union)</strong> — об’єднання кількох об’єктів в один;</li>
+<li><strong>Різниця (Path → Difference)</strong> — вирізання одного об’єкта з іншого;</li>
+<li><strong>Перетин (Path → Intersection)</strong> — залишає лише спільну частину об’єктів.</li>
+</ul><p>Ці операції активно використовуються при створенні сучасних текстових ефектів, логотипів, декоративних написів і складних композицій. Наприклад, ефект “розрізаного тексту” базується саме на операціях перетину та різниці.</p><p>Важливим інструментом у роботі дизайнера є <strong>криві Безьє</strong>. Для їх створення використовується команда <strong>Малювати криві Безьє (Draw Bezier curves and straight lines)</strong>. Криві Безьє дозволяють будувати плавні або ламані лінії будь-якої складності. Вони використовуються для створення контурів, декоративних елементів, масок та допоміжних ліній. Саме за допомогою кривих Безьє часто створюються контури для розташування тексту по траєкторії.</p><p>Одним із популярних дизайнерських прийомів є <strong>розміщення тексту по контуру</strong>. Для цього необхідно створити текст і окремий контур, після чого застосувати команду <strong>Текст → Розмістити по контуру (Text → Put on Path)</strong>. Після виконання команди текст повторює форму вибраної лінії або фігури. Такий підхід широко використовується у створенні логотипів, печаток, емблем, декоративних написів та брендованих елементів.</p><p>У сучасному дизайні важливу роль відіграє <strong>композиція</strong> — правильне розташування елементів на площині. Композиція формує візуальний баланс, створює акценти та забезпечує зручність сприйняття інформації. Основними принципами композиції є:</p><ul>
+<li>баланс;</li>
+<li>контраст;</li>
+<li>ритм;</li>
+<li>акцент;</li>
+<li>єдність стилю.</li>
+</ul><p>Навіть при роботі з простим текстовим ефектом дизайнер має враховувати пропорції, відстані між елементами та загальну гармонію кольорів.</p><p>Для створення реалістичних ефектів у Inkscape використовуються <strong>градієнти</strong> та робота з кольором. Інструмент <strong>Градієнт (Gradient)</strong> дозволяє створювати плавний перехід між кольорами. За допомогою градієнтів можна імітувати освітлення, металеві поверхні, блиск, тіні та об’єм. Саме градієнти допомагають створити ефект 3D навіть без використання складного тривимірного моделювання.</p><p>Окрему увагу слід приділити <strong>ефекту зміщення</strong>. У Inkscape він реалізується через команду <strong>Контур → Контурні ефекти (Path → Path Effects)</strong> та ефект <strong>Зміщення (Offset)</strong>. Цей інструмент дозволяє створювати внутрішні або зовнішні контури, які активно використовуються для формування обводок, тіней та багатошарових текстових ефектів.</p><p>Важливим етапом роботи є <strong>неруйнівне редагування</strong> — підхід, за якого дизайнер може змінювати об’єкти без втрати початкової інформації. Наприклад, дублювання об’єктів за допомогою команди <strong>Дублювати (Duplicate)</strong> дозволяє зберігати резервні копії елементів перед застосуванням складних ефектів чи логічних операцій. Це особливо важливо при створенні професійних дизайнерських Проєктів.</p><p>Для точного розташування об’єктів у макеті використовуються <strong>напрямні</strong> та інструменти вирівнювання. Напрямні допомагають будувати симетричні композиції, а панель вирівнювання дозволяє швидко центрувати об’єкти відносно сторінки або інших елементів. Такий підхід значно покращує якість дизайну та формує професійний вигляд роботи.</p><p>Після завершення роботи важливо правильно зберегти Проєкт. Формат <strong>SVG</strong> використовується для подальшого редагування векторної графіки без втрати якості. Формат <strong>PNG</strong> застосовується для експорту готових робіт у цифровому вигляді. Збереження виконується через команди <strong>Файл → Зберегти як (File → Save As)</strong> та <strong>Файл → Експортувати (File → Export)</strong>.</p><p>Таким чином, робота з текстом у Inkscape поєднує типографіку, композицію, логічні операції над контурами та інструменти векторної графіки. Опанування цих можливостей дозволяє створювати професійні дизайнерські рішення для цифрових і друкованих продуктів, а також розвиває креативне та просторове мислення майбутнього дизайнера.</p></section><section class="topic" id="work"><div class="topic-head"><span class="topic-num">02</span><h2>Хід виконання роботи</h2></div><p><strong>Завдання 1:</strong> <strong>Створення та налаштування тексту</strong> <strong>з ефектом «Розрізаний текст».</strong></p><ol>
+<li><strong>Створення тексту</strong></li>
+</ol><ol>
+<li>Запустіть графічний редактор Inkscape. Оберіть інструмент <strong>Текст</strong> (<strong>Text</strong>) та напишіть потрібне слово, наприклад КППФК.</li>
+</ol><p>Виберіть для тексту потовщений шрифт — це необхідно для того, щоб ефект розрізання виглядав ефектно та було добре видно, як він працює.</p><figure class="shot"><img alt="" height="507" loading="lazy" src="assets/img/doc/pr-image84.webp" width="787"/></figure><ol>
+<li>Увімкніть блокування пропорцій (значок «Замочок»), щоб при збільшенні або зменшенні напису він масштабувався пропорційно.</li>
+</ol><figure class="shot"><img alt="" height="573" loading="lazy" src="assets/img/doc/pr-image85.webp" width="1016"/></figure><p><strong>2. Перетворення тексту на векторний контур</strong></p><ol>
+<li>Спочатку текст є звичайним шрифтом, а не векторним об'єктом, тому виділіть його та перейдіть у меню <strong>Контур</strong> → <strong>Об'єкт у контур</strong> (<strong>Path</strong> → <strong>Object to Path</strong>).</li>
+</ol><blockquote>
+<figure class="shot"><img alt="" height="258" loading="lazy" src="assets/img/doc/pr-image86.webp" width="701"/></figure>
+</blockquote><ol start="2">
+<li>Перевірте результат інструментом редагування контурів: на літерах мають з'явитися вузли (крапки), що означає успішне перетворення на вектор.</li>
+</ol><blockquote>
+<figure class="shot"><img alt="" height="337" loading="lazy" src="assets/img/doc/pr-image87.webp" width="875"/></figure>
+</blockquote><ol start="3">
+<li>Перейдіть у меню <strong>Об'єкт</strong> → <strong>Розгрупувати</strong> (<strong>Object</strong> → <strong>Ungroup</strong>), щоб кожна літера стала окремим самостійним об'єктом.</li>
+</ol><figure class="shot"><img alt="" height="337" loading="lazy" src="assets/img/doc/pr-image88.webp" width="886"/></figure><ol start="4">
+<li>Виділіть усі літери та об'єднайте їх через меню <strong>Контур</strong> → <strong>Сума</strong> (<strong>Path</strong> → <strong>Union</strong>), щоб зробити об'єкт єдиним та монолітним.</li>
+</ol><blockquote>
+<figure class="shot"><img alt="" height="288" loading="lazy" src="assets/img/doc/pr-image89.webp" width="881"/></figure>
+</blockquote><ol start="5">
+<li>Продублюйте отриманий напис за допомогою комбінації <strong>Ctrl+D</strong> або через праву кнопку миші та команду <strong>Дублювати</strong> (<strong>Duplicate</strong>).</li>
+</ol><p><strong>3. Розрізання тексту</strong></p><ol>
+<li>Оберіть інструмент <strong>Малювати криві Безьє</strong> (<strong>Draw Bezier curves and straight lines</strong>) та намалюйте звивисту лінію-контур поперек вашого тексту.</li>
+</ol><blockquote>
+<figure class="shot"><img alt="" height="389" loading="lazy" src="assets/img/doc/pr-image90.webp" width="880"/></figure>
+</blockquote><ol start="2">
+<li>Продублюйте цей намальований контур розрізу (<strong>Duplicate</strong>).</li>
+<li>Затисніть клавішу Shift, виділіть перший контур розрізу та текст, а потім перейдіть у меню <strong>Контур</strong> → <strong>Перетин</strong> (<strong>Path</strong> → <strong>Intersection</strong>) — так виріжеться верхня частина слова.</li>
+</ol><blockquote>
+<figure class="shot"><img alt="" height="568" loading="lazy" src="assets/img/doc/pr-image91.webp" width="1293"/></figure>
+</blockquote><ol start="4">
+<li>Клацніть на порожньому робочому полі, щоб зняти виділення з об'єктів.</li>
+<li>Знову затисніть Shift, виділіть другий контур розрізу та нижню частину тексту. Перейдіть у меню <strong>Контур</strong> → <strong>Різниця</strong> (<strong>Path</strong> → <strong>Difference</strong>).</li>
+</ol><figure class="shot"><img alt="" height="554" loading="lazy" src="assets/img/doc/pr-image92.webp" width="1295"/></figure><blockquote>
+<p>Тепер слово повністю розрізане на дві окремі половинки.</p>
+</blockquote><p><strong>4. Налаштування візуального ефекту</strong></p><ol>
+<li>Зсуньте верхню половинку слова трохи вправо і вниз, створюючи ефект зсуву від розрізання.</li>
+</ol><blockquote>
+<figure class="shot"><img alt="" height="147" loading="lazy" src="assets/img/doc/pr-image93.webp" width="688"/></figure>
+</blockquote><ol start="2">
+<li>Зробіть верхню частину тексту трохи світлішою, а нижню — дещо темнішою.</li>
+</ol><blockquote>
+<figure class="shot"><img alt="" height="283" loading="lazy" src="assets/img/doc/pr-image94.webp" width="708"/></figure>
+</blockquote><p><strong>5. Створення тіні для об'єму</strong></p><ol>
+<li>Інструментом <strong>Малювати криві Безьє</strong> (<strong>Draw Bezier curves...</strong>) намалюйте новий контур на нижній частині тексту, трохи відступивши вниз від лінії розрізу.</li>
+</ol><blockquote>
+<figure class="shot"><img alt="" height="197" loading="lazy" src="assets/img/doc/pr-image95.webp" width="784"/></figure>
+</blockquote><ol start="2">
+<li>Продублюйте нижню половину тексту (<strong>Duplicate</strong>).</li>
+<li>Затиснувши Shift, виділіть продубльовану нижню частину та щойно намальований контур, після чого застосуйте <strong>Контур</strong> → <strong>Перетин</strong> (<strong>Path</strong> → <strong>Intersection</strong>).</li>
+</ol><figure class="shot"><img alt="" height="296" loading="lazy" src="assets/img/doc/pr-image96.webp" width="885"/></figure><ol start="4">
+<li>Відкрийте панель <strong>Заповнення та штрих</strong> (<strong>Fill and Stroke</strong>). Вимкніть <strong>Колір штриха</strong> (<strong>Stroke paint</strong>), оскільки він не потрібен, увімкніть <strong>Заповнення</strong> (<strong>Fill</strong>) і задайте колір тіні.</li>
+</ol><blockquote>
+<figure class="shot"><img alt="" height="137" loading="lazy" src="assets/img/doc/pr-image97.webp" width="478"/></figure>
+<figure class="shot"><img alt="" height="307" loading="lazy" src="assets/img/doc/pr-image98.webp" width="703"/></figure>
+</blockquote><ol start="5">
+<li>Завдяки цій тіні з'явиться візуальний об'єм (схожий на ефект 3D), і виглядатиме так, ніби верхня частина нависає над нижньою.</li>
+</ol><blockquote>
+<p><img alt="" class="inline" height="130" loading="lazy" src="assets/img/doc/pr-image99.webp" style="height:57px" width="136"/></p>
+</blockquote><ol start="6">
+<li><strong>Створення та базове налаштування тексту</strong></li>
+</ol><ol>
+<li>Оберіть інструмент <strong>Текст</strong> (<strong>Text</strong>) і напишіть потрібне слово (ім. А. Макаренка)</li>
+<li>Виділіть написане подвійним кліком та виберіть потрібний шрифт у верхній панелі налаштувань інструмента.</li>
+<li>Перейдіть на інструмент <strong>Позначення та перетворення об'єктів</strong> (<strong>Select and transform objects</strong>).</li>
+<li>На верхній панелі обов'язково активуйте значок «Замочок» (<strong>Lock proportions</strong>), щоб при зміні розміру тексту його висота та ширина змінювалися пропорційно. <img alt="" class="inline" height="396" loading="lazy" src="assets/img/doc/pr-image100.webp" width="657"/></li>
+</ol><p><strong>7. Переведення тексту у вектор</strong></p><ol>
+<li>Переконайтеся, що текст виділено саме інструментом позначення, і перейдіть у меню <strong>Контур</strong> → <strong>Об'єкт у контур</strong> (<strong>Path</strong> → <strong>Object to Path</strong>). Зверніть увагу: після цього напис стає векторним об'єктом і змінити його шрифт буде неможливо.</li>
+<li>Щоб перевірити результат, оберіть інструмент <strong>Редагування контурів за вузлами</strong> (<strong>Edit paths by nodes</strong>) та клацніть по тексту: на літерах мають з'явитися характерні вузли (крапки), які підтверджують векторну структуру.</li>
+</ol><p><strong>8. Розгрупування та об'єднання літер</strong></p><ol>
+<li>Одразу після перетворення слово є цілісним монолітним об'єктом. Щоб мати змогу редагувати літери поштучно, перейдіть у меню <strong>Об'єкт</strong> → <strong>Розгрупувати</strong> (<strong>Object</strong> → <strong>Ungroup</strong>). Тепер кожна літера стала окремим незалежним об'єктом, і їх можна переставляти за бажанням.</li>
+<li>Щоб знову зробити напис єдиним векторним об'єктом для подальших операцій, виділіть усі окремі літери та застосуйте команду <strong>Контур</strong> → <strong>Сума</strong> (<strong>Path</strong> → <strong>Union</strong>).</li>
+</ol><p><strong>9. Редагування форми тексту (на прикладі літери «і»)</strong></p><ol>
+<li>За допомогою інструмента <strong>Редагування контурів за вузлами</strong> (<strong>Edit paths by nodes</strong>) ви можете змінювати форму літер. Наприклад, виділіть непотрібні вузли (стандартні крапки над літерою «і») та видаліть їх, натиснувши клавішу Delete на клавіатурі.</li>
+</ol><blockquote>
+<figure class="shot"><img alt="" height="338" loading="lazy" src="assets/img/doc/pr-image101.webp" width="552"/></figure>
+</blockquote><ol start="2">
+<li>Оберіть інструмент <strong>Створення кіл, еліпсів та дуг</strong> (<strong>Create circles, ellipses, and arcs</strong>) і намалюйте нову крапку потрібної форми.</li>
+</ol><blockquote>
+<figure class="shot"><img alt="" height="304" loading="lazy" src="assets/img/doc/pr-image102.webp" width="677"/></figure>
+</blockquote><ol start="3">
+<li>На панелі <strong>Заповнення та штрих</strong> (<strong>Fill and Stroke</strong>) увімкніть чорне заповнення (<strong>Fill</strong>) та вимкніть колір штриха (<strong>Stroke paint</strong>), оскільки він не потрібен.</li>
+<li>Також інструментом редагування вузлів ви можете розтягувати чи деформувати будь-які контури літер.</li>
+</ol><p><strong>10. Вирізання частин із векторного тексту</strong></p><ol>
+<li>Оскільки напис став звичайним вектором, з нього можна вирізати фрагменти. Намалюйте будь-яку фігуру поверх слова (наприклад, інструментом <strong>Створення кіл...</strong> або <strong>Малювати криві Безьє / Draw Bezier curves and straight lines</strong>).</li>
+</ol><figure class="shot"><img alt="" height="356" loading="lazy" src="assets/img/doc/pr-image103.webp" width="1012"/></figure><h3 class="sub-h"><strong>11. Експорт роботи</strong></h3><ol>
+<li>Виконайте: <strong>Файл → Зберегти як (File → Save as)</strong>. Оберіть формат: <strong>SVG</strong>. Збережіть файл.</li>
+</ol><p><strong>Завдання 2:</strong> Розташування тексту по контуру та колу</p><p><strong>1. Розташування тексту по довільному контуру</strong></p><ol>
+<li>Оберіть інструмент <strong>Малювати криві Безьє</strong> (<strong>Draw Bezier curves and straight lines</strong>) та намалюйте довільний контур із кутами.</li>
+</ol><blockquote>
+<figure class="shot"><img alt="" height="370" loading="lazy" src="assets/img/doc/pr-image104.webp" width="630"/></figure>
+</blockquote><ol start="2">
+<li>Оберіть інструмент <strong>Текст</strong> (<strong>Text</strong>) і напишіть потрібне слово, фразу (<em>Ми працюємо професійно</em>). За необхідності змініть його розмір, увімкнувши блокування пропорцій (значок «Замочок»).</li>
+<li>Затисніть клавішу Shift та виділіть одночасно написаний текст і намальований контур.</li>
+<li>Перейдіть у меню <strong>Текст</strong> → <strong>Розмістити по контуру</strong> (<strong>Text</strong> → <strong>Put on Path</strong>).</li>
+</ol><blockquote>
+<figure class="shot"><img alt="" height="464" loading="lazy" src="assets/img/doc/pr-image105.webp" width="885"/></figure>
+</blockquote><ol start="5">
+<li>Щоб змістити текст уздовж контуру (наприклад, ближче до центру), оберіть інструмент <strong>Текст</strong>, поставте курсор перед першою літерою вашого слова та натискайте клавішу Пробіл (Space).</li>
+</ol><p><strong>2. Зняття тексту з контуру та його модифікація</strong></p><ol>
+<li>Якщо вам потрібно скасувати прив'язку, виділіть текст і контур та перейдіть у меню <strong>Текст</strong> → <strong>Відокремити від контуру</strong> (<strong>Text</strong> → <strong>Remove from Path</strong>).</li>
+</ol><blockquote>
+<figure class="shot"><img alt="" height="670" loading="lazy" src="assets/img/doc/pr-image106.webp" width="784"/></figure>
+</blockquote><ol start="2">
+<li>Щоб зробити кути контуру плавними, оберіть інструмент <strong>Редагування контурів за вузлами</strong> (<strong>Edit paths by nodes</strong>), виділіть кутові вузли та натисніть на верхній панелі кнопку заокруглення вузлів.</li>
+</ol><blockquote>
+<figure class="shot"><img alt="" height="487" loading="lazy" src="assets/img/doc/pr-image107.webp" width="539"/></figure>
+</blockquote><ol start="3">
+<li>Знову виділіть текст і контур та застосуйте <strong>Текст</strong> → <strong>Розташувати по контуру</strong> (<strong>Text</strong> → <strong>Put on Path</strong>), щоб текст прийняв нову закруглену форму.</li>
+</ol><p><strong>3. Збереження вигнутої форми тексту (перетворення у вектор)</strong></p><ol>
+<li><div class="note"><p>Зверніть увагу: якщо ви просто видалите контур, до якого прив'язаний текст, слово втратить свою вигнуту форму і знову стане рівним.</p></div></li>
+<li>Щоб зафіксувати форму тексту і безпечно видалити контур, виділіть текст і перейдіть у меню <strong>Контур</strong> → <strong>Об'єкт у контур</strong> (<strong>Path</strong> → <strong>Object to Path</strong>). Тепер текст став самостійним векторним об'єктом, і лінію контуру можна видалити.</li>
+</ol><figure class="shot"><img alt="" height="488" loading="lazy" src="assets/img/doc/pr-image108.webp" width="1400"/></figure><p><strong>4. Розташування тексту із зовнішнього боку кола</strong></p><ol>
+<li>Намалюйте коло. Напишіть нове слово.</li>
+<li>Затиснувши Shift, виділіть коло та текст. Застосуйте команду <strong>Текст</strong> → <strong>Розташувати по контуру</strong> (<strong>Text</strong> → <strong>Put on Path</strong>).</li>
+<li>Щоб обертати текст по колу, зніміть виділення з об'єктів, а потім двічі клацніть лише по колу, щоб з'явилися стрілки обертання. Почніть крутити коло — текст буде рухатися разом із ним, ніби приклеєний.</li>
+<li>Для ідеально рівного виставлення тексту зверху витягніть із верхньої лінійки напрямну лінію та за допомогою обертання кола вирівняйте літери відносно неї.</li>
+</ol><blockquote>
+<figure class="shot"><img alt="" height="581" loading="lazy" src="assets/img/doc/pr-image109.webp" width="658"/></figure>
+</blockquote><p><strong>5. Розташування тексту всередині кола</strong></p><ol>
+<li>Продублюйте коло та напишіть іще одне слово. Розташуйте його по колу командою <strong>Текст</strong> → <strong>Розташувати по контуру</strong> (<strong>Text</strong> → <strong>Put on Path</strong>).</li>
+</ol><blockquote>
+<figure class="shot"><img alt="" height="275" loading="lazy" src="assets/img/doc/pr-image110.webp" width="257"/></figure>
+</blockquote><ol start="2">
+<li>Щоб текст опинився всередині, виділіть коло та натисніть кнопку <strong>Віддзеркалити позначені об'єкти горизонтально</strong> (<strong>Flip selected objects horizontally</strong>) на панелі інструментів.</li>
+</ol><blockquote>
+<figure class="shot"><img alt="" height="415" loading="lazy" src="assets/img/doc/pr-image111.webp" width="787"/></figure>
+</blockquote><ol start="3">
+<li>Оскільки літери всередині кола сильно стискаються, виділіть текст і на верхній панелі налаштувань інструмента <strong>Текст</strong> збільште інтервал між літерами (<strong>Spacing between letters</strong>), поки напис не виглядатиме гармонійно.</li>
+</ol><blockquote>
+<figure class="shot"><img alt="" height="547" loading="lazy" src="assets/img/doc/pr-image112.webp" width="1400"/></figure>
+</blockquote><ol start="4">
+<li>Завершіть роботу, перевівши текст у векторний формат: <strong>Контур</strong> → <strong>Об'єкт у контур</strong> (<strong>Path</strong> → <strong>Object to Path</strong>). Після цього допоміжні кола можна видалити.</li>
+</ol><figure class="shot"><img alt="" height="667" loading="lazy" src="assets/img/doc/pr-image113.webp" width="685"/></figure><p>Збережіть редагований файл у форматах <strong>SVG та</strong> <strong>PNG</strong>.</p><p>Здайте роботу викладачу.</p><p><strong>Завдання 3: Створення об'ємного ефекту з відблиском</strong></p><p><strong>1. Створення тексту та його перетворення у вектор</strong></p><ol>
+<li>Оберіть інструмент <strong>Текст</strong> (<strong>Text</strong>) та напишіть потрібне слово (наприклад, «Освіта»).</li>
+<li>Використайте потовщений (жирний) шрифт для кращого візуального ефекту.</li>
+<li>Увімкніть блокування пропорцій (значок «Замочок» / <strong>Lock proportions</strong>) на верхній панелі, щоб масштабувати слово без спотворень.</li>
+<li>Переведіть текст у векторні криві: меню <strong>Контур</strong> → <strong>Об'єкт у контур</strong> (<strong>Path</strong> → <strong>Object to Path</strong>).</li>
+<li>Щоб текст став єдиним векторним об'єктом, розгрупуйте його через меню <strong>Об'єкт</strong> → <strong>Розгрупувати</strong> (<strong>Object</strong> → <strong>Ungroup</strong>), а потім об'єднайте всі літери командою <strong>Контур</strong> → <strong>Сума</strong> (<strong>Path</strong> → <strong>Union</strong>). Зафарбуйте отриманий напис, наприклад, у синій колір.</li>
+</ol><figure class="shot"><img alt="" height="496" loading="lazy" src="assets/img/doc/pr-image114.webp" width="1288"/></figure><p><strong>Крок 2. Створення внутрішнього шару за допомогою ефекту зміщення</strong></p><ol>
+<li>Продублюйте синій напис за допомогою комбінації Ctrl+D (або <strong>Duplicate</strong>) та зафарбуйте дублікат у світло-жовтий колір.</li>
+</ol><blockquote>
+<figure class="shot"><img alt="" height="340" loading="lazy" src="assets/img/doc/pr-image115.webp" width="1298"/></figure>
+</blockquote><ol start="2">
+<li>Перейдіть у меню <strong>Контур</strong> → <strong>Контурні ефекти</strong> (<strong>Path</strong> → <strong>Path Effects</strong>) та натисніть плюс, щоб додати новий ефект.</li>
+<li>Оберіть ефект <strong>Зміщення</strong> (<strong>Offset</strong>).</li>
+</ol><blockquote>
+<figure class="shot"><img alt="" height="718" loading="lazy" src="assets/img/doc/pr-image116.webp" width="733"/></figure>
+</blockquote><ol start="4">
+<li>У налаштуваннях ефекту зменште параметр зміщення (використовуючи від'ємні значення), щоб жовтий текст став трохи вужчим за синій і опинився ніби всередині нього.</li>
+</ol><blockquote>
+<figure class="shot"><img alt="" height="369" loading="lazy" src="assets/img/doc/pr-image117.webp" width="1373"/></figure>
+</blockquote><ol start="5">
+<li>Щоб зафіксувати цей ефект назавжди, виділіть жовтий текст і переведіть його у вектор: <strong>Контур</strong> → <strong>Об'єкт у контур</strong> (<strong>Path</strong> → <strong>Object to Path</strong>).</li>
+</ol><p><strong>Крок 3. Розрізання внутрішнього тексту для бліку</strong></p><ol>
+<li>Оберіть інструмент <strong>Створення кіл, еліпсів та дуг</strong> (<strong>Create circles, ellipses, and arcs</strong>) і намалюйте овал поверх тексту. Зменште прозорість овалу, щоб бачити текст під ним.</li>
+</ol><figure class="shot"><img alt="" height="341" loading="lazy" src="assets/img/doc/pr-image118.webp" width="1400"/></figure><ol start="2">
+<li>Щоб вирівняти овал відносно жовтого тексту, виділіть спочатку овал, затисніть Shift та клацніть на жовтий напис. Перейдіть у меню <strong>Вирівнювання</strong> (<strong>Align and Distribute</strong>). Переконайтеся, що в полі «Орієнтир» (<strong>Relative to</strong>) вказано <strong>Останній позначений</strong> (<strong>Last selected</strong>), та натисніть кнопку відцентрування по вертикалі.</li>
+</ol><figure class="shot"><img alt="" height="496" loading="lazy" src="assets/img/doc/pr-image119.webp" width="1400"/></figure><ol start="3">
+<li>Продублюйте жовтий напис (Ctrl+D) та опустіть його на один рівень вниз. Також продублюйте намальований овал.</li>
+<li>Виділіть перший овал та жовтий напис і застосуйте <strong>Контур</strong> → <strong>Перетин</strong> (<strong>Path</strong> → <strong>Intersection</strong>). Це створить верхню частину слова.</li>
+</ol><figure class="shot"><img alt="" height="357" loading="lazy" src="assets/img/doc/pr-image120.webp" width="1044"/></figure><ol start="5">
+<li>Виділіть другий овал та про дубльований жовтий напис знизу і застосуйте <strong>Контур</strong> → <strong>Різниця</strong> (<strong>Path</strong> → <strong>Difference</strong>). Тепер жовтий напис розділений на дві окремі частини — верхню та нижню.</li>
+</ol><figure class="shot"><img alt="" height="382" loading="lazy" src="assets/img/doc/pr-image121.webp" width="1041"/></figure><p><strong>Крок 4. Налаштування кольору за допомогою градієнта</strong></p><ol>
+<li>Виділіть верхню частину розрізаного напису, оберіть інструмент <strong>Градієнт</strong> (<strong>Gradient</strong>) і протягніть лінію зверху вниз.</li>
+</ol><figure class="shot"><img alt="" height="534" loading="lazy" src="assets/img/doc/pr-image122.webp" width="1101"/></figure><ol start="2">
+<li>Налаштуйте кольори градієнта для верхньої частини: наприклад, від світло-жовтого знизу до білого зверху.</li>
+<li>Виділіть нижню частину напису і також застосуйте інструмент <strong>Градієнт</strong> (<strong>Gradient</strong>), протягнувши зверху вниз.</li>
+<li>Зробіть нижню частину темнішою: наприклад, від насиченого жовтого зверху до темно-коричневого або чорного знизу. Це створить ілюзію об'єму та блиску.</li>
+</ol><blockquote>
+<figure class="shot"><img alt="" height="932" loading="lazy" src="assets/img/doc/pr-image123.webp" width="1107"/></figure>
+</blockquote><p><strong>Крок 5. Додавання зовнішньої обводки та тіні</strong></p><ol>
+<li>Виділіть найнижчий фоновий напис (синього кольору) і продублюйте його (Ctrl+D). Зробіть дублікат сірого кольору та опустіть на самий нижній рівень.</li>
+<li>Знову застосуйте до нього ефект <strong>Зміщення</strong> (<strong>Path</strong> → <strong>Path Effects</strong> → <strong>Offset</strong>). Цього разу збільшуйте параметр, щоб білий контур став ширшим за синій і створив зовнішню обводку. Зафіксуйте результат: <strong>Контур</strong> → <strong>Об'єкт у контур</strong> (<strong>Path</strong> → <strong>Object to Path</strong>).</li>
+</ol><figure class="shot"><img alt="" height="409" loading="lazy" src="assets/img/doc/pr-image124.webp" width="1400"/></figure><p>Збережіть редагований файл у форматах <strong>SVG та</strong> <strong>PNG</strong>.</p><p>Здайте роботу викладачу.</p><h4 class="step-h">Завдання 4: Проєкт «Намалюй шрифтом»</h4><p>Створіть ілюстрацію або образ лише за допомогою літер, символів і шрифтів.</p><p><strong>Ідеї:</strong> тварина зі слів; портрет із букв; дерево з тексту; технологічний об’єкт із символів.</p><p><strong>Вимоги:</strong> використати різні розміри шрифтів; застосувати кольорові акценти; створити композиційний центр; не використовувати готові зображення.</p><p>Збережіть редагований файл у форматах <strong>SVG та</strong> <strong>PNG</strong>.</p><p>Приклад виконання роботи</p><p>Здайте роботи на перевірку. <img alt="" class="inline" height="513" loading="lazy" src="assets/img/doc/pr-image125.webp" style="height:306px" width="383"/></p></section><section class="topic" id="submit"><div class="topic-head"><span class="topic-num">✓</span><h2>Контрольні запитання</h2></div>
+<ol class="questions"><li>Що таке векторна графіка та які її переваги над растровою?</li><li>Для чого використовується команда Контур → Об&#x27;єкт у контур (Path → Object to Path) ?</li><li>Який інструмент у Inkscape використовується для створення та редагування тексту?</li><li>Навіщо виконувати команду Об’єкт → Розгрупувати (Object → Ungroup) після переведення тексту у контур?</li><li>У чому полягає різниця між командами Сума (Union) , Різниця (Difference) та Перетин (Intersection) ?</li><li>Для чого використовуються криві Безьє у графічному дизайні?</li><li>Як розмістити текст по довільному контуру в Inkscape?</li><li>Чому перед видаленням контуру потрібно виконати команду Контур → Об&#x27;єкт у контур (Path → Object to Path) для тексту?</li><li>Для чого використовується ефект Зміщення (Offset) у контурних ефектах?</li><li>Чому важливо зберігати Проєкт одночасно у форматах SVG та PNG ?</li></ol>
+</section></main><nav class="lecture-nav" aria-label="Навігація між сторінками"><a class="prev" href="practical-04.html"><small>← Практична 4</small><b>Створення векторної ілюстрації в Inkscape</b></a><a class="next" href="practical-06.html"><small>Практична 6 →</small><b>Створення текстової композиції з використанням правил типографіки</b></a></nav>
+<footer>
+  <span class="addr">© 2026 <b>Київський професійно-педагогічний фаховий коледж імені Антона Макаренка</b> · 01135 м. Київ, вул. В. Чорновола, 24</span>
+  <button class="reset-btn" id="resetBtn" type="button">↺ скинути прогрес</button>
+</footer>
+</div>
+</div>
+<button class="to-top" type="button" aria-label="Нагору">↑</button>
+<script src="assets/js/course.js"></script>
+<script src="assets/js/lecture.js"></script>
+</body>
+</html>

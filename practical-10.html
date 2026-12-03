@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Практична робота № 10. Створення 2D-анімації за допомогою ключових кадрів · Комп’ютерна графіка та анімація</title>
+<meta name="description" content="Електронний посібник «Комп’ютерна графіка та анімація»: Практична робота № 10. Створення 2D-анімації за допомогою ключових кадрів">
+<meta name="theme-color" content="#4A1FA8">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>try{var t=localStorage.getItem('kga-theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+</head>
+<body data-page="practical-10">
+<a class="skip" href="#content">Перейти до змісту</a>
+
+<div class="course-bar">
+  <div class="course-bar-inner">
+    <button class="bar-btn menu-btn" id="menuToggle" type="button" aria-controls="sidebar" aria-expanded="false">☰ <span class="lbl">Меню</span></button>
+    <a class="course-home" href="index.html" title="На головну сторінку">
+      <span class="logo">КГА</span><span class="t">Комп’ютерна графіка та анімація<small>Електронний посібник</small></span>
+    </a>
+    <div class="course-actions">
+      <button class="bar-btn" id="themeToggle" type="button" aria-label="Змінити тему оформлення">◐ <span class="lbl">Тема</span></button>
+    </div>
+  </div>
+</div>
+
+<div class="layout">
+<aside class="sidebar" id="sidebar" aria-label="Розділи посібника">
+<div class="side-title">Розділи посібника</div><ul class="side-nav">
+<li><a href="index.html"><span class="ic">⌂</span>Головна</a></li>
+<li><a href="annotation.html"><span class="ic">✦</span>Анотація</a></li>
+<li><a href="program.html"><span class="ic">☷</span>Навчальна програма</a></li>
+<li><a href="criteria.html"><span class="ic">★</span>Критерії оцінювання</a></li>
+<li><details><summary><a href="theory.html"><span class="ic">▤</span>Теоретичний матеріал</a></summary><ul class="sub"><li><a href="lecture-01.html" class="" data-page="lecture-01"><span class="n">01</span>Поняття про комп’ютерну графіку та її види<span class="done">✓</span></a></li><li><a href="lecture-02.html" class="" data-page="lecture-02"><span class="n">02</span>Програмне забезпечення для створення та обробки зображень растрової графіки<span class="done">✓</span></a></li><li><a href="lecture-03.html" class="" data-page="lecture-03"><span class="n">03</span>Інструменти пошарової обробки та корекції зображень у растровій графіці<span class="done">✓</span></a></li><li><a href="lecture-04.html" class="" data-page="lecture-04"><span class="n">04</span>Програмне забезпечення для створення та обробки зображень векторної графіки<span class="done">✓</span></a></li><li><a href="lecture-05.html" class="" data-page="lecture-05"><span class="n">05</span>Композиція, шари та спецефекти у векторній графіці<span class="done">✓</span></a></li><li><a href="lecture-06.html" class="" data-page="lecture-06"><span class="n">06</span>Типографіка в графічному дизайні<span class="done">✓</span></a></li><li><a href="lecture-07.html" class="" data-page="lecture-07"><span class="n">07</span>Поняття тривимірної графіки та інтерфейс редактора Blender<span class="done">✓</span></a></li><li><a href="lecture-08.html" class="" data-page="lecture-08"><span class="n">08</span>Побудова та трансформація тривимірних об’єктів<span class="done">✓</span></a></li><li><a href="lecture-09.html" class="" data-page="lecture-09"><span class="n">09</span>Моделювання та текстурування<span class="done">✓</span></a></li><li><a href="lecture-10.html" class="" data-page="lecture-10"><span class="n">10</span>Основи двовимірної (2D) анімації<span class="done">✓</span></a></li><li><a href="lecture-11.html" class="" data-page="lecture-11"><span class="n">11</span>Основи тривимірної (3D) анімації<span class="done">✓</span></a></li><li><a href="lecture-12.html" class="" data-page="lecture-12"><span class="n">12</span>Анімація персонажів, ефекти та рендеринг тривимірної сцени<span class="done">✓</span></a></li></ul></details></li>
+<li><details open><summary><a href="practical.html"><span class="ic">⚒</span>Практичні роботи</a></summary><ul class="sub"><li><a href="practical-01.html" class="" data-page="practical-01"><span class="n">ПР1</span>Визначення колірних моделей та форматів графічних файлів<span class="done">✓</span></a></li><li><a href="practical-02.html" class="" data-page="practical-02"><span class="n">ПР2</span>Створення та редагування растрового зображення в GIMP/Photopea<span class="done">✓</span></a></li><li><a href="practical-03.html" class="" data-page="practical-03"><span class="n">ПР3</span>Пошарова обробка та корекція растрового зображення<span class="done">✓</span></a></li><li><a href="practical-04.html" class="" data-page="practical-04"><span class="n">ПР4</span>Створення векторної ілюстрації в Inkscape<span class="done">✓</span></a></li><li><a href="practical-05.html" class="" data-page="practical-05"><span class="n">ПР5</span>Робота з текстом в редакторі Inkscape<span class="done">✓</span></a></li><li><a href="practical-06.html" class="" data-page="practical-06"><span class="n">ПР6</span>Створення текстової композиції з використанням правил типографіки<span class="done">✓</span></a></li><li><a href="practical-07.html" class="" data-page="practical-07"><span class="n">ПР7</span>Знайомство з інтерфейсом Blender. Створення геометричних примітивів<span class="done">✓</span></a></li><li><a href="practical-08.html" class="" data-page="practical-08"><span class="n">ПР8</span>Побудова та трансформація тривимірних об’єктів<span class="done">✓</span></a></li><li><a href="practical-09.html" class="" data-page="practical-09"><span class="n">ПР9</span>Моделювання та текстурування 3D-об’єкта<span class="done">✓</span></a></li><li><a href="practical-10.html" class="active" data-page="practical-10"><span class="n">ПР10</span>Створення 2D-анімації за допомогою ключових кадрів<span class="done">✓</span></a></li><li><a href="practical-11.html" class="" data-page="practical-11"><span class="n">ПР11</span>Анімація персонажів та рендеринг тривимірної сцени<span class="done">✓</span></a></li></ul></details></li>
+<li><a href="self-study.html"><span class="ic">✎</span>Самостійна робота</a></li>
+<li><a href="control-work.html"><span class="ic">◎</span>Контрольна робота</a></li>
+<li><a href="glossary.html"><span class="ic">Аа</span>Глосарій</a></li>
+<li><a href="sources.html"><span class="ic">❏</span>Використані джерела</a></li>
+<li><a href="author.html"><span class="ic">☺</span>Укладач</a></li>
+</ul><div class="side-foot">Спеціальність 015 Професійна освіта (015.39 Цифрові технології) / А5.39<br>Фаховий молодший бакалавр</div></aside>
+<div class="scrim"></div>
+<div class="content" id="content">
+<header class="hero">
+  <img class="hero-net" src="assets/img/hero-net.svg" alt="" aria-hidden="true">
+  
+  <div class="hero-inner">
+    <span class="eyebrow">Практична робота № 10</span>
+    <h1>Створення 2D-анімації за допомогою ключових <span class="hl">кадрів</span></h1>
+    
+    <div class="meta-row"><span class="meta-chip">◷ <b>2 год</b></span><a class="meta-chip" href="lecture-10.html">▤ Лекція <b>10</b></a><a class="meta-chip" href="practical.html#criteria">★ Критерії оцінювання</a></div>
+  </div>
+</header>
+<nav class="toc-bar" aria-label="Зміст сторінки">
+  <div class="toc-inner"><a href="#theory" data-toc="theory">Теоретичні відомості</a><a href="#work" data-toc="work">Хід виконання роботи</a><a href="#lvl1" data-toc="lvl1">Початковий рівень</a><a href="#lvl2" data-toc="lvl2">Середній рівень</a><a href="#lvl3" data-toc="lvl3">Достатній рівень</a><a href="#lvl4" data-toc="lvl4">Високий рівень</a><a href="#submit" data-toc="submit">Контрольні запитання</a><span class="toc-progress" id="tocProgress">прогрес: <b>0%</b></span></div>
+  <div class="progress-track"><div class="fill" id="progressFill"></div></div>
+</nav>
+<main><div class="goal"><h2>Мета та засоби</h2><dl><dt>Мета</dt><dd>сформувати навички створення двовимірної анімації в Blender Grease Pencil (Олівець для начерків): анімація трансформацій об’єктів ключовими кадрами, керування таймінгом у Dope Sheet (Аркуш ключів) і характером руху в Graph Editor (Редактор графіків), покадрове малювання ключових поз з калькою Onion Skin, автоматичне створення проміжних кадрів командою Interpolate (Інтерполювати), робота з шарами та модифікаторами, експорт анімації у відео; розвивати відчуття ритму, спостережливість і творчу уяву.</dd></dl></div><section class="topic" id="theory"><div class="topic-head"><span class="topic-num">01</span><h2>Теоретичні відомості</h2></div><p><strong>Ключовий кадр</strong> (keyframe) фіксує стан об’єкта в певний момент часу: положення, поворот, розмір, колір чи малюнок. Між ключами Blender сам обчислює <strong>проміжні кадри</strong> (in-betweens) — це називають <strong>інтерполяцією</strong>. Аніматор задає лише найважливіші пози, а програма «домальовує» рух між ними. Частота 24 кадри за секунду (<strong>fps</strong>) означає, що 4-секундний ролик містить 96 кадрів.</p><p>У Blender 2D-анімацію створюють об’єктами <strong>Grease Pencil</strong> (Олівець для начерків) — штрихами, які малюють прямо в 3D-сцені. Файл <strong>File → New → 2D Animation</strong> (Файл → Новий → 2D-анімація) відкриває однойменний робочий простір: полотно з камерою, режим малювання <strong>Draw Mode</strong> (Режим малювання), панель шарів і <strong>Dope Sheet</strong> (Аркуш ключів) унизу (рис. 1).</p><figure class="shot"><img alt="" height="728" loading="lazy" src="assets/img/doc/pr-image162.webp" width="1198"/><figcaption>Рис. 1. Робочий простір 2D Animation: 1 — вкладки, 2 — режим і пензель, 3 — інструменти, 4 — полотно, 5 — калька, 6 — шари, 7 — налаштування кальки, 8 — Dope Sheet</figcaption></figure><p><strong>Два способи анімації в Grease Pencil:</strong></p><ul>
+<li><strong>анімація трансформацій</strong> — об’єкт малюють один раз, а ключі ставлять на <strong>Location / Rotation / Scale</strong> (Положення / Обертання / Масштаб) у режимі <strong>Object Mode</strong> (Режим об’єкта): наведіть курсор на поле на панелі <strong>N</strong> і натисніть <strong>I</strong>. Так рухаються сонце, хмари, м’ячик;</li>
+<li><strong>покадрова анімація</strong> — для кожної фази руху малюють новий малюнок на окремому ключовому кадрі шару. Так анімують зміну форми: помах крил, міміку, полум’я. Новий порожній ключ створює <strong>Shift + I</strong> — <strong>Insert Blank Keyframe</strong> (Вставити порожній ключ), копію ключа — <strong>Shift + D</strong> у <strong>Dope Sheet</strong> (Аркуш ключів) або меню <strong>I</strong> у режимі малювання → <strong>Duplicate Active Keyframe</strong> (Дублювати активний ключ).</li>
+</ul><p><strong>Калька</strong> (<strong>Onion Skin</strong>) напівпрозоро показує сусідні кадри: попередні — зеленим, наступні — синім. Її вмикають у меню <strong>Viewport Overlays</strong> (Накладання вікна перегляду) → <strong>Onion Skin</strong>, а налаштовують на вкладці <strong>Object Data Properties</strong> (Властивості даних об’єкта) → <strong>Onion Skinning</strong> (Калька).</p><p><strong>Interpolate</strong> (Інтерполювати, <strong>Ctrl + E</strong>) у режимі малювання створює проміжний малюнок між двома ключовими: протягніть мишею по полотну, щоб обрати положення фази. <strong>Interpolate Sequence</strong> (Інтерполювати послідовність, <strong>Shift + Ctrl + E</strong>) заповнює проміжними малюнками всі кадри між ключами. Інтерполяція працює, коли штрихи двох ключів мають однакову кількість і порядок малювання.</p><p><strong>Характер руху</strong> визначає <strong>інтерполяція</strong> ключів трансформацій (рис. 2): <strong>Constant</strong> (Постійна) — стрибок, <strong>Linear</strong> (Лінійна) — рівномірний механічний рух, <strong>Bezier</strong> (Безьє) — природне прискорення і сповільнення. Тип змінюють клавішею <strong>T</strong> у Dope Sheet чи Graph Editor; форму кривої — ручками (<strong>V</strong>: <strong>Vector</strong> (Вектор) — різкий злам, <strong>Auto Clamped</strong> (Автоматичні обмежені) — плавно). <strong>Shift + E → Make Cyclic</strong> (Зробити циклічною) повторює рух нескінченно.</p><figure class="shot"><img alt="" height="535" loading="lazy" src="assets/img/doc/pr-image163.webp" width="1400"/><figcaption>Рис. 2. Режими інтерполяції між двома ключовими кадрами</figcaption></figure><p><em>Таблиця 1. Основні команди 2D-анімації в Blender</em></p><div class="table-wrap"><table>
+
+<thead>
+<tr>
+<th><strong>Команда</strong></th>
+<th><strong>Дія</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Пробіл</strong></td>
+<td>відтворити / зупинити анімацію (Play)</td>
+</tr>
+<tr>
+<td><strong>← → / ↑ ↓</strong></td>
+<td>кадр назад / вперед; попередній / наступний ключ</td>
+</tr>
+<tr>
+<td><strong>I (над полем)</strong></td>
+<td>Insert Keyframe (Вставити ключ) на властивість</td>
+</tr>
+<tr>
+<td><strong>Alt + I</strong></td>
+<td>Delete Keyframe (Видалити ключ)</td>
+</tr>
+<tr>
+<td><strong>Shift + I (Draw Mode)</strong></td>
+<td>Insert Blank Keyframe (Вставити порожній ключ)</td>
+</tr>
+<tr>
+<td><strong>I (Draw Mode)</strong></td>
+<td>меню ключів: Duplicate Active Keyframe (Дублювати активний ключ)</td>
+</tr>
+<tr>
+<td><strong>Ctrl + E / Shift + Ctrl + E</strong></td>
+<td>Interpolate / Interpolate Sequence (Інтерполювати / послідовність)</td>
+</tr>
+<tr>
+<td><strong>G, S, Shift + D (Dope Sheet)</strong></td>
+<td>перемістити, масштабувати в часі, дублювати ключі</td>
+</tr>
+<tr>
+<td><strong>T / V</strong></td>
+<td>тип інтерполяції / тип ручок</td>
+</tr>
+<tr>
+<td><strong>Shift + E (Graph Editor)</strong></td>
+<td>Extrapolation Mode → Make Cyclic (Зробити циклічною)</td>
+</tr>
+<tr>
+<td><strong>Ctrl + Tab</strong></td>
+<td>меню режимів: Draw, Edit, Sculpt (Малювання, Редагування, Скульптинг)</td>
+</tr>
+<tr>
+<td><strong>Numpad 0</strong></td>
+<td>вид з камери</td>
+</tr>
+<tr>
+<td><strong>Ctrl + F12</strong></td>
+<td>Render Animation (Рендер анімації)</td>
+</tr>
+</tbody>
+</table></div><p><strong>Корисні ресурси:</strong> посібник Blender, розділ «Grease Pencil — Анімація» — https://docs.blender.org/manual/uk/latest/grease_pencil/animation/index.html; Dope Sheet — https://docs.blender.org/manual/uk/latest/editors/dope_sheet/index.html; Graph Editor — https://docs.blender.org/manual/uk/latest/editors/graph_editor/index.html.</p></section><section class="topic" id="work"><div class="topic-head"><span class="topic-num">02</span><h2>Хід виконання роботи</h2></div><div class="note"><p><em><strong>Примітка:</strong> у кроках команди подано так, як вони звучать в англомовному інтерфейсі Blender, а в дужках — їх український переклад. Grease Pencil відображається рушієм <strong>EEVEE</strong>, тому для рендеру потрібна відеокарта з підтримкою OpenGL 4.3 або новіша.</em></p></div><div class="level level-1" id="lvl1"><span class="lv"><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><h3>Початковий рівень складності</h3></div><h4 class="step-h">Завдання 1. Стрибок м’ячика: ключі трансформацій</h4><h4 class="step-h">1. Підготовка</h4><ol>
+<li>Створіть новий файл: <strong>File → New → 2D Animation</strong> (Файл → Новий → 2D-анімація). Відкриється робочий простір з полотном у виді з камери та режимом <strong>Draw Mode</strong> (Режим малювання).</li>
+</ol><ol>
+<li>Задайте параметри часу: у <strong>Output Properties</strong> (Властивості виводу) <strong>Frame Rate</strong> (Частота кадрів) = 24 fps; на <strong>Timeline</strong> (Шкала часу) <strong>Start</strong> (Початок) = 1, <strong>End</strong> (Кінець) = 24.</li>
+</ol><h4 class="step-h">2. Малювання м’ячика</h4><ol start="2">
+<li>Інструментом <strong>Circle</strong> (Коло) на панелі ліворуч намалюйте м’ячик діаметром приблизно 1/8 висоти кадру внизу ліворуч. Розфарбуйте його: на вкладці <strong>Material Properties</strong> (Властивості матеріалу) оберіть матеріал із заливкою <strong>Fill</strong> (Заливка) або увімкніть у ньому <strong>Fill</strong> і задайте червоний колір.</li>
+<li>Встановіть точку обертання й масштабування в центр м’ячика: у режимі <strong>Object Mode</strong> (Режим об’єкта, <strong>Ctrl + Tab</strong>) виконайте <strong>Object → Set Origin → Origin to Geometry</strong> (Об’єкт → Задати центр → Центр до геометрії). Потім зсуньте центр до низу м’ячика — так стискання при ударі відбуватиметься від землі.</li>
+</ol><h4 class="step-h">3. Ключові кадри</h4><ol start="4">
+<li>Кадр <strong>1</strong>: м’ячик на «землі». На панелі <strong>N → Item</strong> (Елемент) наведіть курсор на <strong>Location</strong> (Положення) і натисніть <strong>I</strong> — поля стануть жовтими. Так само додайте ключ на <strong>Scale</strong> (Масштаб), задавши X = 1.3, Z = 0.7 — стискання при контакті.</li>
+<li>Кадр <strong>13</strong>: перемістіть м’ячик угору й праворуч (<strong>G</strong>), <strong>Scale</strong> = 1, 1, 1 — у верхній точці він круглий. Вставте ключі на Location і Scale (<strong>I</strong>).</li>
+<li>Кадр <strong>25</strong>: м’ячик знову на землі праворуч, <strong>Scale</strong> X = 1.3, Z = 0.7. Вставте ключі. Додайте ще ключі масштабу на кадрах <strong>4</strong> і <strong>22</strong>: <strong>Scale</strong> X = 0.85, Z = 1.2 — розтягнення в швидкому русі (рис. 3).</li>
+<li>Відтворіть анімацію (<strong>Пробіл</strong>). Рух є, але він «дерев’яний»: м’ячик однаково швидко летить угорі й унизу.</li>
+</ol><h4 class="step-h">4. Характер руху в Graph Editor</h4><ol start="8">
+<li>Змініть нижній редактор на <strong>Graph Editor</strong> (Редактор графіків), натисніть <strong>Home</strong>, щоб побачити всі криві. Залиште видимою лише криву <strong>Z Location</strong> (Положення Z).</li>
+<li>Виділіть ключі на кадрах 1 і 25 і задайте ручки <strong>V → Vector</strong> (Вектор) — відскок стане різким. Ключ на кадрі 13 залиште <strong>Auto Clamped</strong> (Автоматичні обмежені): м’ячик плавно «зависне» вгорі.</li>
+<li>Щоб м’ячик стрибав нескінченно, виділіть криву Z і виконайте <strong>Channel → Extrapolation Mode → Make Cyclic</strong> (Канал → Режим екстраполяції → Зробити циклічною), <strong>Shift + E</strong>.</li>
+</ol><figure class="shot"><img alt="" height="952" loading="lazy" src="assets/img/doc/pr-image164.webp" width="1322"/><figcaption>Рис. 3. Ключові кадри стрибка м’ячика і крива Location Z у Graph Editor</figcaption></figure><div class="note"><p><em><strong>Примітка:</strong> щільніше розташовані фази біля верхньої точки — це принцип <strong>Slow In / Slow Out</strong> (Сповільнення на початку і в кінці), а сплющення при ударі — <strong>Squash and Stretch</strong> (Стискання і розтягнення) з дванадцяти принципів анімації.</em></p></div><h4 class="step-h">5. Збереження</h4><ol start="11">
+<li>Збережіть файл: <strong>File → Save As</strong> (Файл → Зберегти як), назва — М’ячик_Прізвище.blend.</li>
+</ol><div class="level level-2" id="lvl2"><span class="lv"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span><h3>Середній рівень складності</h3></div><h4 class="step-h">Завдання 2. Анімована листівка «Доброго ранку!»</h4><figure class="shot"><img alt="" height="209" loading="lazy" src="assets/img/doc/pr-image165.webp" width="1367"/><figcaption>Рис. 4. Зразок готової роботи (рендер EEVEE): кадри 1, 32, 64 і 96</figcaption></figure><p>Листівка складається з кількох <strong>окремих об’єктів Grease Pencil</strong>, кожен зі своєю анімацією: нерухомий фон, сонце, що сходить, хмара, що пливе, пташка, яка махає крилами й перелітає кадр, і напис, що «пишеться» в кінці (рис. 4).</p><h4 class="step-h">6. Підготовка сцени і фон</h4><ol start="12">
+<li>Створіть новий файл <strong>2D Animation</strong>. На <strong>Timeline</strong> задайте <strong>End</strong> (Кінець) = 96 (4 секунди при 24 fps).</li>
+<li>Перейменуйте об’єкт <strong>Stroke</strong> на «Фон» (<strong>F2</strong>). На вкладці <strong>Object Data Properties → Layers</strong> (Властивості даних об’єкта → Шари) створіть «<strong>+</strong>» два шари: «Небо» і «Світанок» (вище в списку). У режимі <strong>Draw Mode</strong> інструментом <strong>Box</strong> (Прямокутник) залийте небо блакитним, а на шарі «Світанок» намалюйте світлу смугу над горизонтом. Заблокуйте готові шари значком замка.</li>
+<li>Пагорби зробіть <strong>окремим об’єктом</strong>, щоб сонце могло сходити з-за них: <strong>Shift + A → Grease Pencil → Blank</strong> (Олівець для начерків → Порожній), назва «Пагорби», <strong>Location Y</strong> (Положення Y) = −0.3 m — ближче до камери, ніж фон і сонце. Інструментом <strong>Curve</strong> (Крива) або пензлем намалюйте два пагорби різних відтінків зеленого із заливкою (рис. 6, а).</li>
+</ol><h4 class="step-h">7. Сонце і хмара: ключі трансформацій</h4><ol start="15">
+<li>Додайте новий об’єкт: <strong>Shift + A → Grease Pencil → Blank</strong> (Олівець для начерків → Порожній), назвіть «Сонце». Намалюйте коло з жовтою заливкою і промені. Задайте центр об’єкта в центрі сонця (<strong>Origin to Geometry</strong> (Центр до геометрії)).</li>
+</ol><div class="note"><p><em><strong>Примітка:</strong> порядок накладання <strong>окремих об’єктів</strong> Grease Pencil визначає їх глибина — <strong>Location Y</strong>: що менше Y, то ближче об’єкт до камери. У зразку: Фон — 0.5, Сонце — 0.2, Хмара — 0, Пагорби — −0.3, Пташка — −0.5, Напис — −0.8. Порядок <strong>шарів</strong> усередині одного об’єкта задає їх порядок у списку.</em></p></div><ol start="16">
+<li>Анімуйте схід сонця: кадр <strong>1</strong> — сонце низько за пагорбами, ключ на <strong>Location</strong> (<strong>I</strong>); кадр <strong>96</strong> — сонце вгорі, ключ. Для «живості» додайте ключі на <strong>Rotation Y</strong> (Обертання Y): 0° на кадрі 1 і 90° на кадрі 96 — промені повільно обертатимуться.</li>
+<li>Так само створіть об’єкт «Хмара»: кадр 1 — ліворуч, кадр 96 — праворуч. У <strong>Graph Editor</strong> виділіть усі її ключі й задайте <strong>T → Linear</strong> (Лінійна) — хмара пливе рівномірно (рис. 6, б).</li>
+</ol><h4 class="step-h">8. Пташка: покадрове малювання</h4><ol start="18">
+<li>Додайте об’єкт <strong>Grease Pencil → Blank</strong> з назвою «Пташка». Увімкніть кальку: <strong>Viewport Overlays</strong> (Накладання вікна перегляду) → <strong>Onion Skin</strong>. На кадрі <strong>1</strong> намалюйте пташку з крилами, піднятими вгору (рис. 5).</li>
+<li>Скопіюйте малюнок на кадр <strong>5</strong>: у <strong>Dope Sheet</strong> (режим <strong>Grease Pencil</strong>) виділіть ключ пташки на кадрі 1, натисніть <strong>Shift + D</strong> і перемістіть копію на кадр 5 (ЛКМ). Перейдіть на кадр 5, у режимі <strong>Edit Mode</strong> (Режим редагування, <strong>Ctrl + Tab</strong>) виділіть кінці крил і опустіть їх униз (<strong>G</strong>) — це друга ключова поза.</li>
+<li>Так само скопіюйте ключ кадру 1 на кадр <strong>9</strong> (<strong>Shift + D</strong> у Dope Sheet). Кадр 9 повторює кадр 1 — цикл помаху замкнено.</li>
+<li>Створіть проміжні фази: у режимі <strong>Draw Mode</strong> виконайте <strong>Interpolate Sequence</strong> (Інтерполювати послідовність) — <strong>Shift + Ctrl + E</strong>. Blender намалює кадри 2–4 і 6–8 автоматично (рис. 5).</li>
+</ol><figure class="shot"><img alt="" height="404" loading="lazy" src="assets/img/doc/pr-image166.webp" width="1318"/><figcaption>Рис. 5. Покадрова анімація крил: ключові пози і проміжні фази</figcaption></figure><h4 class="step-h">9. Збереження проміжного результату</h4><ol start="22">
+<li>Збережіть файл: <strong>File → Save As</strong> (Файл → Зберегти як), назва — Листівка_Прізвище.blend. Далі зберігайте <strong>Ctrl + S</strong>.</li>
+</ol><div class="level level-3" id="lvl3"><span class="lv"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span><h3>Достатній рівень складності</h3></div><h4 class="step-h">10. Цикл крил і переліт пташки</h4><ol start="23">
+<li>Повторіть помах крил на всю анімацію: у <strong>Dope Sheet</strong> виділіть ключі пташки 1–8 (рамкою <strong>B</strong>), <strong>Shift + D</strong> і перемістіть копію на кадр 9; повторюйте, доки не заповните 96 кадрів. Для однакового ритму вмикайте прив’язку до кадрів (значок магніту).</li>
+<li>Додайте переліт: ключі <strong>Location</strong> пташки — кадр <strong>1</strong> за лівим краєм кадру, кадр <strong>48</strong> — угорі посередині, кадр <strong>96</strong> — за правим краєм. Тепер пташка одночасно махає крилами (ключі-малюнки) і рухається (ключі трансформацій).</li>
+<li>У <strong>Graph Editor</strong> для кривої <strong>Z Location</strong> пташки залиште <strong>Bezier</strong> (Безьє) — траєкторія буде плавною дугою, а для <strong>X Location</strong> задайте <strong>Linear</strong> — рівномірний переліт.</li>
+</ol><h4 class="step-h">11. Напис, що «пишеться»</h4><ol start="26">
+<li>Додайте об’єкт <strong>Grease Pencil → Blank</strong> «Напис» і рукописно напишіть «Доброго ранку!» пензлем <strong>Ink Pen</strong> (Чорнильна ручка).</li>
+<li>Додайте модифікатор <strong>Add Modifier → Generate → Build</strong> (Додати модифікатор → Генерування → Побудова): <strong>Mode</strong> (Режим) — <strong>Sequential</strong> (Послідовно), <strong>Transition</strong> (Перехід) — <strong>Grow</strong> (Зростання). У секції часу задайте початок побудови на кадрі <strong>60</strong> і тривалість 30 кадрів — літери з’являтимуться одна за одною в порядку малювання (рис. 6, г).</li>
+<li>Перевірте порядок шарів і об’єктів: у <strong>Dope Sheet</strong> (режим <strong>Grease Pencil</strong>) мають бути видимі ключі всіх елементів (рис. 7). Пересуваючи ключі (<strong>G</strong>), підберіть таймінг: напис з’являється після того, як сонце майже зійшло.</li>
+</ol><figure class="shot"><img alt="" height="244" loading="lazy" src="assets/img/doc/pr-image167.webp" width="1362"/><figcaption>Рис. 6. Етапи створення листівки: а) фон; б) сонце і хмара; в) пташка з калькою; г) напис</figcaption></figure><figure class="shot"><img alt="" height="420" loading="lazy" src="assets/img/doc/pr-image168.webp" width="1319"/><figcaption>Рис. 7. Dope Sheet листівки: ключі-малюнки і ключі трансформацій</figcaption></figure><h4 class="step-h">12. Рендер анімації</h4><ol start="29">
+<li>В <strong>Output Properties</strong> (Властивості виводу) задайте <strong>Resolution</strong> (Роздільність) 1920 × 1080 px, <strong>Frame Rate</strong> = 24 fps, у <strong>Output</strong> (Вивід) оберіть теку і <strong>Media Type</strong> (Тип медіа) — <strong>Video</strong> (Відео), формат <strong>MPEG-4</strong>, кодек <strong>H.264</strong>.</li>
+<li>У <strong>Render Properties</strong> (Властивості рендера) переконайтеся, що обрано <strong>EEVEE</strong>. Виконайте <strong>Render → Render Animation</strong> (Рендер → Рендер анімації) — <strong>Ctrl + F12</strong>. Переглянути результат можна командою <strong>Render → View Animation</strong> (Переглянути анімацію).</li>
+</ol><h4 class="step-h">13. Збереження роботи</h4><ol start="31">
+<li>Збережіть сцену (<strong>Ctrl + S</strong>). Здайте роботу у форматах .mp4 та .blend.</li>
+</ol><div class="note"><p><em><strong>Примітка:</strong> для довгих анімацій надійніше рендерити послідовність зображень PNG і потім збирати відео у <strong>Video Sequencer</strong> (Відеосеквенсор): якщо рендер перерветься, готові кадри не втратяться.</em></p></div><div class="level level-4" id="lvl4"><span class="lv"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span><h3>Високий рівень складності</h3></div><p><strong>Завдання 3:</strong> <strong>Створіть 5–10-секундний анімований ролик</strong> — анімований логотип коледжу чи спеціальності, гіф-стікер, інтро для відео або міні-історію з одним персонажем. Робота має відповідати вимогам:</p><ol start="32">
+<li>Використано <strong>обидва способи анімації</strong>: ключі трансформацій (щонайменше два об’єкти) та покадрове малювання (щонайменше 3 ключові пози).</li>
+<li>Щонайменше один рух створено <strong>Interpolate</strong> або <strong>Interpolate Sequence</strong> (Інтерполювати / Інтерполювати послідовність).</li>
+<li>Характер руху налаштовано в <strong>Graph Editor</strong> (Редактор графіків): є ключі з <strong>Linear</strong> і <strong>Bezier</strong>, хоча б один рух циклічний (<strong>Make Cyclic</strong>).</li>
+<li>Застосовано щонайменше два принципи анімації (наприклад, Squash and Stretch, Slow In / Slow Out, Anticipation — підготовка дії).</li>
+<li>Використано шари та щонайменше один модифікатор Grease Pencil (<strong>Build</strong>, <strong>Noise</strong> (Шум), <strong>Time Offset</strong> (Зсув часу)).</li>
+<li>Ролик відрендерено у MPEG-4 (24 fps), збережено файли .mp4 і .blend, додано 2–3 речення про ідею.</li>
+</ol><div class="note"><p><em><strong>Примітка:</strong> модифікатор <strong>Noise</strong> (Шум) з невеликою силою робить лінії «тремтячими», як у мальованому мультфільмі, а <strong>Time Offset</strong> (Зсув часу) дозволяє зсунути цикл анімації для копій — наприклад, щоб зграя пташок махала крилами не синхронно.</em></p></div><p><strong>Приклад:</strong></p><figure class="shot"><img alt="" height="258" loading="lazy" src="assets/img/doc/pr-image169.webp" width="1400"/><figcaption>Рис. 8. Приклад виконання: анімований логотип (коло — ключі Scale, лінія і літери — модифікатор Build)</figcaption></figure></section><section class="topic" id="submit"><div class="topic-head"><span class="topic-num">✓</span><h2>Контрольні запитання</h2></div>
+<ol class="questions"><li>Що таке ключовий і проміжний кадр? Хто створює проміжні кадри в Blender?</li><li>Скільки кадрів містить 4-секундна анімація при 24 fps?</li><li>Чим анімація трансформацій відрізняється від покадрової анімації в Grease Pencil? Наведіть приклади з роботи.</li><li>Як вставити ключ на властивість Location (Положення)? Як видалити ключ?</li><li>Чим Insert Blank Keyframe (Shift + I) відрізняється від Duplicate Active Keyframe?</li><li>Для чого потрібна калька Onion Skin? Якими кольорами вона показує попередні й наступні кадри?</li><li>Як працюють Interpolate (Ctrl + E) та Interpolate Sequence (Shift + Ctrl + E)? За якої умови інтерполяція коректна?</li><li>Як типи інтерполяції Constant, Linear і Bezier впливають на рух? Де їх змінюють?</li><li>Як зробити рух циклічним?</li><li>Які принципи анімації використано в стрибку м’ячика?</li><li>Як за допомогою модифікатора Build створити ефект «написання» тексту?</li><li>Як виконати рендер анімації у відеофайл MPEG-4?</li></ol>
+</section></main><nav class="lecture-nav" aria-label="Навігація між сторінками"><a class="prev" href="practical-09.html"><small>← Практична 9</small><b>Моделювання та текстурування 3D-об’єкта</b></a><a class="next" href="practical-11.html"><small>Практична 11 →</small><b>Анімація персонажів та рендеринг тривимірної сцени</b></a></nav>
+<footer>
+  <span class="addr">© 2026 <b>Київський професійно-педагогічний фаховий коледж імені Антона Макаренка</b> · 01135 м. Київ, вул. В. Чорновола, 24</span>
+  <button class="reset-btn" id="resetBtn" type="button">↺ скинути прогрес</button>
+</footer>
+</div>
+</div>
+<button class="to-top" type="button" aria-label="Нагору">↑</button>
+<script src="assets/js/course.js"></script>
+<script src="assets/js/lecture.js"></script>
+</body>
+</html>

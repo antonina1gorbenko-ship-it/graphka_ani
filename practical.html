@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Практичні роботи · Комп’ютерна графіка та анімація</title>
+<meta name="description" content="Електронний посібник «Комп’ютерна графіка та анімація»: Практичні роботи">
+<meta name="theme-color" content="#4A1FA8">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>try{var t=localStorage.getItem('kga-theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+</head>
+<body data-page="practical">
+<a class="skip" href="#content">Перейти до змісту</a>
+
+<div class="course-bar">
+  <div class="course-bar-inner">
+    <button class="bar-btn menu-btn" id="menuToggle" type="button" aria-controls="sidebar" aria-expanded="false">☰ <span class="lbl">Меню</span></button>
+    <a class="course-home" href="index.html" title="На головну сторінку">
+      <span class="logo">КГА</span><span class="t">Комп’ютерна графіка та анімація<small>Електронний посібник</small></span>
+    </a>
+    <div class="course-actions">
+      <button class="bar-btn" id="themeToggle" type="button" aria-label="Змінити тему оформлення">◐ <span class="lbl">Тема</span></button>
+    </div>
+  </div>
+</div>
+
+<div class="layout">
+<aside class="sidebar" id="sidebar" aria-label="Розділи посібника">
+<div class="side-title">Розділи посібника</div><ul class="side-nav">
+<li><a href="index.html"><span class="ic">⌂</span>Головна</a></li>
+<li><a href="annotation.html"><span class="ic">✦</span>Анотація</a></li>
+<li><a href="program.html"><span class="ic">☷</span>Навчальна програма</a></li>
+<li><a href="criteria.html"><span class="ic">★</span>Критерії оцінювання</a></li>
+<li><details><summary><a href="theory.html"><span class="ic">▤</span>Теоретичний матеріал</a></summary><ul class="sub"><li><a href="lecture-01.html" class="" data-page="lecture-01"><span class="n">01</span>Поняття про комп’ютерну графіку та її види<span class="done">✓</span></a></li><li><a href="lecture-02.html" class="" data-page="lecture-02"><span class="n">02</span>Програмне забезпечення для створення та обробки зображень растрової графіки<span class="done">✓</span></a></li><li><a href="lecture-03.html" class="" data-page="lecture-03"><span class="n">03</span>Інструменти пошарової обробки та корекції зображень у растровій графіці<span class="done">✓</span></a></li><li><a href="lecture-04.html" class="" data-page="lecture-04"><span class="n">04</span>Програмне забезпечення для створення та обробки зображень векторної графіки<span class="done">✓</span></a></li><li><a href="lecture-05.html" class="" data-page="lecture-05"><span class="n">05</span>Композиція, шари та спецефекти у векторній графіці<span class="done">✓</span></a></li><li><a href="lecture-06.html" class="" data-page="lecture-06"><span class="n">06</span>Типографіка в графічному дизайні<span class="done">✓</span></a></li><li><a href="lecture-07.html" class="" data-page="lecture-07"><span class="n">07</span>Поняття тривимірної графіки та інтерфейс редактора Blender<span class="done">✓</span></a></li><li><a href="lecture-08.html" class="" data-page="lecture-08"><span class="n">08</span>Побудова та трансформація тривимірних об’єктів<span class="done">✓</span></a></li><li><a href="lecture-09.html" class="" data-page="lecture-09"><span class="n">09</span>Моделювання та текстурування<span class="done">✓</span></a></li><li><a href="lecture-10.html" class="" data-page="lecture-10"><span class="n">10</span>Основи двовимірної (2D) анімації<span class="done">✓</span></a></li><li><a href="lecture-11.html" class="" data-page="lecture-11"><span class="n">11</span>Основи тривимірної (3D) анімації<span class="done">✓</span></a></li><li><a href="lecture-12.html" class="" data-page="lecture-12"><span class="n">12</span>Анімація персонажів, ефекти та рендеринг тривимірної сцени<span class="done">✓</span></a></li></ul></details></li>
+<li><details open><summary><a href="practical.html" class="active"><span class="ic">⚒</span>Практичні роботи</a></summary><ul class="sub"><li><a href="practical-01.html" class="" data-page="practical-01"><span class="n">ПР1</span>Визначення колірних моделей та форматів графічних файлів<span class="done">✓</span></a></li><li><a href="practical-02.html" class="" data-page="practical-02"><span class="n">ПР2</span>Створення та редагування растрового зображення в GIMP/Photopea<span class="done">✓</span></a></li><li><a href="practical-03.html" class="" data-page="practical-03"><span class="n">ПР3</span>Пошарова обробка та корекція растрового зображення<span class="done">✓</span></a></li><li><a href="practical-04.html" class="" data-page="practical-04"><span class="n">ПР4</span>Створення векторної ілюстрації в Inkscape<span class="done">✓</span></a></li><li><a href="practical-05.html" class="" data-page="practical-05"><span class="n">ПР5</span>Робота з текстом в редакторі Inkscape<span class="done">✓</span></a></li><li><a href="practical-06.html" class="" data-page="practical-06"><span class="n">ПР6</span>Створення текстової композиції з використанням правил типографіки<span class="done">✓</span></a></li><li><a href="practical-07.html" class="" data-page="practical-07"><span class="n">ПР7</span>Знайомство з інтерфейсом Blender. Створення геометричних примітивів<span class="done">✓</span></a></li><li><a href="practical-08.html" class="" data-page="practical-08"><span class="n">ПР8</span>Побудова та трансформація тривимірних об’єктів<span class="done">✓</span></a></li><li><a href="practical-09.html" class="" data-page="practical-09"><span class="n">ПР9</span>Моделювання та текстурування 3D-об’єкта<span class="done">✓</span></a></li><li><a href="practical-10.html" class="" data-page="practical-10"><span class="n">ПР10</span>Створення 2D-анімації за допомогою ключових кадрів<span class="done">✓</span></a></li><li><a href="practical-11.html" class="" data-page="practical-11"><span class="n">ПР11</span>Анімація персонажів та рендеринг тривимірної сцени<span class="done">✓</span></a></li></ul></details></li>
+<li><a href="self-study.html"><span class="ic">✎</span>Самостійна робота</a></li>
+<li><a href="control-work.html"><span class="ic">◎</span>Контрольна робота</a></li>
+<li><a href="glossary.html"><span class="ic">Аа</span>Глосарій</a></li>
+<li><a href="sources.html"><span class="ic">❏</span>Використані джерела</a></li>
+<li><a href="author.html"><span class="ic">☺</span>Укладач</a></li>
+</ul><div class="side-foot">Спеціальність 015 Професійна освіта (015.39 Цифрові технології) / А5.39<br>Фаховий молодший бакалавр</div></aside>
+<div class="scrim"></div>
+<div class="content" id="content">
+<header class="hero">
+  <img class="hero-net" src="assets/img/hero-net.svg" alt="" aria-hidden="true">
+  
+  <div class="hero-inner">
+    <span class="eyebrow">Практичні роботи</span>
+    <h1>Практичні <span class="hl">роботи</span></h1>
+    <p class="theme">Покрокові інструкції з ілюстраціями для Photopea, GIMP, Inkscape та Blender. Кожна робота має чотири рівні складності.</p>
+    
+  </div>
+</header>
+<nav class="toc-bar" aria-label="Зміст сторінки">
+  <div class="toc-inner"><a href="#list" data-toc="list">Перелік робіт</a><a href="#intro" data-toc="intro">Загальні вказівки</a><a href="#criteria" data-toc="criteria">Критерії</a><a href="#exercises" data-toc="exercises">Вправи для очей</a><span class="toc-progress" id="tocProgress">прогрес: <b>0%</b></span></div>
+  <div class="progress-track"><div class="fill" id="progressFill"></div></div>
+</nav>
+<main>
+<section class="topic" id="list"><div class="topic-head"><span class="topic-num">⚒</span><h2>Перелік практичних робіт</h2></div>
+<div class="catalog"><a href="practical-01.html" data-page="practical-01"><span class="num">01</span><span class="tt"><b>Визначення колірних моделей та форматів графічних файлів</b><span>До лекції 1 · 4 рівні складності</span></span><span class="go">виконати →</span></a><a href="practical-02.html" data-page="practical-02"><span class="num">02</span><span class="tt"><b>Створення та редагування растрового зображення в GIMP/Photopea</b><span>До лекції 2 · 4 рівні складності</span></span><span class="go">виконати →</span></a><a href="practical-03.html" data-page="practical-03"><span class="num">03</span><span class="tt"><b>Пошарова обробка та корекція растрового зображення</b><span>До лекції 3 · 4 рівні складності</span></span><span class="go">виконати →</span></a><a href="practical-04.html" data-page="practical-04"><span class="num">04</span><span class="tt"><b>Створення векторної ілюстрації в Inkscape</b><span>До лекції 4 · 4 рівні складності</span></span><span class="go">виконати →</span></a><a href="practical-05.html" data-page="practical-05"><span class="num">05</span><span class="tt"><b>Робота з текстом в редакторі Inkscape</b><span>До лекції 5 · 4 рівні складності</span></span><span class="go">виконати →</span></a><a href="practical-06.html" data-page="practical-06"><span class="num">06</span><span class="tt"><b>Створення текстової композиції з використанням правил типографіки</b><span>До лекції 6 · 4 рівні складності</span></span><span class="go">виконати →</span></a><a href="practical-07.html" data-page="practical-07"><span class="num">07</span><span class="tt"><b>Знайомство з інтерфейсом Blender. Створення геометричних примітивів</b><span>До лекції 7 · 4 рівні складності</span></span><span class="go">виконати →</span></a><a href="practical-08.html" data-page="practical-08"><span class="num">08</span><span class="tt"><b>Побудова та трансформація тривимірних об’єктів</b><span>До лекції 8 · 4 рівні складності</span></span><span class="go">виконати →</span></a><a href="practical-09.html" data-page="practical-09"><span class="num">09</span><span class="tt"><b>Моделювання та текстурування 3D-об’єкта</b><span>До лекції 9 · 4 рівні складності</span></span><span class="go">виконати →</span></a><a href="practical-10.html" data-page="practical-10"><span class="num">10</span><span class="tt"><b>Створення 2D-анімації за допомогою ключових кадрів</b><span>До лекції 10 · 4 рівні складності</span></span><span class="go">виконати →</span></a><a href="practical-11.html" data-page="practical-11"><span class="num">11</span><span class="tt"><b>Анімація персонажів та рендеринг тривимірної сцени</b><span>До лекції 12 · 4 рівні складності</span></span><span class="go">виконати →</span></a></div></section>
+<section class="topic" id="intro"><div class="topic-head"><span class="topic-num">01</span><h2>Загальні вказівки</h2></div>
+<p>Метою вивчення дисципліни «Комп’ютерна графіка та анімація» є ознайомлення здобувачів освіти з основними принципами комп’ютерної графіки та формування вмінь створювати статичні зображення, векторні ілюстрації, тривимірні моделі й анімовані ролики за допомогою сучасних програмних продуктів.</p>
+<p>Методичні рекомендації містять інструкції для виконання практичних робіт у комп’ютерному кабінеті з використанням безкоштовних і доступних програмних засобів: онлайн-редактора Photopea та графічного редактора GIMP (растрова графіка), редактора Inkscape (векторна графіка) та редактора тривимірної графіки Blender.</p>
+<p>Кожна практична робота містить тему, мету, теоретичні відомості, хід виконання роботи та контрольні запитання. Хід виконання роботи диференційовано за чотирма рівнями складності — початковим, середнім, достатнім і високим, — що дає змогу здобувачу освіти обирати або послідовно виконувати завдання відповідно до власного темпу засвоєння матеріалу, а викладачу — гнучко оцінювати індивідуальний прогрес.</p>
+<p>Щоб якісно виконати практичну роботу, потрібно попередньо підготуватися до неї: ознайомитися з теоретичними відомостями, ходом роботи відповідного рівня складності та контрольними запитаннями.</p>
+<p>Звіт про виконання практичної роботи оформлюється в електронному вигляді (файли проєктів) та містить: тему роботи, рівень складності виконаного завдання, збережені файли на кожному етапі, а також письмові відповіді на контрольні запитання.</p>
+<p>Цей посібник допоможе викладачам дисципліни «Комп’ютерна графіка та анімація» організувати виконання практичних робіт відповідно до робочої програми навчальної дисципліни.</p>
+</section>
+<section class="topic" id="criteria"><div class="topic-head"><span class="topic-num">02</span><h2>Критерії оцінювання практичних робіт</h2></div>
+<p>Оцінювання практичних робіт здійснюється відповідно до чинних критеріїв оцінювання навчальних досягнень здобувачів освіти.</p>
+<p>Кожна практична робота оцінюється за п’ятибальною шкалою: виконання практичного завдання оцінюється в чотири бали (залежно від досягнутого рівня складності – початкового, середнього, достатнього чи високого), захист роботи за контрольними запитаннями – одним балом. Відповіді мають бути чіткими та обґрунтованими.</p>
+<p><strong>Таблиця 1</strong></p>
+<p><strong>Критерії оцінювання</strong></p>
+<div class="table-wrap"><table>
+
+<thead>
+<tr>
+<th><strong>Оцінка</strong></th>
+<th><strong>Критерії</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Відмінно (5)</strong></td>
+<td>Виконано завдання високого рівня складності (4 бали): результат повністю відповідає технічним вимогам, роботу виконано самостійно й творчо. Відповіді на контрольні запитання ґрунтовні, з прикладами практичного застосування (1 бал).</td>
+</tr>
+<tr>
+<td><strong>Добре (4)</strong></td>
+<td>Виконано завдання достатнього рівня складності (3 бали), можливі незначні технічні неточності. Відповіді на контрольні запитання правильні (1 бал).</td>
+</tr>
+<tr>
+<td><strong>Задовільно (3)</strong></td>
+<td>Виконано завдання середнього рівня складності (2 бали) або завдання вищого рівня зі суттєвими недоліками. Відповіді на контрольні запитання правильні, але неповні (1 бал).</td>
+</tr>
+<tr>
+<td><strong>Незадовільно (1–2)</strong></td>
+<td>Виконано лише завдання початкового рівня складності (1 бал) або роботу виконано не в повному обсязі, зі значними помилками. Відповіді на контрольні запитання неповні або відсутні (0–1 бал).</td>
+</tr>
+<tr>
+<td><strong>Незадовільно (0)</strong></td>
+<td>Роботу не виконано або виявлено порушення академічної доброчесності (копіювання роботи іншого здобувача освіти, використання чужих файлів без посилання на джерело).</td>
+</tr>
+</tbody>
+</table></div>
+<p>Рекомендований розподіл балів за рівнями складності: виконання завдання початкового рівня – 1 бал, середнього – 2 бали, достатнього – 3 бали, високого – 4 бали (у межах чотирьох балів за практичну частину роботи). Здобувач освіти може виконати завдання одного, обраного ним, рівня складності або послідовно перейти до наступного рівня для отримання вищого бала.</p>
+</section>
+<section class="topic" id="exercises"><div class="topic-head"><span class="topic-num">03</span><h2>Вправи для зняття втоми</h2></div>
+<p>Вправи виконуються сидячи в зручній позі, хребет прямий, очі відкриті, погляд – прямо, відвернувшись від комп’ютера.</p>
+<p><strong>Варіант 1.</strong></p>
+<ul><li>Погляд спрямовувати вліво-вправо, вправо-прямо, угору-прямо, додолу-прямо без затримки в кожному положенні. Повторити 5 разів і 5 разів у зворотному напрямі.</li><li>Закрити очі на рахунок «раз-два», відкрити очі і подивитися на кінчик носа на рахунок «три-чотири».</li><li>Кругові рухи очей: до 5 кругів вліво і вправо.</li></ul>
+<p><strong>Варіант 2.</strong></p>
+<ul><li>Швидко кліпати очима протягом 15 с.</li><li>Заплющити очі. Не відкриваючи очей, начебто подивитися ліворуч на рахунок «раз-чотири», повернутися у вихідне положення. Так само подивитися праворуч на рахунок «п’ять-вісім» і повернутися у вихідне положення. Повторити 5 разів.</li><li>Спокійно посидіти із заплющеними очима, розслабившись протягом 5 с.</li></ul>
+<p><strong>Варіант 3.</strong></p>
+<ul><li>Вихідне положення – сидячи на стільці. Витягнути і розчепірити пальці так, щоб відчути напруження. Затримати протягом 5 с, розслабити, а потім зігнути пальці. Повторити вправу 5 разів.</li><li>Повільно і плавно опустити підборіддя, залишатися в такому положенні 2–3 с і розслабитися.</li><li>Сидячи на стільці, піднести руки якомога вище, потім плавно опустити їх додолу, розслабити. Повторити вправу 5 разів.</li></ul>
+<p>Рекомендовано виконувати комплекс вправ кожні 20–25 хвилин безперервної роботи за комп’ютером.</p>
+</section>
+</main>
+<footer>
+  <span class="addr">© 2026 <b>Київський професійно-педагогічний фаховий коледж імені Антона Макаренка</b> · 01135 м. Київ, вул. В. Чорновола, 24</span>
+  
+</footer>
+</div>
+</div>
+<button class="to-top" type="button" aria-label="Нагору">↑</button>
+<script src="assets/js/course.js"></script>
+<script src="assets/js/lecture.js"></script>
+</body>
+</html>

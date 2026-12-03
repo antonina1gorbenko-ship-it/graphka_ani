@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Практична робота № 9. Моделювання та текстурування 3D-об’єкта · Комп’ютерна графіка та анімація</title>
+<meta name="description" content="Електронний посібник «Комп’ютерна графіка та анімація»: Практична робота № 9. Моделювання та текстурування 3D-об’єкта">
+<meta name="theme-color" content="#4A1FA8">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>try{var t=localStorage.getItem('kga-theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+</head>
+<body data-page="practical-09">
+<a class="skip" href="#content">Перейти до змісту</a>
+
+<div class="course-bar">
+  <div class="course-bar-inner">
+    <button class="bar-btn menu-btn" id="menuToggle" type="button" aria-controls="sidebar" aria-expanded="false">☰ <span class="lbl">Меню</span></button>
+    <a class="course-home" href="index.html" title="На головну сторінку">
+      <span class="logo">КГА</span><span class="t">Комп’ютерна графіка та анімація<small>Електронний посібник</small></span>
+    </a>
+    <div class="course-actions">
+      <button class="bar-btn" id="themeToggle" type="button" aria-label="Змінити тему оформлення">◐ <span class="lbl">Тема</span></button>
+    </div>
+  </div>
+</div>
+
+<div class="layout">
+<aside class="sidebar" id="sidebar" aria-label="Розділи посібника">
+<div class="side-title">Розділи посібника</div><ul class="side-nav">
+<li><a href="index.html"><span class="ic">⌂</span>Головна</a></li>
+<li><a href="annotation.html"><span class="ic">✦</span>Анотація</a></li>
+<li><a href="program.html"><span class="ic">☷</span>Навчальна програма</a></li>
+<li><a href="criteria.html"><span class="ic">★</span>Критерії оцінювання</a></li>
+<li><details><summary><a href="theory.html"><span class="ic">▤</span>Теоретичний матеріал</a></summary><ul class="sub"><li><a href="lecture-01.html" class="" data-page="lecture-01"><span class="n">01</span>Поняття про комп’ютерну графіку та її види<span class="done">✓</span></a></li><li><a href="lecture-02.html" class="" data-page="lecture-02"><span class="n">02</span>Програмне забезпечення для створення та обробки зображень растрової графіки<span class="done">✓</span></a></li><li><a href="lecture-03.html" class="" data-page="lecture-03"><span class="n">03</span>Інструменти пошарової обробки та корекції зображень у растровій графіці<span class="done">✓</span></a></li><li><a href="lecture-04.html" class="" data-page="lecture-04"><span class="n">04</span>Програмне забезпечення для створення та обробки зображень векторної графіки<span class="done">✓</span></a></li><li><a href="lecture-05.html" class="" data-page="lecture-05"><span class="n">05</span>Композиція, шари та спецефекти у векторній графіці<span class="done">✓</span></a></li><li><a href="lecture-06.html" class="" data-page="lecture-06"><span class="n">06</span>Типографіка в графічному дизайні<span class="done">✓</span></a></li><li><a href="lecture-07.html" class="" data-page="lecture-07"><span class="n">07</span>Поняття тривимірної графіки та інтерфейс редактора Blender<span class="done">✓</span></a></li><li><a href="lecture-08.html" class="" data-page="lecture-08"><span class="n">08</span>Побудова та трансформація тривимірних об’єктів<span class="done">✓</span></a></li><li><a href="lecture-09.html" class="" data-page="lecture-09"><span class="n">09</span>Моделювання та текстурування<span class="done">✓</span></a></li><li><a href="lecture-10.html" class="" data-page="lecture-10"><span class="n">10</span>Основи двовимірної (2D) анімації<span class="done">✓</span></a></li><li><a href="lecture-11.html" class="" data-page="lecture-11"><span class="n">11</span>Основи тривимірної (3D) анімації<span class="done">✓</span></a></li><li><a href="lecture-12.html" class="" data-page="lecture-12"><span class="n">12</span>Анімація персонажів, ефекти та рендеринг тривимірної сцени<span class="done">✓</span></a></li></ul></details></li>
+<li><details open><summary><a href="practical.html"><span class="ic">⚒</span>Практичні роботи</a></summary><ul class="sub"><li><a href="practical-01.html" class="" data-page="practical-01"><span class="n">ПР1</span>Визначення колірних моделей та форматів графічних файлів<span class="done">✓</span></a></li><li><a href="practical-02.html" class="" data-page="practical-02"><span class="n">ПР2</span>Створення та редагування растрового зображення в GIMP/Photopea<span class="done">✓</span></a></li><li><a href="practical-03.html" class="" data-page="practical-03"><span class="n">ПР3</span>Пошарова обробка та корекція растрового зображення<span class="done">✓</span></a></li><li><a href="practical-04.html" class="" data-page="practical-04"><span class="n">ПР4</span>Створення векторної ілюстрації в Inkscape<span class="done">✓</span></a></li><li><a href="practical-05.html" class="" data-page="practical-05"><span class="n">ПР5</span>Робота з текстом в редакторі Inkscape<span class="done">✓</span></a></li><li><a href="practical-06.html" class="" data-page="practical-06"><span class="n">ПР6</span>Створення текстової композиції з використанням правил типографіки<span class="done">✓</span></a></li><li><a href="practical-07.html" class="" data-page="practical-07"><span class="n">ПР7</span>Знайомство з інтерфейсом Blender. Створення геометричних примітивів<span class="done">✓</span></a></li><li><a href="practical-08.html" class="" data-page="practical-08"><span class="n">ПР8</span>Побудова та трансформація тривимірних об’єктів<span class="done">✓</span></a></li><li><a href="practical-09.html" class="active" data-page="practical-09"><span class="n">ПР9</span>Моделювання та текстурування 3D-об’єкта<span class="done">✓</span></a></li><li><a href="practical-10.html" class="" data-page="practical-10"><span class="n">ПР10</span>Створення 2D-анімації за допомогою ключових кадрів<span class="done">✓</span></a></li><li><a href="practical-11.html" class="" data-page="practical-11"><span class="n">ПР11</span>Анімація персонажів та рендеринг тривимірної сцени<span class="done">✓</span></a></li></ul></details></li>
+<li><a href="self-study.html"><span class="ic">✎</span>Самостійна робота</a></li>
+<li><a href="control-work.html"><span class="ic">◎</span>Контрольна робота</a></li>
+<li><a href="glossary.html"><span class="ic">Аа</span>Глосарій</a></li>
+<li><a href="sources.html"><span class="ic">❏</span>Використані джерела</a></li>
+<li><a href="author.html"><span class="ic">☺</span>Укладач</a></li>
+</ul><div class="side-foot">Спеціальність 015 Професійна освіта (015.39 Цифрові технології) / А5.39<br>Фаховий молодший бакалавр</div></aside>
+<div class="scrim"></div>
+<div class="content" id="content">
+<header class="hero">
+  <img class="hero-net" src="assets/img/hero-net.svg" alt="" aria-hidden="true">
+  
+  <div class="hero-inner">
+    <span class="eyebrow">Практична робота № 9</span>
+    <h1>Моделювання та текстурування <span class="hl">3D-об’єкта</span></h1>
+    
+    <div class="meta-row"><span class="meta-chip">◷ <b>2 год</b></span><a class="meta-chip" href="lecture-09.html">▤ Лекція <b>9</b></a><a class="meta-chip" href="practical.html#criteria">★ Критерії оцінювання</a></div>
+  </div>
+</header>
+<nav class="toc-bar" aria-label="Зміст сторінки">
+  <div class="toc-inner"><a href="#theory" data-toc="theory">Теоретичні відомості</a><a href="#work" data-toc="work">Хід виконання роботи</a><a href="#lvl1" data-toc="lvl1">Початковий рівень</a><a href="#lvl2" data-toc="lvl2">Середній рівень</a><a href="#lvl3" data-toc="lvl3">Достатній рівень</a><a href="#lvl4" data-toc="lvl4">Високий рівень</a><a href="#submit" data-toc="submit">Контрольні запитання</a><span class="toc-progress" id="tocProgress">прогрес: <b>0%</b></span></div>
+  <div class="progress-track"><div class="fill" id="progressFill"></div></div>
+</nav>
+<main><div class="goal"><h2>Мета та засоби</h2><dl><dt>Мета</dt><dd>навчитися створювати тіла обертання на основі 2D-профілю за допомогою модифікатора Screw (Гвинт), доповнювати їх деталями булевими операціями та полігональним моделюванням, працювати з матеріалами, процедурними й растровими текстурами та UV-координатами на прикладі шахового набору й дошки; застосовувати принципи неруйнівного моделювання; розвивати просторове мислення, точність і естетичний смак.</dd></dl></div><section class="topic" id="theory"><div class="topic-head"><span class="topic-num">01</span><h2>Теоретичні відомості</h2></div><p><strong>Тіла обертання</strong> — об’єкти з осьовою симетрією: вази, келихи, пляшки, колони, деталі механізмів і більшість шахових фігур. Їх не моделюють «по колу» вручну, а креслять лише <strong>половину силуету — 2D-профіль</strong> — і обертають його навколо осі. У Blender для цього використовують модифікатор <strong>Screw</strong> (Гвинт) із групи <strong>Generate</strong> (Генерування).</p><figure class="shot"><img alt="" height="311" loading="lazy" src="assets/img/doc/pr-image153.webp" width="565"/><figcaption>Рис. 1. Референс: силуети шахових фігур (король, ферзь, слон, кінь, тура, пішак)</figcaption></figure><p><strong>Параметри модифікатора Screw</strong> (рис. 2):</p><ul>
+<li><strong>Angle</strong> (Кут) — кут обертання профілю; 360° дає замкнене тіло, 180° — половину;</li>
+<li><strong>Screw</strong> (Гвинт) — зсув профілю вздовж осі за один оберт; для шахових фігур — 0, а ненульове значення разом з <strong>Iterations</strong> (Ітерації) дає пружину, різьбу, гвинтові сходи;</li>
+<li><strong>Axis</strong> (Вісь) — вісь обертання, зазвичай <strong>Z</strong>; <strong>Axis Object</strong> (Об’єкт осі) дозволяє обертати навколо іншого об’єкта;</li>
+<li><strong>Steps Viewport / Render</strong> (Кроки у вікні / у рендері) — кількість сегментів по колу: більше — плавніше, але «важче»;</li>
+<li><strong>Merge</strong> (Злиття) — зварює вершини, що лежать на осі, щоб у центрі не було шва чи отвору;</li>
+<li><strong>Calc Order</strong>, <strong>Flip</strong> (Порядок обчислення, Віддзеркалити) — виправляють «вивернуті» нормалі, якщо модель виглядає темною.</li>
+</ul><figure class="shot"><img alt="" height="374" loading="lazy" src="assets/img/doc/pr-image154.webp" width="984"/><figcaption>Рис. 2. Вплив параметрів модифікатора Screw (Гвинт)</figcaption></figure><p><strong>Правило профілю:</strong> перша й остання вершини мають <strong>точно лежати на осі Z</strong> (X = 0). Якщо вершина трохи відступає від осі, у верхівці чи основі залишиться отвір. Профіль креслять у виді спереду (<strong>Numpad 1</strong>) за референсом (рис. 1), рухаючись знизу вгору: підставка → ніжка → комірець → голова.</p><p><strong>Неруйнівне моделювання.</strong> Screw, <strong>Subdivision Surface</strong> (Поверхня підрозділення), <strong>Boolean</strong> (Булеві операції), <strong>Solidify</strong> (Товщина), <strong>Bevel</strong> (Фаска) та <strong>Array</strong> (Масив) не змінюють вихідну геометрію: профіль можна редагувати будь-коли, а форма перебудується автоматично. Тому модифікатори застосовують (<strong>Apply</strong>) лише тоді, коли модель остаточно готова.</p><p><strong>Текстурування.</strong> Колір і вигляд поверхні задають матеріалом <strong>Principled BSDF</strong> (Універсальний BSDF). Лакована фігура — це <strong>Roughness</strong> (Шорсткість) ≈ 0.2 і <strong>Coat Weight</strong> (Вага покриття) 0.5–0.7. Візерунок поверхні задають текстурами: <strong>процедурними</strong> (Checker — шахівниця, Wave — волокна дерева, Noise — мармур), які обчислюються формулою, або <strong>растровими</strong> (<strong>Image Texture</strong> — фото чи малюнок), які накладаються за <strong>UV-координатами</strong>. У площини UV-розгортка вже є: зображення розтягується на всю її поверхню, тому пропорції площини мають збігатися з пропорціями зображення.</p><p><em>Таблиця 1. Основні команди роботи</em></p><div class="table-wrap"><table>
+
+<thead>
+<tr>
+<th><strong>Команда</strong></th>
+<th><strong>Дія</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Shift + A → Image → Reference</strong></td>
+<td>додати зображення-референс (Зображення → Референс)</td>
+</tr>
+<tr>
+<td><strong>Tab, A, M → At Center</strong></td>
+<td>злити всі вершини куба в одну (Злити → У центр)</td>
+</tr>
+<tr>
+<td><strong>E</strong></td>
+<td>Extrude (Видавлювання): продовжити профіль новою вершиною</td>
+</tr>
+<tr>
+<td><strong>G X / G Z, Ctrl</strong></td>
+<td>рух уздовж осі; Ctrl — прив’язка до кроку сітки</td>
+</tr>
+<tr>
+<td><strong>N → Item → Vertex</strong></td>
+<td>точні координати вершини (Елемент → Вершина)</td>
+</tr>
+<tr>
+<td><strong>Ctrl + R</strong></td>
+<td>Loop Cut (Петльовий розріз) — додати кільце ребер</td>
+</tr>
+<tr>
+<td><strong>G G</strong></td>
+<td>Edge / Vertex Slide (Ковзання ребра / вершини)</td>
+</tr>
+<tr>
+<td><strong>F</strong></td>
+<td>Fill (Заповнити): ребро або грань із виділених вершин</td>
+</tr>
+<tr>
+<td><strong>Z → Wireframe</strong></td>
+<td>каркасний режим перегляду (Каркас)</td>
+</tr>
+<tr>
+<td><strong>Shift + D / Alt + D</strong></td>
+<td>Duplicate / Duplicate Linked (Дублювати / Зв’язаний дублікат)</td>
+</tr>
+<tr>
+<td><strong>Ctrl + J</strong></td>
+<td>Join (Об’єднати) виділені об’єкти</td>
+</tr>
+<tr>
+<td><strong>Ctrl + A</strong></td>
+<td>Apply (Застосувати): масштаб або модифікатор</td>
+</tr>
+<tr>
+<td><strong>Ctrl + L → Link Materials</strong></td>
+<td>передати матеріал активного об’єкта виділеним (Зв’язати матеріали)</td>
+</tr>
+<tr>
+<td><strong>Ctrl + Alt + Numpad 0</strong></td>
+<td>камера за поточним видом</td>
+</tr>
+<tr>
+<td><strong>F12</strong></td>
+<td>Render Image (Рендерити зображення)</td>
+</tr>
+</tbody>
+</table></div><p><strong>Корисні ресурси:</strong> модифікатор Screw — https://docs.blender.org/manual/uk/latest/modeling/modifiers/generate/screw.html; модифікатор Boolean — https://docs.blender.org/manual/uk/latest/modeling/modifiers/generate/booleans.html; вузол Image Texture — https://docs.blender.org/manual/uk/latest/render/shader_nodes/textures/image.html.</p></section><section class="topic" id="work"><div class="topic-head"><span class="topic-num">02</span><h2>Хід виконання роботи</h2></div><div class="note"><p><em><strong>Примітка:</strong> у кроках команди подано так, як вони звучать в англомовному інтерфейсі Blender, а в дужках — їх український переклад. Розміри задано в метрах (m); одна клітинка дошки — 1 m. Дробову частину вводять через крапку.</em></p></div><div class="level level-1" id="lvl1"><span class="lv"><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><h3>Початковий рівень складності</h3></div><h4 class="step-h">Завдання 1. Пішак: від профілю до тіла обертання</h4><h4 class="step-h">1. Підготовка сцени та референс</h4><ol>
+<li>Створіть новий файл: <strong>File → New → General</strong> (Файл → Новий → Загальний). Перейдіть у вид спереду (<strong>Numpad 1</strong>).</li>
+</ol><ol>
+<li>Додайте референс: <strong>Shift + A → Image → Reference</strong> (Зображення → Референс) — файл із рис. 1. Масштабуйте його (<strong>S</strong>) так, щоб висота пішака була приблизно 1 m, і підніміть над площиною (<strong>G Z</strong>). Сумістіть вісь пішака з віссю Z.</li>
+<li>На вкладці <strong>Object Data Properties</strong> (Властивості даних об’єкта) референсу зменшіть <strong>Opacity</strong> (Непрозорість) до 0.5. В <strong>Outliner</strong> (Структура сцени) відкрийте <strong>Filter</strong> (Фільтр), увімкніть значок <strong>Selectable</strong> (Можливість виділення) і вимкніть його навпроти референсу — тепер він не виділятиметься випадково.</li>
+</ol><h4 class="step-h">2. Профіль пішака</h4><ol start="3">
+<li>Виділіть стандартний куб, перейдіть у режим редагування (<strong>Tab</strong>), виділіть усе (<strong>A</strong>) і злийте вершини: <strong>M → At Center</strong> (Злити → У центр). Від куба залишиться одна вершина в центрі світу.</li>
+<li>Перейдіть у режим вершин (<strong>1</strong>). Видавіть вершину вправо: <strong>E X 0.36 Enter</strong> — це радіус підставки. Далі, натискаючи <strong>E</strong> і переміщуючи мишею, обведіть праву половину силуету пішака: підставка → ніжка → комірець → голова (рис. 3, а).</li>
+<li>Завершіть профіль на осі: виділіть останню вершину і на панелі <strong>N → Item</strong> (Елемент) задайте <strong>Vertex X</strong> (Вершина X) = 0. Перевірте так само першу вершину.</li>
+</ol><div class="note"><p><em><strong>Примітка:</strong> для дуги голови зручно створювати вершини частіше — 6–8 точок на півколо. Якщо вершина «вискочила» з площини, задайте їй <strong>Vertex Y</strong> = 0.</em></p></div><h4 class="step-h">3. Модифікатор Screw</h4><ol start="6">
+<li>Поверніться в режим об’єкта (<strong>Tab</strong>) і додайте <strong>Add Modifier → Generate → Screw</strong> (Додати модифікатор → Генерування → Гвинт).</li>
+<li>Налаштуйте: <strong>Angle</strong> (Кут) = 360°, <strong>Screw</strong> (Гвинт) = 0, <strong>Iterations</strong> (Ітерації) = 1, <strong>Axis</strong> (Вісь) — Z, <strong>Steps Viewport</strong> (Кроки у вікні) = 32, <strong>Render</strong> = 32, увімкніть <strong>Merge</strong> (Злиття) і <strong>Smooth Shading</strong> (Гладке затінення) (рис. 3, б).</li>
+<li>Якщо поверхня темна чи «вивернута», увімкніть <strong>Flip</strong> (Віддзеркалити) у модифікаторі.</li>
+<li>Додайте <strong>Add Modifier → Generate → Subdivision Surface</strong> (Поверхня підрозділення), <strong>Levels Viewport</strong> (Рівні у вікні) = 2 (рис. 3, в). Щоб окремі краї (підставка, комірець) лишилися чіткими, у режимі редагування додайте поруч із ними вершини або петлі (<strong>Ctrl + R</strong>, <strong>G G</strong>).</li>
+</ol><h4 class="step-h">4. Матеріал і збереження</h4><ol start="10">
+<li>На вкладці <strong>Material Properties</strong> (Властивості матеріалу) натисніть <strong>New</strong> (Новий), назвіть матеріал «Білий лак»: <strong>Base Color</strong> (Базовий колір) — Hex EDE6D6, <strong>Roughness</strong> (Шорсткість) = 0.2, <strong>Coat Weight</strong> (Вага покриття) = 0.5 (рис. 3, г).</li>
+<li>Перейменуйте об’єкт на «Пішак» (<strong>F2</strong>) і збережіть файл: <strong>File → Save As</strong> (Файл → Зберегти як), назва — Шахи_Прізвище.blend.</li>
+</ol><figure class="shot"><img alt="" height="414" loading="lazy" src="assets/img/doc/pr-image155.webp" width="1236"/><figcaption>Рис. 3. Етапи моделювання пішака</figcaption></figure><div class="level level-2" id="lvl2"><span class="lv"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span><h3>Середній рівень складності</h3></div><h4 class="step-h">Завдання 2. Шаховий набір і дошка</h4><figure class="shot"><img alt="" height="560" loading="lazy" src="assets/img/doc/pr-image156.webp" width="900"/><figcaption>Рис. 4. Зразок готової роботи</figcaption></figure><h4 class="step-h">5. Тура: Screw + Boolean</h4><ol start="12">
+<li>Продублюйте пішака (<strong>Shift + D</strong>, <strong>X 1.2 Enter</strong>), перейменуйте на «Тура». У режимі редагування змініть профіль за референсом: ширша ніжка і циліндрична «башта» з поглибленням угорі (рис. 5, а). Застосуйте зміни, повернувшись у режим об’єкта.</li>
+<li>Створіть різак для зубців: куб із <strong>Dimensions</strong> (Розміри) 0.09 × 0.8 × 0.2 m, розташований на верхньому краї башти (рис. 5, б).</li>
+<li>Продублюйте різак і поверніть копії: <strong>Shift + D</strong>, ПКМ, <strong>R Z 45 Enter</strong> — тричі. Виділіть усі чотири різаки та об’єднайте їх: <strong>Ctrl + J</strong> — <strong>Join</strong> (Об’єднати) (рис. 5, в).</li>
+<li>Виділіть туру і додайте <strong>Add Modifier → Generate → Boolean</strong> (Булеві операції): режим <strong>Difference</strong> (Різниця), <strong>Object</strong> (Об’єкт) — різак. Сховайте різак (<strong>H</strong>) — у башті з’являться вісім прорізів (рис. 5, г).</li>
+</ol><figure class="shot"><img alt="" height="394" loading="lazy" src="assets/img/doc/pr-image157.webp" width="1236"/><figcaption>Рис. 5. Моделювання тури</figcaption></figure><div class="note"><p><em><strong>Примітка:</strong> різак залишається в сцені невидимим: його можна будь-коли переміщувати чи масштабувати — прорізи зміняться автоматично. Це і є неруйнівне моделювання.</em></p></div><h4 class="step-h">6. Слон, ферзь і король</h4><ol start="16">
+<li><strong>Слон.</strong> Скопіюйте пішака, видовжте ніжку, а голову зробіть видовженою «краплею» (мітрою). Проріз створіть так само, як у тури: тонкий куб 0.05 × 0.6 × 0.25 m, нахилений <strong>R Y −35 Enter</strong>, і модифікатор <strong>Boolean → Difference</strong>. Увінчайте фігуру маленькою <strong>UV Sphere</strong> (UV-сфера) радіусом 0.06 m.</li>
+<li><strong>Ферзь.</strong> Профіль — висока ніжка, комірець і «чаша», що розширюється догори (рис. 1). Корону створіть кулькою <strong>UV Sphere</strong> радіусом 0.045 m на краю чаші й модифікатором <strong>Array</strong> (Масив): вимкніть <strong>Relative Offset</strong> (Відносний зсув), увімкніть <strong>Object Offset</strong> (Зсув за об’єктом) з об’єктом <strong>Empty</strong> (Порожній об’єкт) у центрі фігури, повернутим на 36°, <strong>Count</strong> (Кількість) = 10. Зверху додайте кульку радіусом 0.08 m.</li>
+<li><strong>Король.</strong> Профіль подібний до ферзевого, але вищий і з пласким верхом. Хрест складіть із двох кубів (0.08 × 0.08 × 0.34 m і 0.26 × 0.08 × 0.08 m), об’єднайте їх <strong>Boolean → Union</strong> (Об’єднання) або <strong>Ctrl + J</strong> і заокругліть модифікатором <strong>Bevel</strong> (Фаска).</li>
+<li>Для кожної фігури об’єднайте деталі з тілом (<strong>Ctrl + J</strong>), активним об’єктом обирайте тіло — тоді опорна точка залишиться на осі фігури біля підставки.</li>
+</ol><figure class="shot"><img alt="" height="420" loading="lazy" src="assets/img/doc/pr-image158.webp" width="900"/><figcaption>Рис. 6. Шість фігур набору: король, ферзь, слон, кінь, тура, пішак</figcaption></figure><h4 class="step-h">7. Кінь: полігональне моделювання</h4><ol start="20">
+<li>Коня не можна створити модифікатором Screw — у нього немає осьової симетрії. Підставку зробіть як у пішака (короткий профіль + Screw), а голову змоделюйте окремо.</li>
+<li>Додайте куб, злийте його в одну вершину (<strong>M → At Center</strong>) і у виді спереду (<strong>Numpad 1</strong>) обведіть силует голови коня за референсом, видавлюючи вершини (<strong>E</strong>). Закрийте контур: виділіть першу й останню вершини, натисніть <strong>F</strong>. Потім виділіть усе (<strong>A</strong>) і ще раз <strong>F</strong> — утвориться плоска грань-силует (рис. 7, а).</li>
+<li>Поверніться в режим об’єкта й додайте <strong>Solidify</strong> (Товщина): <strong>Thickness</strong> (Товщина) = 0.3 m, <strong>Offset</strong> (Зсув) = 0 — силует стане об’ємним (рис. 7, б).</li>
+<li>Додайте <strong>Bevel</strong> (Фаска): <strong>Amount</strong> (Величина) = 0.05 m, <strong>Segments</strong> (Сегменти) = 4, <strong>Limit Method</strong> (Метод обмеження) — <strong>Angle</strong> (Кут). Виконайте <strong>Object → Shade Auto Smooth</strong> (Об’єкт → Автоматичне згладжування) (рис. 7, в).</li>
+<li>Поставте голову на підставку й об’єднайте їх (<strong>Ctrl + J</strong>) (рис. 7, г).</li>
+</ol><figure class="shot"><img alt="" height="394" loading="lazy" src="assets/img/doc/pr-image159.webp" width="1236"/><figcaption>Рис. 7. Моделювання коня</figcaption></figure><h4 class="step-h">8. Збереження проміжного результату</h4><ol start="25">
+<li>Розставте фігури в ряд (рис. 6) і збережіть файл (<strong>Ctrl + S</strong>).</li>
+</ol><div class="level level-3" id="lvl3"><span class="lv"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span><h3>Достатній рівень складності</h3></div><h4 class="step-h">9. Шахова дошка: процедурна текстура</h4><ol start="26">
+<li>Додайте площину: <strong>Shift + A → Mesh → Plane</strong> (Сітка → Площина), <strong>Size</strong> (Розмір) = 8 m. Підніміть її: <strong>G Z 0.351 Enter</strong>.</li>
+<li>Створіть матеріал «Клітинки». У робочому просторі <strong>Shading</strong> (Затінення) додайте <strong>Shift + A → Texture → Checker Texture</strong> (Текстура → Текстура-шахівниця), з’єднайте <strong>Color</strong> (Колір) з <strong>Base Color</strong> (Базовий колір) і задайте <strong>Scale</strong> (Масштаб) = 8 — вийде 8 × 8 клітинок. <strong>Color1</strong> (Колір 1) — темно-коричневий (Hex 2E1F17), <strong>Color2</strong> (Колір 2) — кремовий (Hex E3D5BD).</li>
+<li>Перевірте орієнтацію: ліва нижня клітинка (a1) з боку білих має бути темною. Якщо ні — поміняйте кольори місцями.</li>
+</ol><h4 class="step-h">10. Шахова дошка: растрова текстура з UV</h4><ol start="29">
+<li>Створіть рамку: куб із <strong>Dimensions</strong> (Розміри) 10.1 × 10 × 0.35 m, <strong>Location Z</strong> (Розташування Z) = 0.175 m, модифікатор <strong>Bevel</strong> (Фаска) 0.04 m.</li>
+<li>Матеріал рамки «Дерево»: з’єднайте <strong>Texture Coordinate → Object</strong> (Координати текстури → Об’єкт) → <strong>Wave Texture</strong> (Хвиляста текстура), тип <strong>Bands</strong> (Смуги), <strong>Scale</strong> = 3, <strong>Distortion</strong> (Спотворення) = 6 → <strong>Color Ramp</strong> (Кольорова шкала) від темно-коричневого до рудого → <strong>Base Color</strong>. Вийдуть волокна деревини.</li>
+<li>Замість процедурної шахівниці спробуйте зображення дошки з підписами клітинок: задайте площині <strong>Dimensions</strong> 9.83 × 9.75 m — пропорції зображення, — створіть матеріал «Дошка» і додайте вузол <strong>Image Texture</strong> (Текстура-зображення) → <strong>Open</strong> (Відкрити) → файл дошки, вихід <strong>Color</strong> → <strong>Base Color</strong>. <strong>Roughness</strong> = 0.55.</li>
+<li>Перевірте накладання в режимі <strong>Material Preview</strong> (Попередній перегляд матеріалу, <strong>Z</strong> → 2). У площини вже є UV-розгортка на весь квадрат 0–1, тому зображення лягає без розтягнень. Якщо треба зсунути чи повернути малюнок, у робочому просторі <strong>UV Editing</strong> (UV-редагування) перемістіть UV-вершини (рис. 8).</li>
+</ol><figure class="shot"><img alt="" height="394" loading="lazy" src="assets/img/doc/pr-image160.webp" width="844"/><figcaption>Рис. 8. Текстурування шахової дошки</figcaption></figure><div class="note"><p><em><strong>Примітка:</strong> розміри площини підібрано так, щоб кожна клітинка зображення мала 1 m. Тоді фігуру ставлять у центр клітинки за формулою: <strong>X</strong> = номер вертикалі (a = 1 … h = 8) − 4.5, <strong>Y</strong> = номер горизонталі − 4.5, <strong>Z</strong> = 0.351 m. Наприклад, e4: X = 0.5, Y = −0.5.</em></p></div><h4 class="step-h">11. Матеріали фігур і розстановка</h4><ol start="33">
+<li>Створіть матеріал «Чорний лак»: <strong>Base Color</strong> — Hex 0A0A0C, <strong>Roughness</strong> = 0.18, <strong>Coat Weight</strong> = 0.7.</li>
+<li>Розставте фігури. Пішаки зручно створити модифікатором <strong>Array</strong> (Масив): <strong>Count</strong> (Кількість) = 8, вимкніть <strong>Relative Offset</strong>, увімкніть <strong>Constant Offset</strong> (Постійний зсув), <strong>Distance X</strong> (Відстань X) = 1 m.</li>
+<li>Для чорних фігур продублюйте білі (<strong>Shift + D</strong>), перенесіть їх на інший бік дошки (<strong>G Y</strong>) і призначте «Чорний лак». Коней поверніть мордою до суперника: <strong>R Z 180 Enter</strong>. Пам’ятайте: білий ферзь стоїть на білому полі (d1), чорний — на чорному (d8).</li>
+<li>Замість повної розстановки можна відтворити цікаву позицію з партії чи шаховий етюд, як на зразку (рис. 4).</li>
+</ol><h4 class="step-h">12. Світло, камера, рендер</h4><ol start="37">
+<li>Додайте три джерела <strong>Area</strong> (Площинне): ключове ліворуч спереду (<strong>Power</strong> (Потужність) ≈ 800 W, <strong>Size</strong> = 3 m), заповнювальне праворуч (250 W) і контурне позаду (550 W).</li>
+<li>Додайте камеру й прив’яжіть її до виду (<strong>Ctrl + Alt + Numpad 0</strong>), обравши низький ракурс над дошкою. Увімкніть <strong>Depth of Field</strong> (Глибина різкості): <strong>Focus on Object</strong> (Фокус на об’єкті) — одна з фігур, <strong>F-Stop</strong> = 2.2.</li>
+<li>У <strong>Render Properties</strong> (Властивості рендера) оберіть <strong>Cycles</strong>, <strong>Max Samples</strong> (Макс. семплів) = 64–128, <strong>Denoise</strong> (Шумоподавлення). Виконайте рендер (<strong>F12</strong>).</li>
+</ol><h4 class="step-h">13. Збереження роботи</h4><ol start="40">
+<li>Збережіть зображення: <strong>Image → Save As</strong> (Зображення → Зберегти як), формат PNG, назва — Шахи_Прізвище.png. Запакуйте текстуру у файл: <strong>File → External Data → Pack Resources</strong> (Файл → Зовнішні дані → Упакувати ресурси) і збережіть сцену (<strong>Ctrl + S</strong>).</li>
+<li>Здайте роботу у форматах .png та .blend.</li>
+</ol><div class="level level-4" id="lvl4"><span class="lv"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span><h3>Високий рівень складності</h3></div><p><strong>Завдання 3:</strong> <strong>Створіть тематичний шаховий набір у власному стилі</strong> — скляний, металевий, мармуровий, «космічний», присвячений своїй спеціальності чи українським мотивам — і подайте його на дошці. Робота має відповідати вимогам:</p><ol start="42">
+<li>Щонайменше <strong>п’ять фігур</strong> створено модифікатором <strong>Screw</strong> (Гвинт) із профілів, що замикаються на осі.</li>
+<li>Щонайменше <strong>дві деталі</strong> вирізано або додано <strong>Boolean</strong> (Булеві операції) і <strong>одну</strong> — модифікатором <strong>Array</strong> (Масив) з <strong>Object Offset</strong> (Зсув за об’єктом).</li>
+<li>Кінь (або інша неосьова фігура) змодельований полігонально: силует + <strong>Solidify</strong> (Товщина) + <strong>Bevel</strong> (Фаска).</li>
+<li>Дошка має <strong>процедурну</strong> текстуру з комбінацією вузлів (наприклад, Checker + Noise — мармур), а щонайменше один матеріал — <strong>Transmission</strong> (Пропускання, скло) або <strong>Metallic</strong> (Металевість).</li>
+<li>Налаштовано освітлення, камеру з <strong>Depth of Field</strong> (Глибина різкості), виконано рендер у Cycles.</li>
+<li>Збережено файли .png і .blend; додано 2–3 речення про ідею набору.</li>
+</ol><div class="note"><p><em><strong>Примітка:</strong> скло в Cycles потребує більше семплів (128–256). Щоб рендер був чистішим, у <strong>Render Properties → Light Paths → Caustics</strong> (Шляхи світла → Каустика) вимкніть <strong>Reflective</strong> і <strong>Refractive</strong> (Відбивна, Заломна).</em></p></div><p><strong>Приклад:</strong></p><figure class="shot"><img alt="" height="560" loading="lazy" src="assets/img/doc/pr-image161.webp" width="900"/><figcaption>Рис. 9. Приклад виконання: скляні та золоті фігури на мармуровій дошці (Checker + Noise)</figcaption></figure></section><section class="topic" id="submit"><div class="topic-head"><span class="topic-num">✓</span><h2>Контрольні запитання</h2></div>
+<ol class="questions"><li>Для чого використовують модифікатор Screw (Гвинт)? Наведіть приклади тіл обертання.</li><li>Як отримати одну вершину для початку профілю? Яку роль відіграє команда M → At Center (Злити → У центр)?</li><li>Чому перша й остання вершини профілю мають лежати на осі Z? Що станеться, якщо цього не зробити?</li><li>Яку роль відіграють параметри Angle (Кут), Screw (Гвинт), Iterations (Ітерації) і Merge (Злиття)?</li><li>У чому різниця між Steps Viewport і Steps Render?</li><li>Як за допомогою Loop Cut (Ctrl + R) і Subdivision Surface зробити краї чіткими або м’якими?</li><li>Як створити зубці тури за допомогою Boolean (Булеві операції)? Чому різак залишають у сцені?</li><li>Чому коня неможливо створити через Screw? Опишіть його моделювання.</li><li>Як створити корону ферзя модифікатором Array (Масив) з Object Offset (Зсув за об’єктом)?</li><li>Чим процедурна текстура Checker відрізняється від растрової Image Texture? Навіщо растровій текстурі UV-координати?</li><li>Як точно поставити фігуру в центр потрібної клітинки дошки?</li></ol>
+</section></main><nav class="lecture-nav" aria-label="Навігація між сторінками"><a class="prev" href="practical-08.html"><small>← Практична 8</small><b>Побудова та трансформація тривимірних об’єктів</b></a><a class="next" href="practical-10.html"><small>Практична 10 →</small><b>Створення 2D-анімації за допомогою ключових кадрів</b></a></nav>
+<footer>
+  <span class="addr">© 2026 <b>Київський професійно-педагогічний фаховий коледж імені Антона Макаренка</b> · 01135 м. Київ, вул. В. Чорновола, 24</span>
+  <button class="reset-btn" id="resetBtn" type="button">↺ скинути прогрес</button>
+</footer>
+</div>
+</div>
+<button class="to-top" type="button" aria-label="Нагору">↑</button>
+<script src="assets/js/course.js"></script>
+<script src="assets/js/lecture.js"></script>
+</body>
+</html>

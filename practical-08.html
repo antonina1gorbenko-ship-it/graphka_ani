@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Практична робота № 8. Побудова та трансформація тривимірних об’єктів · Комп’ютерна графіка та анімація</title>
+<meta name="description" content="Електронний посібник «Комп’ютерна графіка та анімація»: Практична робота № 8. Побудова та трансформація тривимірних об’єктів">
+<meta name="theme-color" content="#4A1FA8">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>try{var t=localStorage.getItem('kga-theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+</head>
+<body data-page="practical-08">
+<a class="skip" href="#content">Перейти до змісту</a>
+
+<div class="course-bar">
+  <div class="course-bar-inner">
+    <button class="bar-btn menu-btn" id="menuToggle" type="button" aria-controls="sidebar" aria-expanded="false">☰ <span class="lbl">Меню</span></button>
+    <a class="course-home" href="index.html" title="На головну сторінку">
+      <span class="logo">КГА</span><span class="t">Комп’ютерна графіка та анімація<small>Електронний посібник</small></span>
+    </a>
+    <div class="course-actions">
+      <button class="bar-btn" id="themeToggle" type="button" aria-label="Змінити тему оформлення">◐ <span class="lbl">Тема</span></button>
+    </div>
+  </div>
+</div>
+
+<div class="layout">
+<aside class="sidebar" id="sidebar" aria-label="Розділи посібника">
+<div class="side-title">Розділи посібника</div><ul class="side-nav">
+<li><a href="index.html"><span class="ic">⌂</span>Головна</a></li>
+<li><a href="annotation.html"><span class="ic">✦</span>Анотація</a></li>
+<li><a href="program.html"><span class="ic">☷</span>Навчальна програма</a></li>
+<li><a href="criteria.html"><span class="ic">★</span>Критерії оцінювання</a></li>
+<li><details><summary><a href="theory.html"><span class="ic">▤</span>Теоретичний матеріал</a></summary><ul class="sub"><li><a href="lecture-01.html" class="" data-page="lecture-01"><span class="n">01</span>Поняття про комп’ютерну графіку та її види<span class="done">✓</span></a></li><li><a href="lecture-02.html" class="" data-page="lecture-02"><span class="n">02</span>Програмне забезпечення для створення та обробки зображень растрової графіки<span class="done">✓</span></a></li><li><a href="lecture-03.html" class="" data-page="lecture-03"><span class="n">03</span>Інструменти пошарової обробки та корекції зображень у растровій графіці<span class="done">✓</span></a></li><li><a href="lecture-04.html" class="" data-page="lecture-04"><span class="n">04</span>Програмне забезпечення для створення та обробки зображень векторної графіки<span class="done">✓</span></a></li><li><a href="lecture-05.html" class="" data-page="lecture-05"><span class="n">05</span>Композиція, шари та спецефекти у векторній графіці<span class="done">✓</span></a></li><li><a href="lecture-06.html" class="" data-page="lecture-06"><span class="n">06</span>Типографіка в графічному дизайні<span class="done">✓</span></a></li><li><a href="lecture-07.html" class="" data-page="lecture-07"><span class="n">07</span>Поняття тривимірної графіки та інтерфейс редактора Blender<span class="done">✓</span></a></li><li><a href="lecture-08.html" class="" data-page="lecture-08"><span class="n">08</span>Побудова та трансформація тривимірних об’єктів<span class="done">✓</span></a></li><li><a href="lecture-09.html" class="" data-page="lecture-09"><span class="n">09</span>Моделювання та текстурування<span class="done">✓</span></a></li><li><a href="lecture-10.html" class="" data-page="lecture-10"><span class="n">10</span>Основи двовимірної (2D) анімації<span class="done">✓</span></a></li><li><a href="lecture-11.html" class="" data-page="lecture-11"><span class="n">11</span>Основи тривимірної (3D) анімації<span class="done">✓</span></a></li><li><a href="lecture-12.html" class="" data-page="lecture-12"><span class="n">12</span>Анімація персонажів, ефекти та рендеринг тривимірної сцени<span class="done">✓</span></a></li></ul></details></li>
+<li><details open><summary><a href="practical.html"><span class="ic">⚒</span>Практичні роботи</a></summary><ul class="sub"><li><a href="practical-01.html" class="" data-page="practical-01"><span class="n">ПР1</span>Визначення колірних моделей та форматів графічних файлів<span class="done">✓</span></a></li><li><a href="practical-02.html" class="" data-page="practical-02"><span class="n">ПР2</span>Створення та редагування растрового зображення в GIMP/Photopea<span class="done">✓</span></a></li><li><a href="practical-03.html" class="" data-page="practical-03"><span class="n">ПР3</span>Пошарова обробка та корекція растрового зображення<span class="done">✓</span></a></li><li><a href="practical-04.html" class="" data-page="practical-04"><span class="n">ПР4</span>Створення векторної ілюстрації в Inkscape<span class="done">✓</span></a></li><li><a href="practical-05.html" class="" data-page="practical-05"><span class="n">ПР5</span>Робота з текстом в редакторі Inkscape<span class="done">✓</span></a></li><li><a href="practical-06.html" class="" data-page="practical-06"><span class="n">ПР6</span>Створення текстової композиції з використанням правил типографіки<span class="done">✓</span></a></li><li><a href="practical-07.html" class="" data-page="practical-07"><span class="n">ПР7</span>Знайомство з інтерфейсом Blender. Створення геометричних примітивів<span class="done">✓</span></a></li><li><a href="practical-08.html" class="active" data-page="practical-08"><span class="n">ПР8</span>Побудова та трансформація тривимірних об’єктів<span class="done">✓</span></a></li><li><a href="practical-09.html" class="" data-page="practical-09"><span class="n">ПР9</span>Моделювання та текстурування 3D-об’єкта<span class="done">✓</span></a></li><li><a href="practical-10.html" class="" data-page="practical-10"><span class="n">ПР10</span>Створення 2D-анімації за допомогою ключових кадрів<span class="done">✓</span></a></li><li><a href="practical-11.html" class="" data-page="practical-11"><span class="n">ПР11</span>Анімація персонажів та рендеринг тривимірної сцени<span class="done">✓</span></a></li></ul></details></li>
+<li><a href="self-study.html"><span class="ic">✎</span>Самостійна робота</a></li>
+<li><a href="control-work.html"><span class="ic">◎</span>Контрольна робота</a></li>
+<li><a href="glossary.html"><span class="ic">Аа</span>Глосарій</a></li>
+<li><a href="sources.html"><span class="ic">❏</span>Використані джерела</a></li>
+<li><a href="author.html"><span class="ic">☺</span>Укладач</a></li>
+</ul><div class="side-foot">Спеціальність 015 Професійна освіта (015.39 Цифрові технології) / А5.39<br>Фаховий молодший бакалавр</div></aside>
+<div class="scrim"></div>
+<div class="content" id="content">
+<header class="hero">
+  <img class="hero-net" src="assets/img/hero-net.svg" alt="" aria-hidden="true">
+  
+  <div class="hero-inner">
+    <span class="eyebrow">Практична робота № 8</span>
+    <h1>Побудова та трансформація тривимірних <span class="hl">об’єктів</span></h1>
+    
+    <div class="meta-row"><span class="meta-chip">◷ <b>2 год</b></span><a class="meta-chip" href="lecture-08.html">▤ Лекція <b>8</b></a><a class="meta-chip" href="practical.html#criteria">★ Критерії оцінювання</a></div>
+  </div>
+</header>
+<nav class="toc-bar" aria-label="Зміст сторінки">
+  <div class="toc-inner"><a href="#theory" data-toc="theory">Теоретичні відомості</a><a href="#work" data-toc="work">Хід виконання роботи</a><a href="#lvl1" data-toc="lvl1">Початковий рівень</a><a href="#lvl2" data-toc="lvl2">Середній рівень</a><a href="#lvl3" data-toc="lvl3">Достатній рівень</a><a href="#lvl4" data-toc="lvl4">Високий рівень</a><a href="#submit" data-toc="submit">Контрольні запитання</a><span class="toc-progress" id="tocProgress">прогрес: <b>0%</b></span></div>
+  <div class="progress-track"><div class="fill" id="progressFill"></div></div>
+</nav>
+<main><div class="goal"><h2>Мета та засоби</h2><dl><dt>Мета</dt><dd>сформувати навички точної трансформації тривимірних об’єктів (переміщення, обертання, масштабування вздовж осей і за числовими значеннями, робота з панеллю N), застосування масштабу, дублювання та об’єднання об’єктів, редагування сітки (Loop Cut, Extrude, Inset), використання модифікаторів Array і Mirror для швидкого дублювання та симетричного розміщення елементів на прикладі моделювання давньогрецького храму «Парфенон»; розвивати просторове мислення та інтерес до історії архітектури.</dd></dl></div><section class="topic" id="theory"><div class="topic-head"><span class="topic-num">01</span><h2>Теоретичні відомості</h2></div><p><strong>Трансформація</strong> — це зміна положення, орієнтації або розмірів об’єкта. У Blender є три базові трансформації: <strong>Move (Переміщення, G)</strong>, <strong>Rotate (Обертання, R)</strong> і <strong>Scale (Масштабування, S)</strong>. Кожен об’єкт має три групи відповідних параметрів — <strong>Location (Розташування)</strong>, <strong>Rotation (Обертання)</strong>, <strong>Scale (Масштаб)</strong> — і габаритні розміри <strong>Dimensions (Розміри)</strong>. Усі вони відображаються на бічній панелі <strong>N → Item (Елемент)</strong>, де точні значення можна ввести з клавіатури.</p><p><strong>Обмеження за осями.</strong> Якщо після G, R чи S натиснути X, Y або Z, дія виконується лише вздовж цієї осі; повторне натискання тієї ж клавіші перемикає глобальну систему координат на локальну. Комбінація <strong>Shift + вісь</strong> виключає вісь: наприклад, <strong>S Shift + Z</strong> масштабує об’єкт лише по X і Y, не змінюючи висоти, — так зручно розширювати сходинки. Число, введене з клавіатури, задає точне значення: <strong>G Z 0.2 Enter</strong> — підняти на 0.2 м, <strong>R Z 90 Enter</strong> — повернути на 90°. Утримання <strong>Ctrl</strong> під час трансформації вмикає <strong>Snap (Прилипання)</strong>, а <strong>Shift</strong> — повільний точний рух. Основні команди зібрано в табл. 1.</p><p><em>Таблиця 1. Основні команди трансформації та роботи з об’єктами</em></p><div class="table-wrap"><table>
+
+<thead>
+<tr>
+<th><strong>Команда</strong></th>
+<th><strong>Дія</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>G / R / S</strong></td>
+<td>Move / Rotate / Scale (перемістити / обернути / масштабувати)</td>
+</tr>
+<tr>
+<td><strong>G Z 0.5 Enter</strong></td>
+<td>перемістити на 0.5 м уздовж осі Z</td>
+</tr>
+<tr>
+<td><strong>S Shift + Z</strong></td>
+<td>масштабувати по X і Y, не змінюючи Z</td>
+</tr>
+<tr>
+<td><strong>N → Item (Елемент)</strong></td>
+<td>точні значення Location (Розташування), Rotation (Обертання), Scale (Масштаб), Dimensions (Розміри)</td>
+</tr>
+<tr>
+<td><strong>Alt + G / Alt + R / Alt + S</strong></td>
+<td>скинути переміщення / обертання / масштаб</td>
+</tr>
+<tr>
+<td><strong>Ctrl + A → Scale (Масштаб)</strong></td>
+<td>Apply (Застосувати) масштаб: Scale стає 1, розміри зберігаються</td>
+</tr>
+<tr>
+<td><strong>Shift + D</strong></td>
+<td>Duplicate (Дублювати): незалежна копія разом із модифікаторами</td>
+</tr>
+<tr>
+<td><strong>Alt + D</strong></td>
+<td>Duplicate Linked (Зв’язаний дублікат): спільна сітка для всіх копій</td>
+</tr>
+<tr>
+<td><strong>Ctrl + J</strong></td>
+<td>Join (Об’єднати) виділені об’єкти в один</td>
+</tr>
+<tr>
+<td><strong>Shift + S</strong></td>
+<td>Snap (Прилипання): 3D-курсор у центр світу, об’єкт до курсора тощо</td>
+</tr>
+<tr>
+<td><strong>F2</strong></td>
+<td>Rename (Перейменувати) активний об’єкт</td>
+</tr>
+<tr>
+<td><strong>Ctrl + R</strong></td>
+<td>Loop Cut (Петльовий розріз) у режимі редагування</td>
+</tr>
+<tr>
+<td><strong>E / I</strong></td>
+<td>Extrude (Видавлювання) / Inset (Вставка грані)</td>
+</tr>
+</tbody>
+</table></div><p><strong>Origin (Опорна точка)</strong> — помаранчева точка об’єкта, відносно якої відраховується його положення і за замовчуванням виконуються обертання та масштабування. Змінити її можна командою <strong>Object → Set Origin (Об’єкт → Встановити опорну точку)</strong>, наприклад <strong>Origin to Geometry (Опорна точка в центр геометрії)</strong>. Від положення опорної точки залежить і робота модифікаторів, тому її розташуванню варто приділяти увагу.</p><p><strong>Застосування масштабу.</strong> Якщо змінити розміри в режимі об’єкта, Blender записує їх у Scale (наприклад, 8.6; 17.6; 0.3), а сама сітка залишається кубом 2 × 2 × 2 м. Тоді Inset, Bevel та інші операції дають нерівномірний, «розтягнутий» результат. Тому після масштабування виконують <strong>Ctrl + A → Scale (Масштаб)</strong>: розміри «переходять» у сітку, а Scale знову дорівнює 1.</p><p><strong>Дублювання та об’єднання.</strong> <strong>Shift + D — Duplicate (Дублювати)</strong> створює незалежну копію об’єкта разом з усіма модифікаторами; <strong>Alt + D — Duplicate Linked (Зв’язаний дублікат)</strong> — зв’язану копію: зміна сітки однієї копії відразу змінює всі інші. <strong>Ctrl + J — Join (Об’єднати)</strong> об’єднує виділені об’єкти в один; опорною точкою нового об’єкта стає опорна точка <strong>активного</strong> об’єкта — того, що виділили останнім.</p><p><strong>Модифікатори Array (Масив) і Mirror (Дзеркало).</strong> <strong>Array</strong> створює масив копій: <strong>Count (Кількість)</strong> — кількість копій; <strong>Relative Offset → Factor X/Y/Z (Відносний зсув → Коефіцієнт X/Y/Z)</strong> — зсув у частках розміру самого об’єкта (Factor X = 2.0 означає крок, що дорівнює двом ширинам об’єкта); <strong>Constant Offset (Сталий зсув)</strong> — зсув у метрах; <strong>Object Offset (Зсув за об’єктом)</strong> — зсув і поворот за допоміжним об’єктом <strong>Empty (Порожній об’єкт)</strong>, як у практичній роботі № 7. <strong>Mirror</strong> створює симетричну копію вздовж осей <strong>X, Y, Z</strong>; у полі <strong>Mirror Object (Об’єкт віддзеркалення)</strong> піпеткою можна обрати інший об’єкт, опорна точка якого стане центром симетрії. Модифікатори виконуються згори донизу: спочатку Array будує ряд колон, а потім Mirror віддзеркалює весь ряд.</p><p><strong>Loop Cut (Петльовий розріз), Ctrl + R</strong> додає замкнене кільце ребер навколо об’єкта. Коліщатком миші змінюють кількість розрізів, ЛКМ підтверджує дію, а ПКМ залишає розріз точно посередині. Нові ребра й вершини можна переміщувати — так із плоского паралелепіпеда отримують двосхилий дах.</p><p><strong>Парфенон</strong> — головний храм афінського Акрополя, присвячений богині Афіні Парфенос. Його збудували в 447–438 рр. до н. е. архітектори Іктін і Каллікрат, а скульптурним оздобленням керував Фідій. Це доричний периптер — храм, оточений колонами з усіх боків: по 8 колон на фасадах і по 17 на бічних сторонах, разом 46 колон зовнішньої колонади. Повнорозмірну копію Парфенону з відтвореною кольоровою скульптурою фронтону збудовано в місті Нешвілл (США); її фото використаємо як референс (рис. 1).</p><figure class="shot"><img alt="" height="576" loading="lazy" src="assets/img/doc/pr-image144.webp" width="1061"/><figcaption>Рис. 1. Повнорозмірна копія Парфенону в Нешвіллі (США) — референс для моделювання</figcaption></figure><p><strong>Будова давньогрецького храму</strong> (рис. 2):</p><ul>
+<li><strong>крепідома</strong> — східчаста основа храму; її верхній ярус, на якому стоять колони, називається <strong>стилобатом</strong>;</li>
+<li><strong>колона</strong> — складається зі <strong>стовбура</strong> та <strong>капітелі</strong> (у доричному ордері капітель утворюють <strong>ехін</strong> — подушкоподібний елемент — і квадратна плита <strong>абака</strong>);</li>
+<li><strong>антаблемент</strong> — перекриття над колонами: <strong>архітрав</strong> (балка), <strong>фриз</strong> (у Парфеноні — з тригліфами й метопами) і <strong>карниз</strong>;</li>
+<li><strong>фронтон</strong> — трикутне завершення фасаду під двосхилим дахом; його внутрішнє поле — <strong>тимпан</strong> — прикрашали скульптурами;</li>
+<li><strong>целла (наос)</strong> — внутрішнє приміщення храму, де стояла статуя божества.</li>
+</ul><figure class="shot"><img alt="" height="453" loading="lazy" src="assets/img/doc/pr-image145.webp" width="1386"/><figcaption>Рис. 2. Будова давньогрецького храму на прикладі навчальної моделі</figcaption></figure><p><strong>Масштаб моделі.</strong> Стилобат справжнього Парфенону має розміри приблизно 30.9 × 69.5 м, а висота колон — 10.4 м. У навчальній моделі храм зменшено приблизно вчетверо, а пропорції спрощено: стилобат — 8 × 17 м, крок колон — 1 м, висота колони — 2.4 м. Справжні доричні колони не мають бази — стовбур стоїть безпосередньо на стилобаті; у нашій моделі невелика база спрощує розміщення колони.</p><p><strong>Корисні ресурси:</strong> посібник Blender, розділ «Трансформації» — https://docs.blender.org/manual/uk/latest/scene_layout/object/editing/transform/index.html; модифікатор Array — https://docs.blender.org/manual/uk/latest/modeling/modifiers/generate/array.html; модифікатор Mirror — https://docs.blender.org/manual/uk/latest/modeling/modifiers/generate/mirror.html.</p></section><section class="topic" id="work"><div class="topic-head"><span class="topic-num">02</span><h2>Хід виконання роботи</h2></div><div class="note"><p><em><strong>Примітка:</strong> у кроках команди подано так, як вони звучать в англомовному інтерфейсі Blender, а в дужках — їх український переклад. Рекомендуємо працювати з англомовним інтерфейсом: більшість відеоуроків і довідкових матеріалів використовують саме його. Усі розміри задано в метрах (m); дробову частину вводьте через крапку.</em></p></div><div class="level level-1" id="lvl1"><span class="lv"><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><h3>Початковий рівень складності</h3></div><h4 class="step-h">Завдання 1. Тренування точних трансформацій</h4><h4 class="step-h">1. Підготовка</h4><ol>
+<li>Створіть новий файл: <strong>File → New → General (Файл → Новий → Загальний)</strong>. На сцені є куб, камера і джерело світла.</li>
+</ol><ol>
+<li>Виділіть куб і відкрийте бічну панель клавішею <strong>N</strong>, вкладка <strong>Item (Елемент)</strong>. Зверніть увагу на значення: <strong>Location (Розташування)</strong> = 0, 0, 0; <strong>Rotation (Обертання)</strong> = 0°; <strong>Scale (Масштаб)</strong> = 1; <strong>Dimensions (Розміри)</strong> = 2 m по кожній осі.</li>
+</ol><h4 class="step-h">2. Переміщення, обертання і масштабування</h4><ol start="2">
+<li>Перемістіть куб: <strong>G X 3 Enter</strong>. Перевірте, що на панелі N значення <strong>Location X</strong> дорівнює 3 m.</li>
+<li>Оберніть куб навколо вертикальної осі: <strong>R Z 45 Enter</strong>. Подивіться на нього згори (<strong>Numpad 7</strong>).</li>
+<li>Зменште куб удвічі: <strong>S 0.5 Enter</strong> (Dimensions стане 1 m), а потім витягніть його вгору: <strong>S Z 3 Enter</strong> — вийде брусок 1 × 1 × 3 м, схожий на колону.</li>
+<li>Скиньте всі трансформації: <strong>Alt + G</strong>, <strong>Alt + R</strong>, <strong>Alt + S</strong> — куб повернеться в початковий стан.</li>
+</ol><h4 class="step-h">3. Точні значення на панелі N</h4><ol start="6">
+<li>На панелі N у полях <strong>Dimensions (Розміри)</strong> введіть: X = 4 m, Y = 2 m, Z = 0.2 m — вийде плита. Зверніть увагу: поле <strong>Scale (Масштаб)</strong> тепер показує 2; 1; 0.1.</li>
+<li>Застосуйте масштаб: <strong>Ctrl + A → Scale (Масштаб)</strong>. Scale став 1, а Dimensions не змінилися.</li>
+<li>Покладіть плиту на «підлогу»: <strong>Location Z (Розташування Z)</strong> = 0.1 m (половина товщини).</li>
+</ol><div class="note"><p><em><strong>Примітка:</strong> у числових полях можна вводити вирази, наприклад <strong>0.2/2</strong> — Blender обчислить результат сам. Якщо затиснути ЛКМ на полі X і протягнути вниз до Z, одне значення введеться в усі три поля одночасно.</em></p></div><h4 class="step-h">4. Дублювання та об’єднання</h4><ol start="9">
+<li>Продублюйте плиту: <strong>Shift + D — Duplicate (Дублювати)</strong>, одразу натисніть <strong>Z</strong>, введіть <strong>0.2</strong> і натисніть <strong>Enter</strong> — копія стане на першу плиту.</li>
+<li>Зменште копію лише по X і Y: <strong>S Shift + Z 0.8 Enter</strong>. Повторіть кроки 10–11 ще раз — вийдуть три сходинки.</li>
+<li>Виділіть усі три сходинки (утримуючи <strong>Shift</strong>) і об’єднайте їх: <strong>Ctrl + J — Join (Об’єднати)</strong>. У списку <strong>Outliner (Структура сцени)</strong> тепер один об’єкт.</li>
+<li>Перевірте різницю між копіями: додайте циліндр (<strong>Shift + A → Mesh → Cylinder (Сітка → Циліндр)</strong>), створіть зв’язану копію <strong>Alt + D — Duplicate Linked (Зв’язаний дублікат)</strong> і відсуньте її (<strong>X 3 Enter</strong>). Перейдіть у режим редагування (<strong>Tab</strong>) на одній копії, виділіть усі вершини (<strong>A</strong>) і масштабуйте <strong>S Z 2 Enter</strong>. Зміниться і друга копія. Поверніться в режим об’єкта (<strong>Tab</strong>).</li>
+</ol><h4 class="step-h">5. Опорна точка</h4><ol start="13">
+<li>Виділіть сходинки й оберніть їх: <strong>R Z 30 Enter</strong>. Потім установіть 3D-курсор у кут сходинок (<strong>Shift + ПКМ</strong>), виконайте <strong>Object → Set Origin → Origin to 3D Cursor (Об’єкт → Встановити опорну точку → Опорна точка в 3D-курсор)</strong> і знову оберніть <strong>R Z 30</strong>. Порівняйте, навколо якої точки відбувається обертання.</li>
+</ol><h4 class="step-h">6. Збереження</h4><ol start="14">
+<li>Збережіть файл: <strong>File → Save As (Файл → Зберегти як)</strong> (<strong>Shift + Ctrl + S</strong>), назва — Трансформації_Прізвище.blend.</li>
+</ol><div class="level level-2" id="lvl2"><span class="lv"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span><h3>Середній рівень складності</h3></div><h4 class="step-h">Завдання 2. Моделювання Парфенону</h4><figure class="shot"><img alt="" height="541" loading="lazy" src="assets/img/doc/pr-image146.webp" width="1145"/><figcaption>Рис. 3. Зразок готової роботи</figcaption></figure><h4 class="step-h">1. Підготовка сцени та референс</h4><ol start="15">
+<li>Створіть новий файл: <strong>File → New → General (Файл → Новий → Загальний)</strong>. Видаліть стандартний куб: <strong>X → Delete (Видалити)</strong>. Камеру і світло залиште.</li>
+<li>Перетягніть фото Парфенону (рис. 1) з папки прямо у 3D-вікно — воно стане зображенням-референсом <strong>Reference (Референс)</strong>. Відсуньте його вбік (<strong>G X -15 Enter</strong>), щоб не заважало. Прозорість налаштовують на вкладці <strong>Object Data Properties → Opacity (Властивості даних об’єкта → Непрозорість)</strong>.</li>
+<li>Додайте землю: <strong>Shift + A → Mesh → Plane (Сітка → Площина)</strong>. На панелі останньої дії (<strong>F9</strong>) задайте <strong>Size (Розмір)</strong> = 40 m. Площину не переміщуйте: вона стоїть у центрі світу і стане центром симетрії для модифікатора Mirror.</li>
+</ol><h4 class="step-h">2. Крепідома (сходи)</h4><ol start="18">
+<li>Додайте куб: <strong>Shift + A → Mesh → Cube (Сітка → Куб)</strong>. На панелі <strong>N → Item (Елемент)</strong> задайте <strong>Dimensions (Розміри)</strong>: X = 9.2 m, Y = 18.2 m, Z = 0.2 m; <strong>Location Z (Розташування Z)</strong> = 0.1 m.</li>
+<li>Створіть другу сходинку: <strong>Shift + D</strong>, <strong>Z 0.2 Enter</strong>. Задайте <strong>Dimensions</strong> X = 8.6 m, Y = 17.6 m.</li>
+<li>Так само створіть третю сходинку — стилобат: <strong>Location Z</strong> = 0.5 m, <strong>Dimensions</strong> X = 8.0 m, Y = 17.0 m.</li>
+<li>Виділіть усі три сходинки та об’єднайте їх: <strong>Ctrl + J — Join (Об’єднати)</strong>. Перейменуйте об’єкт (<strong>F2 — Rename (Перейменувати)</strong>) на «Крепідома» і застосуйте масштаб: <strong>Ctrl + A → Scale (Масштаб)</strong>.</li>
+</ol><figure class="shot"><img alt="" height="398" loading="lazy" src="assets/img/doc/pr-image147.webp" width="1100"/><figcaption>Рис. 4. Крепідома — три сходинки, об’єднані в один об’єкт</figcaption></figure><div class="note"><p><em><strong>Примітка:</strong> верхня площина стилобату розташована на висоті 0.6 m — на ній стоятимуть усі колони. Замість введення Dimensions сходинку можна розширити командою <strong>S Shift + Z</strong> і перетягнути мишею.</em></p></div><h4 class="step-h">3. Колона</h4><ol start="22">
+<li>Поставте 3D-курсор у центр світу: <strong>Shift + S → Cursor to World Origin (Курсор у центр світу)</strong>. Додайте циліндр: <strong>Shift + A → Mesh → Cylinder (Сітка → Циліндр)</strong>. На панелі <strong>F9</strong> задайте: <strong>Vertices (Вершини)</strong> = 18, <strong>Radius (Радіус)</strong> = 0.22 m, <strong>Depth (Глибина)</strong> = 2.05 m, <strong>Location Z (Розташування Z)</strong> = 1.725 m — це стовбур колони.</li>
+<li>Звузьте стовбур угорі, як у справжніх колон: <strong>Tab</strong>, вибір граней <strong>Face Select (Вибір граней)</strong> — клавіша <strong>3</strong>, клацніть по верхній грані, <strong>S 0.86 Enter</strong>. Поверніться в режим об’єкта (<strong>Tab</strong>).</li>
+<li>Створіть базу: додайте куб, задайте <strong>Dimensions (Розміри)</strong> 0.5 × 0.5 × 0.1 m, <strong>Location Z</strong> = 0.65 m.</li>
+<li>Створіть ехін: <strong>Shift + A → Mesh → Cone (Сітка → Конус)</strong>. На панелі <strong>F9</strong> задайте: <strong>Vertices (Вершини)</strong> = 18, <strong>Radius 1 (Радіус 1)</strong> = 0.19 m, <strong>Radius 2 (Радіус 2)</strong> = 0.25 m, <strong>Depth (Глибина)</strong> = 0.13 m, <strong>Location Z</strong> = 2.815 m.</li>
+<li>Створіть абаку: виділіть базу, продублюйте її (<strong>Shift + D</strong>, ПКМ), задайте <strong>Location Z</strong> = 2.94 m і <strong>Dimensions Z</strong> = 0.12 m.</li>
+<li>Об’єднайте колону: виділіть базу, ехін, абаку, а <strong>останнім</strong> — стовбур (утримуючи <strong>Shift</strong>), натисніть <strong>Ctrl + J — Join (Об’єднати)</strong>. Перейменуйте об’єкт на «Колона» і застосуйте масштаб <strong>Ctrl + A → Scale (Масштаб)</strong>.</li>
+<li>Перемістіть колону в лівий передній кут стилобату: на панелі N задайте <strong>Location X (Розташування X)</strong> = -3.5 m, <strong>Location Y (Розташування Y)</strong> = -8 m.</li>
+</ol><figure class="shot"><img alt="" height="636" loading="lazy" src="assets/img/doc/pr-image148.webp" width="945"/><figcaption>Рис. 5. Будова колони та параметри її частин</figcaption></figure><div class="note"><p><em><strong>Примітка:</strong> стовбур виділяємо останнім, бо після <strong>Ctrl + J</strong> опорна точка об’єднаного об’єкта береться з активного об’єкта — так вона залишиться в центрі колони.</em></p></div><h4 class="step-h">4. Колонада: модифікатори Array і Mirror</h4><ol start="29">
+<li>Виділіть колону. На вкладці <strong>Modifier Properties (Властивості модифікаторів)</strong> — синій гайковий ключ — натисніть <strong>Add Modifier → Generate → Array (Додати модифікатор → Генерування → Масив)</strong>.</li>
+<li>Задайте <strong>Count (Кількість)</strong> = 8, у секції <strong>Relative Offset (Відносний зсув)</strong> — <strong>Factor X (Коефіцієнт X)</strong> = 2.0. Ширина колони 0.5 m, тож крок становить 1 m: вісім колон займуть фасад від X = -3.5 до X = 3.5 m.</li>
+<li>Не знімаючи виділення, додайте <strong>Add Modifier → Generate → Mirror (Додати модифікатор → Генерування → Дзеркало)</strong>. У рядку <strong>Axis (Вісь)</strong> вимкніть <strong>X</strong> і ввімкніть <strong>Y</strong>. У полі <strong>Mirror Object (Об’єкт віддзеркалення)</strong> натисніть піпетку <strong>Eyedropper (Піпетка)</strong> і клацніть по площині <strong>Plane</strong> — з’явиться колонада заднього фасаду.</li>
+<li>Створіть бічні колони: продублюйте колону (<strong>Shift + D</strong>, ПКМ) і на панелі N задайте <strong>Location X</strong> = -3.5 m, <strong>Location Y</strong> = -7 m.</li>
+<li>У модифікаторі <strong>Array (Масив)</strong> копії задайте <strong>Count (Кількість)</strong> = 15, <strong>Factor X</strong> = 0, <strong>Factor Y (Коефіцієнт Y)</strong> = 2.0. У модифікаторі <strong>Mirror (Дзеркало)</strong> вимкніть вісь <strong>Y</strong> і ввімкніть <strong>X</strong> — з’являться обидва бічні ряди.</li>
+</ol><figure class="shot"><img alt="" height="306" loading="lazy" src="assets/img/doc/pr-image149.webp" width="1388"/><figcaption>Рис. 6. Побудова колонади: а) масив колон фасаду; б) віддзеркалення на задній фасад; в) бічні ряди</figcaption></figure><figure class="shot"><img alt="" height="483" loading="lazy" src="assets/img/doc/pr-image150.webp" width="924"/><figcaption>Рис. 7. Модифікатори Array (Масив) і Mirror (Дзеркало) на вкладці Modifier Properties (Властивості модифікаторів)</figcaption></figure><div class="note"><p><em><strong>Примітка:</strong> на бічних сторонах Парфенону по 17 колон, але кутові колони вже є в рядах фасадів, тому <strong>Count</strong> = 15. Разом: 8 × 2 + 15 × 2 = 46 колон — як у справжньому храмі. Обертати копію (<strong>R Z 90</strong>) не потрібно: колона симетрична. Модифікатори не змінюють сітку: якщо відредагувати одну колону в режимі редагування, зміняться всі 46 одночасно.</em></p></div><h4 class="step-h">5. Збереження проміжного результату</h4><ol start="34">
+<li>Збережіть файл: <strong>File → Save As (Файл → Зберегти як)</strong>, назва — Парфенон_Прізвище.blend. Надалі зберігайте зміни комбінацією <strong>Ctrl + S</strong>.</li>
+</ol><div class="level level-3" id="lvl3"><span class="lv"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span><h3>Достатній рівень складності</h3></div><h4 class="step-h">6. Антаблемент</h4><ol start="35">
+<li>Створіть архітрав: додайте куб, задайте <strong>Dimensions (Розміри)</strong> 8.0 × 17.0 × 0.35 m, <strong>Location Z (Розташування Z)</strong> = 3.175 m — він ляже на абаки колон.</li>
+<li>Створіть фриз: <strong>Shift + D</strong>, ПКМ, <strong>Location Z</strong> = 3.55 m, <strong>Dimensions Z</strong> = 0.4 m.</li>
+<li>Створіть карниз: <strong>Shift + D</strong>, ПКМ, <strong>Location Z</strong> = 3.825 m, <strong>Dimensions</strong> 8.6 × 17.6 × 0.15 m — він трохи виступає за фриз.</li>
+<li>Виділіть три частини антаблементу й застосуйте масштаб: <strong>Ctrl + A → Scale (Масштаб)</strong> (дія застосовується до всіх виділених об’єктів).</li>
+</ol><h4 class="step-h">7. Дах і фронтон</h4><ol start="39">
+<li>Додайте куб для даху: <strong>Dimensions (Розміри)</strong> 8.6 × 17.6 × 0.3 m, <strong>Location Z</strong> = 4.05 m. Обов’язково застосуйте масштаб (<strong>Ctrl + A → Scale (Масштаб)</strong>) і перейменуйте об’єкт на «Дах».</li>
+<li>Перейдіть у режим редагування (<strong>Tab</strong>). Увімкніть <strong>Loop Cut (Петльовий розріз)</strong> — <strong>Ctrl + R</strong> — і наведіть курсор на коротке верхнє ребро фасаду — жовта лінія розрізу пройде вздовж усього даху. Клацніть ЛКМ, а потім ПКМ — розріз залишиться посередині.</li>
+<li>Увімкніть <strong>Edge Select (Вибір ребер)</strong> — клавіша <strong>2</strong> — і звичайним клацанням ЛКМ виділіть нове ребро посередині верхньої площини — це гребінь даху. Підніміть його: <strong>G Z 1 Enter</strong>. Утворився двосхилий дах із трикутними фронтонами.</li>
+<li>Створіть заглиблений тимпан. Перейдіть у вид спереду (<strong>Numpad 1</strong>), увімкніть <strong>Face Select (Вибір граней)</strong> — клавіша <strong>3</strong> — і, утримуючи <strong>Shift</strong>, виділіть дві грані фронтону. Натисніть <strong>I — Inset (Вставка)</strong>, введіть <strong>0.12</strong>, <strong>Enter</strong>; потім <strong>E — Extrude (Видавлювання)</strong>, введіть <strong>-0.15</strong>, <strong>Enter</strong>.</li>
+<li>Перейдіть у вид ззаду (<strong>Ctrl + Numpad 1</strong>) і повторіть крок 28 для заднього фронтону. Поверніться в режим об’єкта (<strong>Tab</strong>).</li>
+</ol><figure class="shot"><img alt="" height="675" loading="lazy" src="assets/img/doc/pr-image151.webp" width="1235"/><figcaption>Рис. 8. Етапи моделювання даху і фронтону</figcaption></figure><div class="note"><p><em><strong>Примітка:</strong> не виділяйте гребінь через <strong>Alt + ЛКМ</strong> — так виділиться ціла петля ребер разом із нижньою частиною даху. Якщо фронтон вийшов «перекошеним», найімовірніше, не застосовано масштаб: скасуйте дії <strong>Ctrl + Z</strong> і виконайте <strong>Ctrl + A → Scale (Масштаб)</strong>.</em></p></div><h4 class="step-h">8. Целла та двері</h4><ol start="44">
+<li>Створіть целлу: додайте куб, <strong>Dimensions (Розміри)</strong> 5.0 × 12.0 × 2.4 m, <strong>Location Z (Розташування Z)</strong> = 1.8 m.</li>
+<li>Створіть двері: додайте куб, <strong>Dimensions</strong> 1.2 × 0.1 × 1.8 m, <strong>Location Y</strong> = -6 m, <strong>Location Z</strong> = 1.5 m.</li>
+</ol><h4 class="step-h">9. Матеріали та освітлення</h4><ol start="46">
+<li>Виділіть крепідому, на вкладці <strong>Material Properties (Властивості матеріалу)</strong> натисніть <strong>New (Новий)</strong> і назвіть матеріал «Мармур»: <strong>Base Color (Базовий колір)</strong> — Hex <strong>EDE4D3</strong>, <strong>Roughness (Шорсткість)</strong> = 0.55.</li>
+<li>Призначте мармур іншим частинам храму: виділіть колони, антаблемент, дах і целлу, а <strong>останньою</strong> — крепідому, натисніть <strong>Ctrl + L → Link Materials (Зв’язати матеріали)</strong>.</li>
+<li>Пофарбуйте тимпан: виділіть дах, перейдіть у режим редагування й виділіть заглиблені грані обох фронтонів. У списку матеріалів натисніть <strong>+</strong>, потім <strong>New (Новий)</strong>, назвіть матеріал «Тимпан» (Hex <strong>9C4A3A</strong>) і натисніть <strong>Assign (Призначити)</strong>. Поверніться в режим об’єкта.</li>
+<li>Створіть матеріали для дверей (Hex <strong>5A3B22</strong>) і землі — «Трава» (Hex <strong>5E8C3A</strong>, <strong>Roughness (Шорсткість)</strong> = 0.9).</li>
+<li>Налаштуйте небо: <strong>World Properties → Color (Властивості світу → Колір)</strong> — Hex <strong>8DB6E6</strong>. Виділіть джерело світла, на вкладці <strong>Object Data Properties (Властивості даних об’єкта)</strong> змініть тип на <strong>Sun (Сонце)</strong>, задайте <strong>Strength (Сила)</strong> = 4 і нахиліть промені обертанням (<strong>R</strong>). Перевірте вигляд у режимі <strong>Material Preview (Попередній перегляд матеріалу)</strong> — <strong>Z → Material Preview</strong>.</li>
+</ol><div class="note"><p><em><strong>Примітка:</strong> команда <strong>Ctrl + L → Link Materials (Зв’язати матеріали)</strong> копіює матеріали активного об’єкта на всі виділені — це значно швидше, ніж призначати матеріал кожному об’єкту окремо.</em></p></div><h4 class="step-h">10. Камера та рендеринг</h4><ol start="51">
+<li>Знайдіть ракурс, схожий на референс (фасад і бічна колонада під кутом, погляд трохи знизу), і прив’яжіть камеру до виду: <strong>View → Align View → Align Active Camera to View (Вид → Вирівняти вид → Вирівняти активну камеру за видом)</strong> (<strong>Ctrl + Alt + Numpad 0</strong>).</li>
+<li>У <strong>Render Properties (Властивості рендера)</strong> оберіть рушій <strong>EEVEE</strong> або <strong>Cycles</strong> і виконайте рендеринг: <strong>F12 — Render Image (Рендерити зображення)</strong>.</li>
+</ol><h4 class="step-h">11. Збереження роботи</h4><ol start="53">
+<li>У вікні рендера оберіть <strong>Image → Save As (Зображення → Зберегти як)</strong> (<strong>Shift + Alt + S</strong>), формат <strong>JPEG</strong>, назва — Парфенон_Прізвище.jpg. Збережіть сцену (<strong>Ctrl + S</strong>).</li>
+<li>Здайте роботу у форматах <strong>.jpeg</strong> та <strong>.blend</strong>.</li>
+</ol><div class="level level-4" id="lvl4"><span class="lv"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span><h3>Високий рівень складності</h3></div><p><strong>Завдання 3:</strong> <strong>Змоделюйте архітектурну пам’ятку з повторюваних елементів</strong>, застосувавши точні трансформації та модифікатори Array (Масив) і Mirror (Дзеркало). Теми на вибір: «Храм Гефеста в Афінах» (доричний периптер, 6 × 13 колон), «Толос — круглий храм» (колони по колу), «Павільйон Флори в парку “Софіївка” (Умань)», «Портик Червоного корпусу Київського університету» або інша пам’ятка, погоджена з викладачем. Робота повинна відповідати таким вимогам:</p><ol start="55">
+<li>Щонайменше <strong>два види повторюваних елементів</strong> створено модифікатором <strong>Array (Масив)</strong> (колони, сходинки, тригліфи фризу, балясини тощо).</li>
+<li>Симетричні частини побудовано модифікатором <strong>Mirror (Дзеркало)</strong> із правильно обраним центром симетрії — <strong>Mirror Object (Об’єкт віддзеркалення)</strong>.</li>
+<li>Розміри та положення основних об’єктів задано точно (панель N, числове введення), масштаб застосовано (<strong>Ctrl + A → Scale (Масштаб)</strong>).</li>
+<li>Щонайменше один об’єкт змінено в <strong>режимі редагування</strong>: <strong>Loop Cut (Петльовий розріз)</strong>, <strong>Extrude (Видавлювання)</strong> або <strong>Inset (Вставка)</strong>.</li>
+<li>Налаштовано матеріали (3–5 узгоджених кольорів), освітлення, камеру й ракурс.</li>
+<li>Виконано рендер, збережено файли <strong>.jpeg</strong> і <strong>.blend</strong>, додано коротку довідку (2–3 речення) про обрану пам’ятку.</li>
+</ol><div class="note"><p><em><strong>Примітка:</strong> для кругової колонади створіть колону на відстані від центру (у режимі редагування), а опорну точку залиште в центрі; додайте <strong>Empty (Порожній об’єкт)</strong>, поверніть його на 360° : N колон і використайте в Array <strong>Object Offset (Зсув за об’єктом)</strong>. Готову модель можна експортувати: <strong>File → Export → glTF 2.0 (Файл → Експорт → glTF 2.0)</strong>, формат <strong>.glb</strong>, — і переглянути її у браузері або на смартфоні.</em></p></div><p><strong>Приклад:</strong></p><figure class="shot"><img alt="" height="620" loading="lazy" src="assets/img/doc/pr-image152.webp" width="780"/><figcaption>Рис. 9. Приклад виконання: круглий храм-толос (20 колон створено модифікатором Array (Масив) з Object Offset (Зсув за об’єктом), Empty повернуто на 18°)</figcaption></figure></section><section class="topic" id="submit"><div class="topic-head"><span class="topic-num">✓</span><h2>Контрольні запитання</h2></div>
+<ol class="questions"><li>Що таке трансформація об’єкта? Назвіть три базові трансформації — Move (Переміщення), Rotate (Обертання), Scale (Масштабування) — та їх гарячі клавіші.</li><li>Як обмежити трансформацію однією віссю або виключити одну вісь? Наведіть приклади.</li><li>Які параметри відображаються на вкладці Item (Елемент) панелі N? Чим Scale (Масштаб) відрізняється від Dimensions (Розміри)?</li><li>Навіщо застосовувати масштаб командою Ctrl + A → Scale (Масштаб)? Що станеться, якщо цього не зробити?</li><li>Що таке Origin (Опорна точка) і як вона впливає на обертання та об’єднання об’єктів?</li><li>Чим відрізняються Duplicate (Дублювати, Shift + D) і Duplicate Linked (Зв’язаний дублікат, Alt + D)? Яку дію виконує Join (Об’єднати, Ctrl + J)?</li><li>Як працює модифікатор Array (Масив)? Що означає Relative Offset (Відносний зсув) із Factor X = 2.0?</li><li>Яку роль відіграє параметр Mirror Object (Об’єкт віддзеркалення) модифікатора Mirror (Дзеркало)? Який об’єкт ми обирали в роботі і чому?</li><li>Чому для бічних рядів Парфенону задавали Count (Кількість) = 15, а не 17?</li><li>Як за допомогою Loop Cut (Петльовий розріз), переміщення ребра, Inset (Вставка) і Extrude (Видавлювання) створити двосхилий дах і фронтон?</li><li>Назвіть основні частини давньогрецького храму.</li></ol>
+</section></main><nav class="lecture-nav" aria-label="Навігація між сторінками"><a class="prev" href="practical-07.html"><small>← Практична 7</small><b>Знайомство з інтерфейсом Blender. Створення геометричних примітивів</b></a><a class="next" href="practical-09.html"><small>Практична 9 →</small><b>Моделювання та текстурування 3D-об’єкта</b></a></nav>
+<footer>
+  <span class="addr">© 2026 <b>Київський професійно-педагогічний фаховий коледж імені Антона Макаренка</b> · 01135 м. Київ, вул. В. Чорновола, 24</span>
+  <button class="reset-btn" id="resetBtn" type="button">↺ скинути прогрес</button>
+</footer>
+</div>
+</div>
+<button class="to-top" type="button" aria-label="Нагору">↑</button>
+<script src="assets/js/course.js"></script>
+<script src="assets/js/lecture.js"></script>
+</body>
+</html>

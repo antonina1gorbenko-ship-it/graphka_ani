@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Практична робота № 4. Створення векторної ілюстрації в Inkscape · Комп’ютерна графіка та анімація</title>
+<meta name="description" content="Електронний посібник «Комп’ютерна графіка та анімація»: Практична робота № 4. Створення векторної ілюстрації в Inkscape">
+<meta name="theme-color" content="#4A1FA8">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>try{var t=localStorage.getItem('kga-theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+</head>
+<body data-page="practical-04">
+<a class="skip" href="#content">Перейти до змісту</a>
+
+<div class="course-bar">
+  <div class="course-bar-inner">
+    <button class="bar-btn menu-btn" id="menuToggle" type="button" aria-controls="sidebar" aria-expanded="false">☰ <span class="lbl">Меню</span></button>
+    <a class="course-home" href="index.html" title="На головну сторінку">
+      <span class="logo">КГА</span><span class="t">Комп’ютерна графіка та анімація<small>Електронний посібник</small></span>
+    </a>
+    <div class="course-actions">
+      <button class="bar-btn" id="themeToggle" type="button" aria-label="Змінити тему оформлення">◐ <span class="lbl">Тема</span></button>
+    </div>
+  </div>
+</div>
+
+<div class="layout">
+<aside class="sidebar" id="sidebar" aria-label="Розділи посібника">
+<div class="side-title">Розділи посібника</div><ul class="side-nav">
+<li><a href="index.html"><span class="ic">⌂</span>Головна</a></li>
+<li><a href="annotation.html"><span class="ic">✦</span>Анотація</a></li>
+<li><a href="program.html"><span class="ic">☷</span>Навчальна програма</a></li>
+<li><a href="criteria.html"><span class="ic">★</span>Критерії оцінювання</a></li>
+<li><details><summary><a href="theory.html"><span class="ic">▤</span>Теоретичний матеріал</a></summary><ul class="sub"><li><a href="lecture-01.html" class="" data-page="lecture-01"><span class="n">01</span>Поняття про комп’ютерну графіку та її види<span class="done">✓</span></a></li><li><a href="lecture-02.html" class="" data-page="lecture-02"><span class="n">02</span>Програмне забезпечення для створення та обробки зображень растрової графіки<span class="done">✓</span></a></li><li><a href="lecture-03.html" class="" data-page="lecture-03"><span class="n">03</span>Інструменти пошарової обробки та корекції зображень у растровій графіці<span class="done">✓</span></a></li><li><a href="lecture-04.html" class="" data-page="lecture-04"><span class="n">04</span>Програмне забезпечення для створення та обробки зображень векторної графіки<span class="done">✓</span></a></li><li><a href="lecture-05.html" class="" data-page="lecture-05"><span class="n">05</span>Композиція, шари та спецефекти у векторній графіці<span class="done">✓</span></a></li><li><a href="lecture-06.html" class="" data-page="lecture-06"><span class="n">06</span>Типографіка в графічному дизайні<span class="done">✓</span></a></li><li><a href="lecture-07.html" class="" data-page="lecture-07"><span class="n">07</span>Поняття тривимірної графіки та інтерфейс редактора Blender<span class="done">✓</span></a></li><li><a href="lecture-08.html" class="" data-page="lecture-08"><span class="n">08</span>Побудова та трансформація тривимірних об’єктів<span class="done">✓</span></a></li><li><a href="lecture-09.html" class="" data-page="lecture-09"><span class="n">09</span>Моделювання та текстурування<span class="done">✓</span></a></li><li><a href="lecture-10.html" class="" data-page="lecture-10"><span class="n">10</span>Основи двовимірної (2D) анімації<span class="done">✓</span></a></li><li><a href="lecture-11.html" class="" data-page="lecture-11"><span class="n">11</span>Основи тривимірної (3D) анімації<span class="done">✓</span></a></li><li><a href="lecture-12.html" class="" data-page="lecture-12"><span class="n">12</span>Анімація персонажів, ефекти та рендеринг тривимірної сцени<span class="done">✓</span></a></li></ul></details></li>
+<li><details open><summary><a href="practical.html"><span class="ic">⚒</span>Практичні роботи</a></summary><ul class="sub"><li><a href="practical-01.html" class="" data-page="practical-01"><span class="n">ПР1</span>Визначення колірних моделей та форматів графічних файлів<span class="done">✓</span></a></li><li><a href="practical-02.html" class="" data-page="practical-02"><span class="n">ПР2</span>Створення та редагування растрового зображення в GIMP/Photopea<span class="done">✓</span></a></li><li><a href="practical-03.html" class="" data-page="practical-03"><span class="n">ПР3</span>Пошарова обробка та корекція растрового зображення<span class="done">✓</span></a></li><li><a href="practical-04.html" class="active" data-page="practical-04"><span class="n">ПР4</span>Створення векторної ілюстрації в Inkscape<span class="done">✓</span></a></li><li><a href="practical-05.html" class="" data-page="practical-05"><span class="n">ПР5</span>Робота з текстом в редакторі Inkscape<span class="done">✓</span></a></li><li><a href="practical-06.html" class="" data-page="practical-06"><span class="n">ПР6</span>Створення текстової композиції з використанням правил типографіки<span class="done">✓</span></a></li><li><a href="practical-07.html" class="" data-page="practical-07"><span class="n">ПР7</span>Знайомство з інтерфейсом Blender. Створення геометричних примітивів<span class="done">✓</span></a></li><li><a href="practical-08.html" class="" data-page="practical-08"><span class="n">ПР8</span>Побудова та трансформація тривимірних об’єктів<span class="done">✓</span></a></li><li><a href="practical-09.html" class="" data-page="practical-09"><span class="n">ПР9</span>Моделювання та текстурування 3D-об’єкта<span class="done">✓</span></a></li><li><a href="practical-10.html" class="" data-page="practical-10"><span class="n">ПР10</span>Створення 2D-анімації за допомогою ключових кадрів<span class="done">✓</span></a></li><li><a href="practical-11.html" class="" data-page="practical-11"><span class="n">ПР11</span>Анімація персонажів та рендеринг тривимірної сцени<span class="done">✓</span></a></li></ul></details></li>
+<li><a href="self-study.html"><span class="ic">✎</span>Самостійна робота</a></li>
+<li><a href="control-work.html"><span class="ic">◎</span>Контрольна робота</a></li>
+<li><a href="glossary.html"><span class="ic">Аа</span>Глосарій</a></li>
+<li><a href="sources.html"><span class="ic">❏</span>Використані джерела</a></li>
+<li><a href="author.html"><span class="ic">☺</span>Укладач</a></li>
+</ul><div class="side-foot">Спеціальність 015 Професійна освіта (015.39 Цифрові технології) / А5.39<br>Фаховий молодший бакалавр</div></aside>
+<div class="scrim"></div>
+<div class="content" id="content">
+<header class="hero">
+  <img class="hero-net" src="assets/img/hero-net.svg" alt="" aria-hidden="true">
+  
+  <div class="hero-inner">
+    <span class="eyebrow">Практична робота № 4</span>
+    <h1>Створення векторної ілюстрації в <span class="hl">Inkscape</span></h1>
+    
+    <div class="meta-row"><span class="meta-chip">◷ <b>2 год</b></span><a class="meta-chip" href="lecture-04.html">▤ Лекція <b>4</b></a><a class="meta-chip" href="practical.html#criteria">★ Критерії оцінювання</a></div>
+  </div>
+</header>
+<nav class="toc-bar" aria-label="Зміст сторінки">
+  <div class="toc-inner"><a href="#theory" data-toc="theory">Теоретичні відомості</a><a href="#work" data-toc="work">Хід виконання роботи</a><a href="#lvl1" data-toc="lvl1">Початковий рівень</a><a href="#lvl2" data-toc="lvl2">Середній рівень</a><a href="#lvl3" data-toc="lvl3">Достатній рівень</a><a href="#lvl4" data-toc="lvl4">Високий рівень</a><a href="#submit" data-toc="submit">Контрольні запитання</a><span class="toc-progress" id="tocProgress">прогрес: <b>0%</b></span></div>
+  <div class="progress-track"><div class="fill" id="progressFill"></div></div>
+</nav>
+<main><div class="goal"><h2>Мета та засоби</h2><dl><dt>Мета</dt><dd>Сформувати практичні навички створення графічних макетів у середовищі Inkscape, зокрема розробки візитки та обкладинки для Reels, із дотриманням принципів композиції, типографіки, кольорової гармонії та підготовки файлів до цифрового й поліграфічного використання.</dd></dl></div><section class="topic" id="theory"><div class="topic-head"><span class="topic-num">01</span><h2>Теоретичні відомості</h2></div><p><strong>Макет</strong> — це графічний план верстки, який дає чітке уявлення про розподіл матеріалів на полосах і про всі деталі їх оформлення. Макет відповідає на питання: що, де і в якому розмірі розташоване на сторінці чи в кадрі.</p><p><strong>Макетування</strong> — процес компонування елементів макету: колонок, текстових блоків, графічного матеріалу, колірних рішень, колонтитулів, роздільних ліній, рамок та інших елементів оформлення.</p><p>На основі макету шляхом компоновки текстових та графічних елементів здійснюється <strong>верстання</strong> — формування верстки полос (сторінок) видання.</p><p><strong>Композиція</strong> — взаємне розташування елементів, що формує цілісне сприйняття роботи. Основні принципи композиції:</p><p>баланс (симетричний або асиметричний);</p><p>контраст (розмір, колір, форма);</p><p>ритм і повторення;</p><p>акцент (фокус уваги);</p><p>єдність стилю.</p><p><strong>Типографіка</strong> — мистецтво роботи з текстом. У сучасному освітньому процесі її розуміння є обов’язковим для дизайнера. Типографіка включає:</p><p>вибір шрифту відповідно до цілі;</p><p>налаштування міжрядкового інтервалу;</p><p>вирівнювання тексту;</p><p>забезпечення читабельності.</p><p><strong>Векторна графіка</strong>, яка використовується в Inkscape, базується на математичних описах об’єктів (точках, відрізках, кривих). Її переваги: масштабування без втрати якості; можливість редагування кожного елемента; компактність файлів.</p><p>Інструменти векторного редактора дозволяють:</p><p>створювати геометричні форми;</p><p>працювати з кривими Безьє;</p><p>застосовувати градієнти та прозорість;</p><p>виконувати операції над об’єктами (об’єднання, відсікання, вирівнювання).</p><p><strong>UX (користувацький досвід)</strong> у графічному дизайні також має значення. Навіть проста візитка або обкладинка повинна швидко зчитуватися, мати чітку ієрархію та не перевантажувати користувача.</p><p>У випадку створення обкладинки для <strong>Reels</strong> важливим є врахування адаптивності контенту:</p><p>безпечні зони (щоб текст не перекривався інтерфейсом);</p><p>вертикальний формат (9:16);</p><p>фокус на центр композиції.</p><p><strong>Формати збереження</strong> також мають значення:</p><p>SVG — для подальшого редагування;</p><p>PDF — для друку;</p><p>PNG — для цифрового використання.</p></section><section class="topic" id="work"><div class="topic-head"><span class="topic-num">02</span><h2>Хід виконання роботи</h2></div><div class="level level-1" id="lvl1"><span class="lv"><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><h3>Початковий рівень складності</h3></div><p><strong>Завдання 1:</strong> Створити візитку за зразком (див. рисунок).</p><figure class="shot"><img alt="" height="650" loading="lazy" src="assets/img/doc/pr-image71.webp" width="829"/></figure><h4 class="step-h">1. Створення документа</h4><ol>
+<li>Запусти графічний редактор Inkscape.</li>
+</ol><ol start="2">
+<li>Налаштуй розміри візитки: <strong>Файл → Створити з шаблону → Поліграфія → Візитка (File → New from Template → Print → Business Card)</strong>. Натисни <strong>Створити з шаблону (Create from Template)</strong>.</li>
+</ol><figure class="shot"><img alt="" height="894" loading="lazy" src="assets/img/doc/pr-image72.webp" width="1004"/></figure><div class="note"><p><em><strong>Примітка:</strong> шаблон «Візитка» одразу задає стандартні розміри, тому не потрібно вираховувати їх вручну.</em></p></div><h4 class="step-h">2. Налаштування напрямних</h4><ol start="3">
+<li>Увімкни напрямні: <strong>Перегляд → Напрямні (View → Guides)</strong>.</li>
+<li>За потреби витягни напрямні з лінійок — наведи курсор на лінійку та, утримуючи ліву кнопку миші, перетягни лінію на полотно.</li>
+</ol><div class="note"><p><em><strong>Примітка:</strong> напрямні допомагають вирівнювати елементи та дотримуватися полів візитки.</em></p></div><h4 class="step-h">3. Оформлення шаблону</h4><ol start="5">
+<li>Обери інструмент <strong>Зірка/Багатокутник (Star/Polygon Tool)</strong> та встанови 3 кути, щоб отримати трикутник.</li>
+<li>Намалюй трикутник у куті візитки та обери для нього градієнтну заливку: відкрий вікно командою <strong>Об’єкт → Заповнення та штрих (Object → Fill and Stroke)</strong> (Shift+Ctrl+F) і натисни кнопку <strong>Лінійний градієнт (Linear Gradient)</strong>.</li>
+<li>Скопіюй об’єкт «Трикутник»: <strong>Правка → Дублювати (Edit → Duplicate)</strong> або Ctrl+D. Задай колір копії з палітри кольорів у нижній частині вікна Inkscape.</li>
+<li>Розташуй трикутники на візитці, як на зразку.</li>
+</ol><div class="note"><p><em><strong>Примітка:</strong> кілька трикутників різних відтінків одного кольору створюють динамічний фон без зайвих деталей.</em></p></div><div class="level level-2" id="lvl2"><span class="lv"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span><h3>Середній рівень складності</h3></div><h4 class="step-h">4. Додавання логотипу</h4><ol start="9">
+<li>Імпортуй зображення логотипу: <strong>Файл → Імпортувати (File → Import)</strong> (Ctrl+I).</li>
+<li>Знайди файл логотипу на комп’ютері, обери його та натисни <strong>Відкрити (Open)</strong>.</li>
+<li>Перемісти логотип на потрібне місце. Змінюючи розмір логотипу, утримуй клавішу <strong>Ctrl</strong>, щоб зберегти пропорції.</li>
+<li>Перетвори растровий логотип на векторний: <strong>Контур → Векторизувати растр (Path → Trace Bitmap)</strong>.</li>
+<li>Змін колір логотипа за допомогою вікна <strong>Заповнення та штрих (Fill and Stroke)</strong>.</li>
+</ol><div class="note"><p><em><strong>Примітка:</strong> векторизований логотип можна масштабувати без втрати якості та перефарбовувати під будь-який фон.</em></p></div><h4 class="step-h">5. Додавання тексту</h4><ol start="14">
+<li>Обери інструмент <strong>Текст (Text Tool)</strong> (клавіша T) на панелі інструментів.</li>
+<li>Клацни на візитці та введи необхідний текст: ім’я, посаду, контактні дані.</li>
+<li>Відформатуй текст: обери шрифт, розмір і колір на панелі параметрів інструмента.</li>
+<li>Вирівняй текст відносно інших елементів: <strong>Об’єкт → Вирівняти та розподілити (Object → Align and Distribute)</strong> (Shift+Ctrl+A).</li>
+</ol><div class="note"><p><em><strong>Примітка:</strong> для контактних даних використовуй один шрифт і не більше двох розмірів — так візитка швидко зчитується.</em></p></div><h4 class="step-h">6. Додавання графічних елементів (за бажанням)</h4><ol start="18">
+<li>Використай інструмент <strong>Криві Безьє (Bezier Tool)</strong> або інструменти фігур (<strong>Прямокутник (Rectangle)</strong>, <strong>Еліпс (Ellipse)</strong>), щоб створити лінії, піктограми, геометричні фігури чи інші графічні елементи.</li>
+</ol><h4 class="step-h">7. Компонування візитки</h4><ol start="19">
+<li>Розташуй усі елементи на візитці, враховуючи правила композиції. Залиш достатньо вільного простору між елементами.</li>
+<li>Використовуй інструменти вирівнювання для точного розташування елементів.</li>
+</ol><h4 class="step-h">8. Збереження</h4><ol start="21">
+<li>Збережи візитку для друку: <strong>Файл → Зберегти як (File → Save As)</strong>, у списку типів файлів обери <strong>PDF</strong> та збережи файл.</li>
+<li>Також збережи документ ще й у форматі <strong>.svg</strong> (Файл → Зберегти як), щоб мати можливість редагувати його надалі.</li>
+</ol><h4 class="step-h">9. Друк (за можливості)</h4><ol start="23">
+<li>Роздрукуй візитку на кольоровому принтері: <strong>Файл → Друк (File → Print)</strong> (Ctrl+P).</li>
+</ol><div class="level level-3" id="lvl3"><span class="lv"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span><h3>Достатній рівень складності</h3></div><p><strong>Завдання 2:</strong> Створити обкладинку для Reels (див. рисунок), враховуючи сліпі зони для обкладинки та тексту у Reels.</p><figure class="shot"><img alt="" height="825" loading="lazy" src="assets/img/doc/pr-image73.webp" width="727"/></figure><h4 class="step-h">1. Створення нового документа</h4><ol>
+<li>Запусти графічний редактор Inkscape. Створи новий документ: <strong>Файл → Створити (File → New)</strong>.</li>
+<li>Налаштуй параметри документа: <strong>Файл → Параметри документа (File → Document Properties)</strong> (Shift+Ctrl+D).</li>
+<li>Встанови: ширина — <strong>1080 px</strong>; висота — <strong>1920 px</strong>; орієнтація — <strong>Книжкова (Portrait)</strong>; співвідношення сторін — <strong>9:16</strong>.</li>
+</ol><figure class="shot"><img alt="" height="655" loading="lazy" src="assets/img/doc/pr-image74.webp" width="967"/></figure><div class="note"><p><em><strong>Примітка:</strong> формат 9:16 використовується для вертикального контенту в Instagram Reels, TikTok та YouTube Shorts.</em></p></div><h4 class="step-h">2. Додавання шаблону «сліпих зон»</h4><ol start="4">
+<li>Імпортуй зображення: <strong>Файл → Імпортувати (File → Import)</strong>.</li>
+<li>Обери файл: «Сліпі зони для обкладинки та тексту у Reels 9×16».</li>
+<li>Розмісти зображення по центру документа.</li>
+</ol><figure class="shot"><img alt="" height="652" loading="lazy" src="assets/img/doc/pr-image75.webp" width="462"/></figure><div class="note"><p><em><strong>Примітка:</strong> «сліпі зони» допомагають не розташовувати важливий текст у місцях, які можуть перекриватися інтерфейсом Instagram.</em></p></div><h4 class="step-h">3. Додавання напрямних</h4><ol start="7">
+<li>Увімкни напрямні: <strong>Перегляд → Напрямні (View → Guides)</strong>.</li>
+<li>Перетягни напрямні з лінійок до меж безпечної зони.</li>
+<li>Виділи зображення шаблону та видали його клавішею <strong>Delete</strong>.</li>
+</ol><figure class="shot"><img alt="" height="602" loading="lazy" src="assets/img/doc/pr-image76.webp" width="440"/></figure><div class="note"><p><em><strong>Примітка:</strong> напрямні допомагають вирівнювати елементи та будувати композицію професійно.</em></p></div><h4 class="step-h">4. Створення фонового прямокутника</h4><ol start="10">
+<li>Обери інструмент <strong>Прямокутник (Rectangle Tool)</strong>.</li>
+<li>Намалюй прямокутник на весь документ.</li>
+<li>Встанови заливку — білий колір, контур — без контуру (Заповнення та штрих → X).</li>
+</ol><figure class="shot"><img alt="" height="928" loading="lazy" src="assets/img/doc/pr-image77.webp" width="1124"/></figure><div class="note"><p><em><strong>Примітка:</strong> великі фонові форми краще створювати окремими об’єктами — це спрощує редагування дизайну.</em></p></div><h4 class="step-h">5. Додавання орнаменту вишиванки</h4><ol start="13">
+<li>Імпортуй орнамент: <strong>Файл → Імпортувати (File → Import)</strong>.</li>
+<li>Масштабуй зображення, утримуючи клавішу <strong>Ctrl</strong>.</li>
+</ol><div class="note"><p><em><strong>Примітка:</strong> утримання Ctrl зберігає пропорції зображення та запобігає деформації.</em></p></div><h4 class="step-h">6. Додавання тексту</h4><ol start="15">
+<li>Обери інструмент <strong>Текст (Text Tool)</strong>.</li>
+<li>Введи текст: «КППФК».</li>
+<li>Встанови білий колір тексту, потрібний розмір, напівжирне накреслення.</li>
+<li>Виділи текст. Продублюй його: <strong>Правка → Дублювати (Edit → Duplicate)</strong> або клавіші Ctrl+D.</li>
+</ol><figure class="shot"><img alt="" height="768" loading="lazy" src="assets/img/doc/pr-image78.webp" width="1400"/></figure><div class="note"><p><em><strong>Примітка:</strong> дублювання допомагає швидко створювати композиційні елементи без повторного форматування.</em></p></div><h4 class="step-h">7. Створення відсікання (Clipping)</h4><ol start="19">
+<li>Виділи текст і орнамент вишиванки (утримуючи <strong>Shift</strong>).</li>
+<li>Виконай команду: <strong>Об’єкт → Відсікання → Встановити обрізання (Object → Clip → Set)</strong>.</li>
+</ol><figure class="shot"><img alt="" height="602" loading="lazy" src="assets/img/doc/pr-image79.webp" width="1365"/></figure><ol start="21">
+<li>Задай світло-сірий колір для копії тексту.</li>
+</ol><figure class="shot"><img alt="" height="846" loading="lazy" src="assets/img/doc/pr-image80.webp" width="1360"/></figure><div class="note"><p><em><strong>Примітка:</strong> відсікання дозволяє «вписати» зображення у форму тексту — популярний прийом у сучасному графічному дизайні.</em></p></div><h4 class="step-h">8. Створення кольорового фону</h4><ol start="22">
+<li>Створи новий прямокутник: <strong>Прямокутник (Rectangle Tool)</strong>. Встанови червоний колір заливки.</li>
+<li>Перемісти прямокутник назад: <strong>Об’єкт → Опустити вниз (Object → Lower to Bottom)</strong>.</li>
+<li>Заокругли кути прямокутника за допомогою круглого синього маркера.</li>
+</ol><figure class="shot"><img alt="" height="558" loading="lazy" src="assets/img/doc/pr-image81.webp" width="1321"/></figure><h4 class="step-h">9. Завершення композиції</h4><ol start="25">
+<li>Додай додаткові декоративні елементи, текст і графіку.</li>
+<li>Вирівняй композицію за напрямними.</li>
+<li>Колір тексту задай за допомогою інструмента <strong>Піпетка (Dropper)</strong> з кольорів композиції.</li>
+</ol><figure class="shot"><img alt="" height="700" loading="lazy" src="assets/img/doc/pr-image82.webp" width="1400"/></figure><ol start="28">
+<li>За допомогою команди <strong>Об’єкт → Відсікання → Встановити обрізання (Object → Clip → Set)</strong> обріж елементи вишиванки вгорі та внизу.</li>
+</ol><figure class="shot"><img alt="" height="605" loading="lazy" src="assets/img/doc/pr-image83.webp" width="1318"/></figure><h4 class="step-h">10. Експорт роботи</h4><ol start="29">
+<li>Виконай <strong>Файл → Експортувати (File → Export)</strong>. Обери формат <strong>PNG</strong> та збережи файл.</li>
+<li>Збережи редагований файл: <strong>Файл → Зберегти як (File → Save As)</strong>, формат <strong>SVG</strong>.</li>
+</ol><div class="note"><p><em><strong>Примітка:</strong> PNG забезпечує якісне зображення без втрати деталей. SVG дозволяє редагувати векторні елементи без втрати якості навіть через тривалий час після створення Проєкту.</em></p></div><div class="level level-4" id="lvl4"><span class="lv"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span><h3>Високий рівень складності</h3></div><p><strong>Завдання 3:</strong> Створіть серію з 3 обкладинок Reels у єдиному стилі на тему: <strong>кібергігієна</strong> (наприклад: надійні паролі, двофакторна автентифікація, розпізнавання фішингу). Використайте техніки із завдання 2: безпечні зони, напрямні, відсікання (Clip), заокруглені фонові форми, векторизацію та піпетку для підбору кольорів. Усі обкладинки мають мати спільну палітру (3–4 кольори), однакові шрифти, повторюваний декоративний елемент і однакову сітку. Збережіть редагований файл у форматах <strong>.svg</strong> і <strong>.png</strong>. Здайте роботи на перевірку.</p><p>Приклад:</p><figure class="shot"><img alt="" height="825" loading="lazy" src="assets/img/doc/pr-image73.webp" width="727"/></figure></section><section class="topic" id="submit"><div class="topic-head"><span class="topic-num">✓</span><h2>Контрольні запитання</h2></div>
+<ol class="questions"><li>Що таке макет у графічному дизайні?</li><li>Які основні елементи макету використовуються при верстці?</li><li>Що таке макетування і які компоненти воно включає?</li><li>Яка роль напрямних у створенні макету в Inkscape?</li><li>Як змінити розміри сторінки під макет візитки в Inkscape?</li><li>Які інструменти використовуються для додавання та редагування тексту у макеті?</li><li>Як створити ефект обрізання тексту за допомогою об’єкта в Inkscape (Clip)?</li><li>Чому важливо зберігати макет у форматах .svg та .pdf?</li><li>Що таке безпечні («сліпі») зони Reels і чому їх потрібно враховувати?</li><li>Які переваги векторної графіки порівняно з растровою під час створення візиток та обкладинок?</li></ol>
+</section></main><nav class="lecture-nav" aria-label="Навігація між сторінками"><a class="prev" href="practical-03.html"><small>← Практична 3</small><b>Пошарова обробка та корекція растрового зображення</b></a><a class="next" href="practical-05.html"><small>Практична 5 →</small><b>Робота з текстом в редакторі Inkscape</b></a></nav>
+<footer>
+  <span class="addr">© 2026 <b>Київський професійно-педагогічний фаховий коледж імені Антона Макаренка</b> · 01135 м. Київ, вул. В. Чорновола, 24</span>
+  <button class="reset-btn" id="resetBtn" type="button">↺ скинути прогрес</button>
+</footer>
+</div>
+</div>
+<button class="to-top" type="button" aria-label="Нагору">↑</button>
+<script src="assets/js/course.js"></script>
+<script src="assets/js/lecture.js"></script>
+</body>
+</html>

@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Практична робота № 11. Анімація персонажів та рендеринг тривимірної сцени · Комп’ютерна графіка та анімація</title>
+<meta name="description" content="Електронний посібник «Комп’ютерна графіка та анімація»: Практична робота № 11. Анімація персонажів та рендеринг тривимірної сцени">
+<meta name="theme-color" content="#4A1FA8">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>try{var t=localStorage.getItem('kga-theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+</head>
+<body data-page="practical-11">
+<a class="skip" href="#content">Перейти до змісту</a>
+
+<div class="course-bar">
+  <div class="course-bar-inner">
+    <button class="bar-btn menu-btn" id="menuToggle" type="button" aria-controls="sidebar" aria-expanded="false">☰ <span class="lbl">Меню</span></button>
+    <a class="course-home" href="index.html" title="На головну сторінку">
+      <span class="logo">КГА</span><span class="t">Комп’ютерна графіка та анімація<small>Електронний посібник</small></span>
+    </a>
+    <div class="course-actions">
+      <button class="bar-btn" id="themeToggle" type="button" aria-label="Змінити тему оформлення">◐ <span class="lbl">Тема</span></button>
+    </div>
+  </div>
+</div>
+
+<div class="layout">
+<aside class="sidebar" id="sidebar" aria-label="Розділи посібника">
+<div class="side-title">Розділи посібника</div><ul class="side-nav">
+<li><a href="index.html"><span class="ic">⌂</span>Головна</a></li>
+<li><a href="annotation.html"><span class="ic">✦</span>Анотація</a></li>
+<li><a href="program.html"><span class="ic">☷</span>Навчальна програма</a></li>
+<li><a href="criteria.html"><span class="ic">★</span>Критерії оцінювання</a></li>
+<li><details><summary><a href="theory.html"><span class="ic">▤</span>Теоретичний матеріал</a></summary><ul class="sub"><li><a href="lecture-01.html" class="" data-page="lecture-01"><span class="n">01</span>Поняття про комп’ютерну графіку та її види<span class="done">✓</span></a></li><li><a href="lecture-02.html" class="" data-page="lecture-02"><span class="n">02</span>Програмне забезпечення для створення та обробки зображень растрової графіки<span class="done">✓</span></a></li><li><a href="lecture-03.html" class="" data-page="lecture-03"><span class="n">03</span>Інструменти пошарової обробки та корекції зображень у растровій графіці<span class="done">✓</span></a></li><li><a href="lecture-04.html" class="" data-page="lecture-04"><span class="n">04</span>Програмне забезпечення для створення та обробки зображень векторної графіки<span class="done">✓</span></a></li><li><a href="lecture-05.html" class="" data-page="lecture-05"><span class="n">05</span>Композиція, шари та спецефекти у векторній графіці<span class="done">✓</span></a></li><li><a href="lecture-06.html" class="" data-page="lecture-06"><span class="n">06</span>Типографіка в графічному дизайні<span class="done">✓</span></a></li><li><a href="lecture-07.html" class="" data-page="lecture-07"><span class="n">07</span>Поняття тривимірної графіки та інтерфейс редактора Blender<span class="done">✓</span></a></li><li><a href="lecture-08.html" class="" data-page="lecture-08"><span class="n">08</span>Побудова та трансформація тривимірних об’єктів<span class="done">✓</span></a></li><li><a href="lecture-09.html" class="" data-page="lecture-09"><span class="n">09</span>Моделювання та текстурування<span class="done">✓</span></a></li><li><a href="lecture-10.html" class="" data-page="lecture-10"><span class="n">10</span>Основи двовимірної (2D) анімації<span class="done">✓</span></a></li><li><a href="lecture-11.html" class="" data-page="lecture-11"><span class="n">11</span>Основи тривимірної (3D) анімації<span class="done">✓</span></a></li><li><a href="lecture-12.html" class="" data-page="lecture-12"><span class="n">12</span>Анімація персонажів, ефекти та рендеринг тривимірної сцени<span class="done">✓</span></a></li></ul></details></li>
+<li><details open><summary><a href="practical.html"><span class="ic">⚒</span>Практичні роботи</a></summary><ul class="sub"><li><a href="practical-01.html" class="" data-page="practical-01"><span class="n">ПР1</span>Визначення колірних моделей та форматів графічних файлів<span class="done">✓</span></a></li><li><a href="practical-02.html" class="" data-page="practical-02"><span class="n">ПР2</span>Створення та редагування растрового зображення в GIMP/Photopea<span class="done">✓</span></a></li><li><a href="practical-03.html" class="" data-page="practical-03"><span class="n">ПР3</span>Пошарова обробка та корекція растрового зображення<span class="done">✓</span></a></li><li><a href="practical-04.html" class="" data-page="practical-04"><span class="n">ПР4</span>Створення векторної ілюстрації в Inkscape<span class="done">✓</span></a></li><li><a href="practical-05.html" class="" data-page="practical-05"><span class="n">ПР5</span>Робота з текстом в редакторі Inkscape<span class="done">✓</span></a></li><li><a href="practical-06.html" class="" data-page="practical-06"><span class="n">ПР6</span>Створення текстової композиції з використанням правил типографіки<span class="done">✓</span></a></li><li><a href="practical-07.html" class="" data-page="practical-07"><span class="n">ПР7</span>Знайомство з інтерфейсом Blender. Створення геометричних примітивів<span class="done">✓</span></a></li><li><a href="practical-08.html" class="" data-page="practical-08"><span class="n">ПР8</span>Побудова та трансформація тривимірних об’єктів<span class="done">✓</span></a></li><li><a href="practical-09.html" class="" data-page="practical-09"><span class="n">ПР9</span>Моделювання та текстурування 3D-об’єкта<span class="done">✓</span></a></li><li><a href="practical-10.html" class="" data-page="practical-10"><span class="n">ПР10</span>Створення 2D-анімації за допомогою ключових кадрів<span class="done">✓</span></a></li><li><a href="practical-11.html" class="active" data-page="practical-11"><span class="n">ПР11</span>Анімація персонажів та рендеринг тривимірної сцени<span class="done">✓</span></a></li></ul></details></li>
+<li><a href="self-study.html"><span class="ic">✎</span>Самостійна робота</a></li>
+<li><a href="control-work.html"><span class="ic">◎</span>Контрольна робота</a></li>
+<li><a href="glossary.html"><span class="ic">Аа</span>Глосарій</a></li>
+<li><a href="sources.html"><span class="ic">❏</span>Використані джерела</a></li>
+<li><a href="author.html"><span class="ic">☺</span>Укладач</a></li>
+</ul><div class="side-foot">Спеціальність 015 Професійна освіта (015.39 Цифрові технології) / А5.39<br>Фаховий молодший бакалавр</div></aside>
+<div class="scrim"></div>
+<div class="content" id="content">
+<header class="hero">
+  <img class="hero-net" src="assets/img/hero-net.svg" alt="" aria-hidden="true">
+  
+  <div class="hero-inner">
+    <span class="eyebrow">Практична робота № 11</span>
+    <h1>Анімація персонажів та рендеринг тривимірної <span class="hl">сцени</span></h1>
+    
+    <div class="meta-row"><span class="meta-chip">◷ <b>2 год</b></span><a class="meta-chip" href="lecture-12.html">▤ Лекція <b>12</b></a><a class="meta-chip" href="practical.html#criteria">★ Критерії оцінювання</a></div>
+  </div>
+</header>
+<nav class="toc-bar" aria-label="Зміст сторінки">
+  <div class="toc-inner"><a href="#theory" data-toc="theory">Теоретичні відомості</a><a href="#work" data-toc="work">Хід виконання роботи</a><a href="#lvl1" data-toc="lvl1">Початковий рівень</a><a href="#lvl2" data-toc="lvl2">Середній рівень</a><a href="#lvl3" data-toc="lvl3">Достатній рівень</a><a href="#lvl4" data-toc="lvl4">Високий рівень</a><a href="#submit" data-toc="submit">Контрольні запитання</a><span class="toc-progress" id="tocProgress">прогрес: <b>0%</b></span></div>
+  <div class="progress-track"><div class="fill" id="progressFill"></div></div>
+</nav>
+<main><div class="goal"><h2>Мета та засоби</h2><dl><dt>Мета</dt><dd>сформувати навички створення скелета (Armature) персонажа і прив’язування до нього моделі, постановки поз у режимі Pose Mode, анімації персонажа методом «від блокінгу до сплайнінгу» з використанням принципів анімації, налаштування освітлення, камери, розмиття в русі та рендерингу анімації у відео; розвивати спостережливість, відчуття ритму й акторську уяву.</dd></dl></div><section class="topic" id="theory"><div class="topic-head"><span class="topic-num">01</span><h2>Теоретичні відомості</h2></div><p><strong>Анімація персонажа</strong> відрізняється від анімації предметів тим, що глядач оцінює не просто рух, а <strong>характер і емоцію</strong>. Щоб керувати персонажем, у нього «вбудовують» <strong>скелет</strong> — об’єкт <strong>Armature</strong> (Арматура), що складається з <strong>кісток</strong> (bones). Кістки утворюють ієрархію: стегно — батьківська кістка для гомілки, плече — для передпліччя. Повертаючи батьківську кістку, ми рухаємо всі дочірні (рис. 1).</p><figure class="shot"><img alt="" height="520" loading="lazy" src="assets/img/doc/pr-image170.webp" width="420"/><figcaption>Рис. 1. Скелет (Armature) усередині моделі робота: кожна деталь прив’язана до своєї кістки</figcaption></figure><p>Модель прив’язують до скелета двома способами:</p><ul>
+<li><strong>жорстке прив’язування</strong> — кожна деталь «механічного» персонажа (робота, ляльки) прив’язується до однієї кістки: <strong>Ctrl + P → Bone</strong> (Кістка). Деталь рухається разом із кісткою без деформацій;</li>
+<li><strong>деформація сітки</strong> — суцільна модель (людина, тварина) прив’язується до всього скелета: <strong>Ctrl + P → With Automatic Weights</strong> (З автоматичними вагами); вплив кісток уточнюють у режимі <strong>Weight Paint</strong> (Малювання вагами).</li>
+</ul><p>Пози ставлять у режимі <strong>Pose Mode</strong> (Режим пози, <strong>Ctrl + Tab</strong>): кістки обертають (<strong>R</strong>), а кореневу кістку ще й переміщують (<strong>G</strong>). Ключі ставлять клавішею <strong>I</strong> або набором <strong>K → Whole Character</strong> (Увесь персонаж). Професійні аніматори працюють поетапно: <strong>блокінг</strong> — ключові пози з інтерполяцією <strong>Constant</strong> (Постійна), щоб оцінити таймінг, а потім <strong>сплайнінг</strong> — перехід до <strong>Bezier</strong> (Безьє) і доведення кривих у Graph Editor (рис. 2).</p><figure class="shot"><img alt="" height="507" loading="lazy" src="assets/img/doc/pr-image171.webp" width="1400"/><figcaption>Рис. 2. Від блокінгу до полірування: як змінюються криві анімації</figcaption></figure><p>Переконливий рух будується на <strong>принципах анімації</strong>: <strong>Anticipation</strong> (Підготовка дії) — перед стрибком персонаж присідає; <strong>Squash and Stretch</strong> (Стискання і розтягнення) — при приземленні тіло «осідає»; <strong>Follow Through</strong> (Інерція) — після руху голова й руки ще трохи рухаються; <strong>Slow In / Slow Out</strong> (Сповільнення) — плавний початок і кінець руху; <strong>Arcs</strong> (Дуги) — кінцівки рухаються по дугах. Траєкторії перевіряють командою <strong>Pose → Motion Paths → Calculate</strong> (Поза → Траєкторії руху → Обчислити).</p><p><strong>Рендеринг анімації.</strong> Якість кадру визначають освітлення (трьохточкова схема: ключове, заповнювальне й контурне світло), камера (фокусна відстань, <strong>Depth of Field</strong> (Глибина різкості)) та налаштування рушія: <strong>Cycles</strong> — фізично точне світло, <strong>EEVEE</strong> — швидкий рендер. <strong>Motion Blur</strong> (Розмиття в русі) робить швидкі рухи природними, як на кінокамері. Анімацію рендерять командою <strong>Render Animation</strong> (Рендер анімації, <strong>Ctrl + F12</strong>) у відео або послідовність зображень.</p><p><em>Таблиця 1. Основні команди анімації персонажа</em></p><div class="table-wrap"><table>
+
+<thead>
+<tr>
+<th><strong>Команда</strong></th>
+<th><strong>Дія</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Shift + A → Armature</strong></td>
+<td>додати скелет з однієї кістки (Арматура)</td>
+</tr>
+<tr>
+<td><strong>E (Edit Mode)</strong></td>
+<td>Extrude (Видавлювання): нова кістка з кінця поточної</td>
+</tr>
+<tr>
+<td><strong>F2</strong></td>
+<td>Rename (Перейменувати) кістку: назви з .L / .R</td>
+</tr>
+<tr>
+<td><strong>Armature → Symmetrize</strong></td>
+<td>Симетризувати: створити праві кістки з лівих</td>
+</tr>
+<tr>
+<td><strong>Ctrl + P → Bone</strong></td>
+<td>прив’язати деталь до активної кістки (Кістка)</td>
+</tr>
+<tr>
+<td><strong>Ctrl + P → With Automatic Weights</strong></td>
+<td>прив’язати суцільну модель (З автоматичними вагами)</td>
+</tr>
+<tr>
+<td><strong>Ctrl + Tab</strong></td>
+<td>Pose Mode (Режим пози)</td>
+</tr>
+<tr>
+<td><strong>R / G; Alt + R / Alt + G</strong></td>
+<td>обертати / переміщати кістку; скинути позу</td>
+</tr>
+<tr>
+<td><strong>I; K → Whole Character</strong></td>
+<td>ключ на виділені кістки; ключ на весь персонаж</td>
+</tr>
+<tr>
+<td><strong>Ctrl + C / Ctrl + Shift + V</strong></td>
+<td>копіювати позу / вставити дзеркально</td>
+</tr>
+<tr>
+<td><strong>M (Timeline)</strong></td>
+<td>Add Marker (Додати маркер) — підпис фази руху</td>
+</tr>
+<tr>
+<td><strong>T (Dope Sheet)</strong></td>
+<td>Interpolation Mode (Режим інтерполяції): Constant / Bezier</td>
+</tr>
+<tr>
+<td><strong>Ctrl + Alt + Numpad 0</strong></td>
+<td>камера за поточним видом</td>
+</tr>
+<tr>
+<td><strong>Ctrl + F12</strong></td>
+<td>Render Animation (Рендер анімації)</td>
+</tr>
+</tbody>
+</table></div><p><strong>Корисні ресурси:</strong> посібник Blender, розділ «Арматура» — https://docs.blender.org/manual/uk/latest/animation/armatures/index.html; режим пози — https://docs.blender.org/manual/uk/latest/animation/armatures/posing/index.html; рендер анімації — https://docs.blender.org/manual/uk/latest/render/output/index.html.</p></section><section class="topic" id="work"><div class="topic-head"><span class="topic-num">02</span><h2>Хід виконання роботи</h2></div><div class="note"><p><em><strong>Примітка:</strong> у кроках команди подано так, як вони звучать в англомовному інтерфейсі Blender, а в дужках — їх український переклад. Розміри задано в метрах (m). Робота виконується на прикладі робота з простих фігур; можна використати і власного персонажа з попередніх робіт.</em></p></div><div class="level level-1" id="lvl1"><span class="lv"><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></span><h3>Початковий рівень складності</h3></div><h4 class="step-h">Завдання 1. Робот і скелет</h4><h4 class="step-h">1. Модель робота</h4><ol>
+<li>Створіть новий файл: <strong>File → New → General</strong> (Файл → Новий → Загальний). Видаліть куб (<strong>X → Delete</strong> (Видалити)).</li>
+</ol><ol>
+<li>Змоделюйте робота з примітивів (рис. 1): <strong>тулуб</strong> — куб 0.56 × 0.34 × 0.52 m на висоті 1.25 m; <strong>таз</strong> — 0.42 × 0.26 × 0.18 m на висоті 0.9 m; <strong>голова</strong> — 0.44 × 0.38 × 0.34 m на висоті 1.76 m з темним «склом» і двома очима-сферами. Заокругліть кути модифікатором <strong>Bevel</strong> (Фаска).</li>
+<li>Руки й ноги складіть із циліндрів і сфер-суглобів: плече (1.45 m) → лікоть (1.16 m) → кисть (0.87 m) на відстані X = ±0.36 m; стегно (0.85 m) → коліно (0.48 m) → стопа (0.05 m) на відстані X = ±0.14 m. Кожна частина — <strong>окремий об’єкт</strong>.</li>
+<li>Створіть матеріали: «Білий пластик» (Hex E1E1E6, <strong>Roughness</strong> (Шорсткість) = 0.3), «Помаранчевий» (Hex F2731A) для суглобів і стоп, «Очі» з <strong>Emission</strong> (Випромінювання) блакитного кольору, <strong>Strength</strong> (Сила) = 12.</li>
+</ol><h4 class="step-h">2. Скелет</h4><ol start="4">
+<li>Поставте 3D-курсор у центр світу (<strong>Shift + S → Cursor to World Origin</strong>). Додайте <strong>Shift + A → Armature</strong> (Арматура). На вкладці <strong>Object Data Properties</strong> (Властивості даних об’єкта) → <strong>Viewport Display</strong> (Відображення у вікні) увімкніть <strong>In Front</strong> (Попереду) — кістки буде видно крізь модель.</li>
+<li>Перейдіть у режим редагування (<strong>Tab</strong>). Першу кістку зробіть кореневою: поставте її горизонтально на підлозі й назвіть «root» (<strong>F2</strong>). Від таза до шиї побудуйте кістки «hips» і «spine», від шиї до маківки — «head», видавлюючи кожну наступну з кінця попередньої (<strong>E</strong>, <strong>Z</strong>).</li>
+<li>Побудуйте ліву руку і ногу: кістки «upperarm.L», «forearm.L» (від плеча до кисті) і «thigh.L», «shin.L» (від стегна до стопи). Кожну кістку видавлюйте <strong>E</strong> з кінця попередньої; першу кістку руки прив’яжіть до «spine», а ноги — до «hips» (<strong>Bone Properties → Relations → Parent</strong> (Властивості кістки → Зв’язки → Батько)).</li>
+<li>Створіть праву половину автоматично: виділіть усі кістки (<strong>A</strong>) і виконайте <strong>Armature → Symmetrize</strong> (Арматура → Симетризувати). Завдяки суфіксам .L Blender створить «upperarm.R», «thigh.R» тощо.</li>
+</ol><div class="note"><p><em><strong>Примітка:</strong> кістка має «голову» (head, товстий кінець) і «хвіст» (tail). Обертання відбувається навколо голови, тому вона має збігатися із суглобом: плечем, ліктем, коліном.</em></p></div><h4 class="step-h">3. Прив’язування деталей до кісток</h4><ol start="8">
+<li>Виділіть деталі верхньої частини лівої руки (плече і циліндр плеча), потім із <strong>Shift</strong> — арматуру. Перейдіть у <strong>Pose Mode</strong> (Режим пози, <strong>Ctrl + Tab</strong>), клацніть кістку «upperarm.L» і натисніть <strong>Ctrl + P → Bone</strong> (Кістка).</li>
+<li>Так само прив’яжіть усі деталі: передпліччя й кисть — до «forearm», стегно — до «thigh», гомілку й стопу — до «shin», тулуб — до «spine», таз — до «hips», голову з очима й антеною — до «head».</li>
+<li>Перевірте скелет: у <strong>Pose Mode</strong> обертайте кістки (<strong>R</strong>) — деталі мають рухатися разом із ними і не «відриватися». Скиньте позу: <strong>A</strong>, потім <strong>Alt + R</strong> і <strong>Alt + G</strong>.</li>
+<li>Збережіть файл: <strong>File → Save As</strong> (Файл → Зберегти як), назва — Робот_Прізвище.blend.</li>
+</ol><div class="level level-2" id="lvl2"><span class="lv"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span><h3>Середній рівень складності</h3></div><h4 class="step-h">Завдання 2. Анімація «Стрибок і привітання»</h4><figure class="shot"><img alt="" height="560" loading="lazy" src="assets/img/doc/pr-image172.webp" width="900"/><figcaption>Рис. 3. Зразок готової роботи: кадр 18 — найвища точка стрибка (Cycles, глибина різкості, розмиття в русі)</figcaption></figure><h4 class="step-h">4. Підготовка до анімації</h4><ol start="12">
+<li>Змініть робочий простір на <strong>Animation</strong> (Анімація). На <strong>Timeline</strong> (Шкала часу) задайте <strong>Start</strong> = 1, <strong>End</strong> = 76; в <strong>Output Properties</strong> (Властивості виводу) <strong>Frame Rate</strong> (Частота кадрів) = 24 fps — ролик триватиме ≈ 3 с.</li>
+<li>Розставте маркери фаз руху: на кадрах 10, 18, 26, 42 і 76 натисніть <strong>M</strong> (Маркер) на Timeline і перейменуйте їх (<strong>F2</strong>): «антиципація», «стрибок», «приземлення», «помах», «спокій».</li>
+</ol><h4 class="step-h">5. Блокінг ключових поз</h4><ol start="14">
+<li>Кадр <strong>1</strong> — поза спокою. Виділіть арматуру, <strong>Pose Mode</strong>, виділіть усі кістки (<strong>A</strong>) і вставте ключ: <strong>K → Whole Character</strong> (Увесь персонаж).</li>
+<li>Кадр <strong>10</strong> — <strong>антиципація</strong> (рис. 4, б): опустіть «root» на 0.12 m (<strong>G Z</strong>), нахиліть «spine» вперед приблизно на 20° (<strong>R X</strong>), зігніть стегна вперед (≈ 45°) і гомілки назад (≈ 70°), руки відведіть назад. Вставте ключ на весь персонаж.</li>
+<li>Кадр <strong>18</strong> — <strong>стрибок</strong> (рис. 4, в): «root» підніміть на 0.45 m, ноги майже випряміть, руки підніміть угору. Для другої руки скористайтеся дзеркальною позою: виділіть кістки лівої руки, <strong>Ctrl + C</strong>, потім <strong>Ctrl + Shift + V</strong> — <strong>Paste Pose Flipped</strong> (Вставити віддзеркалену позу). Вставте ключ.</li>
+<li>Кадр <strong>26</strong> — <strong>приземлення</strong> (рис. 4, г): глибше присідання, ніж в антиципації, руки розведені для рівноваги. Кадр <strong>34</strong> — знову поза спокою: скопіюйте ключ кадру 1 у <strong>Dope Sheet</strong> (<strong>Shift + D</strong>).</li>
+<li>Кадри <strong>42–66</strong> — <strong>помах рукою</strong> (рис. 4, д): кадр 42 — права рука вгору, передпліччя відхилене вправо; кадр 48 — передпліччя вліво; повторіть почергово на кадрах 54, 60, 66. Голову злегка нахиліть у бік руки. Кадр <strong>76</strong> — поза спокою.</li>
+<li>Переведіть усі ключі в <strong>Constant</strong> (Постійна): у <strong>Dope Sheet</strong> → <strong>Action Editor</strong> (Редактор дій) виділіть усе (<strong>A</strong>) і натисніть <strong>T → Constant</strong>. Відтворіть анімацію (<strong>Пробіл</strong>) і оцініть таймінг: пози змінюються стрибком, але має бути зрозуміло, що відбувається. Назвіть дію «Robot_Hello» у полі Action (рис. 5).</li>
+</ol><figure class="shot"><img alt="" height="405" loading="lazy" src="assets/img/doc/pr-image173.webp" width="1362"/><figcaption>Рис. 4. Ключові пози робота</figcaption></figure><figure class="shot"><img alt="" height="451" loading="lazy" src="assets/img/doc/pr-image174.webp" width="1317"/><figcaption>Рис. 5. Action Editor: ключі кісток і маркери фаз руху</figcaption></figure><h4 class="step-h">6. Збереження проміжного результату</h4><ol start="20">
+<li>Збережіть файл (<strong>Ctrl + S</strong>).</li>
+</ol><div class="level level-3" id="lvl3"><span class="lv"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span><h3>Достатній рівень складності</h3></div><h4 class="step-h">7. Сплайнінг і полірування</h4><ol start="21">
+<li>Виділіть усі ключі в <strong>Dope Sheet</strong> і змініть інтерполяцію: <strong>T → Bezier</strong> (Безьє). Рух стане плавним, але може «плисти».</li>
+<li>Відкрийте <strong>Graph Editor</strong> (Редактор графіків), оберіть канал <strong>Z Location</strong> кістки «root». Ключі приземлення (кадр 26) зробіть різкішими: <strong>V → Vector</strong> (Вектор) — робот «падає» швидко і різко зупиняється; верхня точка стрибка (кадр 18) — <strong>Auto Clamped</strong> (Автоматичні обмежені), щоб персонаж ніби «завис».</li>
+<li>Додайте <strong>інерцію</strong> (Follow Through): на кадрі 29 голова ще трохи нахилена вперед після приземлення, а на кадрі 34 повертається. Для цього вставте додатковий ключ лише на кістку «head» (<strong>I</strong>).</li>
+<li>Перевірте дуги руху кисті: виділіть кістку «forearm.R» і виконайте <strong>Pose → Motion Paths → Calculate</strong> (Поза → Траєкторії руху → Обчислити). Траєкторія має бути плавною дугою без різких зламів.</li>
+</ol><h4 class="step-h">8. Сцена, світло і камера</h4><ol start="25">
+<li>Створіть циклораму: площина, видавлене вгору заднє ребро й <strong>Bevel</strong> (Фаска) на згині. Додайте 2–3 ящики-кубики для масштабу й глибини кадру.</li>
+<li>Налаштуйте трьохточкове освітлення площинними джерелами <strong>Area</strong> (Площинне): ключове ліворуч спереду (≈ 650 W, <strong>Size</strong> = 2.5 m), заповнювальне праворуч (≈ 180 W), контурне позаду (≈ 600 W) — воно відокремить робота від фону (рис. 6).</li>
+</ol><figure class="shot"><img alt="" height="364" loading="lazy" src="assets/img/doc/pr-image175.webp" width="1348"/><figcaption>Рис. 6. Трьохточкове освітлення: ключове, + заповнювальне, + контурне світло</figcaption></figure><ol start="27">
+<li>Додайте камеру (<strong>Ctrl + Alt + Numpad 0</strong>), <strong>Focal Length</strong> (Фокусна відстань) = 45–50 mm. Увімкніть <strong>Depth of Field</strong> (Глибина різкості): <strong>Focus on Object</strong> (Фокус на об’єкті) — голова робота, <strong>F-Stop</strong> = 2.</li>
+</ol><h4 class="step-h">9. Рендеринг анімації</h4><ol start="28">
+<li>У <strong>Render Properties</strong> (Властивості рендера) оберіть <strong>Cycles</strong> (або <strong>EEVEE</strong> для швидшого результату), <strong>Max Samples</strong> (Макс. семплів) = 32–64, увімкніть <strong>Denoise</strong> (Шумоподавлення) і <strong>Motion Blur</strong> (Розмиття в русі), <strong>Shutter</strong> (Затвор) = 0.5.</li>
+<li>Очі робота засвітіть ефектом: у робочому просторі <strong>Compositing</strong> (Композитинг) натисніть <strong>New</strong> (Створити) і додайте між <strong>Render Layers</strong> (Шари рендера) і <strong>Group Output</strong> (Вихід групи) вузол <strong>Glare</strong> (Відблиск) з типом <strong>Bloom</strong> (Ореол).</li>
+<li>В <strong>Output Properties</strong> задайте <strong>Resolution</strong> (Роздільність) 1280 × 720 px, теку виводу і <strong>Media Type</strong> (Тип медіа) — <strong>Video</strong> (Відео), формат <strong>MPEG-4</strong>, кодек <strong>H.264</strong>. Виконайте <strong>Render → Render Animation</strong> (<strong>Ctrl + F12</strong>).</li>
+</ol><h4 class="step-h">10. Збереження роботи</h4><ol start="31">
+<li>Збережіть сцену (<strong>Ctrl + S</strong>). Здайте роботу у форматах .mp4 і .blend.</li>
+</ol><div class="note"><p><em><strong>Примітка:</strong> перед повним рендером зробіть тест: зменште <strong>Resolution %</strong> (Відсоток роздільності) до 50 % і <strong>Frame Step</strong> (Крок кадрів) до 2 — так ви за кілька хвилин побачите, чи все гаразд зі світлом і камерою.</em></p></div><div class="level level-4" id="lvl4"><span class="lv"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span><h3>Високий рівень складності</h3></div><p><strong>Завдання 3:</strong> <strong>Створіть 5–8-секундну анімацію персонажа з емоцією</strong> — радість від перемоги, переляк, втома, нетерпіння, танець — з власним або доопрацьованим персонажем. Робота має відповідати вимогам:</p><ol start="32">
+<li>Персонаж має скелет щонайменше з 10 кісток, створений із <strong>Symmetrize</strong> (Симетризувати); модель прив’язана <strong>Ctrl + P → Bone</strong> або <strong>With Automatic Weights</strong>.</li>
+<li>Анімацію створено методом <strong>блокінг → сплайнінг</strong>: є щонайменше 5 ключових поз і маркери фаз руху.</li>
+<li>Застосовано щонайменше <strong>три принципи анімації</strong> (Anticipation, Squash and Stretch, Follow Through, Arcs, Slow In / Slow Out).</li>
+<li>Емоцію передано позою, ритмом і рухом голови, а не лише жестом однієї руки.</li>
+<li>Налаштовано трьохточкове світло, камеру з <strong>Depth of Field</strong> і <strong>Motion Blur</strong>; рендер у MPEG-4 (24 fps).</li>
+<li>Збережено .mp4 і .blend; додано 2–3 речення про задум і використані принципи.</li>
+</ol><div class="note"><p><em><strong>Примітка:</strong> готову анімацію рухів можна взяти із сервісу <strong>Mixamo</strong> (автоматичний риг і бібліотека рухів, імпорт <strong>File → Import → FBX</strong>), але її обов’язково треба доопрацювати вручну: додати власну антиципацію, інерцію та міміку.</em></p></div><p><strong>Приклад:</strong></p><figure class="shot"><img alt="" height="600" loading="lazy" src="assets/img/doc/pr-image176.webp" width="520"/><figcaption>Рис. 7. Приклад виконання: «нічна» версія робота — радісний стрибок у неоновому контурному світлі</figcaption></figure></section><section class="topic" id="submit"><div class="topic-head"><span class="topic-num">✓</span><h2>Контрольні запитання</h2></div>
+<ol class="questions"><li>Що таке арматура (Armature) і кістки? Навіщо потрібна ієрархія кісток?</li><li>Чим жорстке прив’язування (Ctrl + P → Bone) відрізняється від прив’язування With Automatic Weights?</li><li>Для чого кісткам дають назви з суфіксами .L і .R? Як працює Symmetrize (Симетризувати)?</li><li>Навіщо скелету коренева кістка root?</li><li>Як поставити позу і вставити ключ на весь персонаж? Як скинути позу?</li><li>Як віддзеркалити позу однієї руки на іншу?</li><li>Що таке блокінг і сплайнінг? Навіщо на етапі блокінгу використовують інтерполяцію Constant?</li><li>Які принципи анімації використано в стрибку робота? Поясніть роль антиципації.</li><li>Для чого потрібні маркери на Timeline і траєкторії руху (Motion Paths)?</li><li>Яку роль у кадрі відіграє контурне світло? Навіщо Depth of Field і Motion Blur?</li><li>Як додати світіння очам робота в Compositor?</li><li>Як виконати рендер анімації у відеофайл і як швидко перевірити сцену перед повним рендером?</li><li></li></ol>
+</section></main><nav class="lecture-nav" aria-label="Навігація між сторінками"><a class="prev" href="practical-10.html"><small>← Практична 10</small><b>Створення 2D-анімації за допомогою ключових кадрів</b></a><a class="next" href="self-study.html"><small>Далі →</small><b>Самостійна робота</b></a></nav>
+<footer>
+  <span class="addr">© 2026 <b>Київський професійно-педагогічний фаховий коледж імені Антона Макаренка</b> · 01135 м. Київ, вул. В. Чорновола, 24</span>
+  <button class="reset-btn" id="resetBtn" type="button">↺ скинути прогрес</button>
+</footer>
+</div>
+</div>
+<button class="to-top" type="button" aria-label="Нагору">↑</button>
+<script src="assets/js/course.js"></script>
+<script src="assets/js/lecture.js"></script>
+</body>
+</html>

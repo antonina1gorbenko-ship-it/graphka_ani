@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Головна · Комп’ютерна графіка та анімація</title>
+<meta name="description" content="Електронний посібник з дисципліни «Комп’ютерна графіка та анімація» для здобувачів освіти КППФК імені Антона Макаренка.">
+<meta name="theme-color" content="#4A1FA8">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>try{var t=localStorage.getItem('kga-theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+</head>
+<body data-page="index">
+<a class="skip" href="#content">Перейти до змісту</a>
+
+<div class="course-bar">
+  <div class="course-bar-inner">
+    <button class="bar-btn menu-btn" id="menuToggle" type="button" aria-controls="sidebar" aria-expanded="false">☰ <span class="lbl">Меню</span></button>
+    <a class="course-home" href="index.html" title="На головну сторінку">
+      <span class="logo">КГА</span><span class="t">Комп’ютерна графіка та анімація<small>Електронний посібник</small></span>
+    </a>
+    <div class="course-actions">
+      <button class="bar-btn" id="themeToggle" type="button" aria-label="Змінити тему оформлення">◐ <span class="lbl">Тема</span></button>
+    </div>
+  </div>
+</div>
+
+<div class="layout">
+<aside class="sidebar" id="sidebar" aria-label="Розділи посібника">
+<div class="side-title">Розділи посібника</div><ul class="side-nav">
+<li><a href="index.html" class="active"><span class="ic">⌂</span>Головна</a></li>
+<li><a href="annotation.html"><span class="ic">✦</span>Анотація</a></li>
+<li><a href="program.html"><span class="ic">☷</span>Навчальна програма</a></li>
+<li><a href="criteria.html"><span class="ic">★</span>Критерії оцінювання</a></li>
+<li><details><summary><a href="theory.html"><span class="ic">▤</span>Теоретичний матеріал</a></summary><ul class="sub"><li><a href="lecture-01.html" class="" data-page="lecture-01"><span class="n">01</span>Поняття про комп’ютерну графіку та її види<span class="done">✓</span></a></li><li><a href="lecture-02.html" class="" data-page="lecture-02"><span class="n">02</span>Програмне забезпечення для створення та обробки зображень растрової графіки<span class="done">✓</span></a></li><li><a href="lecture-03.html" class="" data-page="lecture-03"><span class="n">03</span>Інструменти пошарової обробки та корекції зображень у растровій графіці<span class="done">✓</span></a></li><li><a href="lecture-04.html" class="" data-page="lecture-04"><span class="n">04</span>Програмне забезпечення для створення та обробки зображень векторної графіки<span class="done">✓</span></a></li><li><a href="lecture-05.html" class="" data-page="lecture-05"><span class="n">05</span>Композиція, шари та спецефекти у векторній графіці<span class="done">✓</span></a></li><li><a href="lecture-06.html" class="" data-page="lecture-06"><span class="n">06</span>Типографіка в графічному дизайні<span class="done">✓</span></a></li><li><a href="lecture-07.html" class="" data-page="lecture-07"><span class="n">07</span>Поняття тривимірної графіки та інтерфейс редактора Blender<span class="done">✓</span></a></li><li><a href="lecture-08.html" class="" data-page="lecture-08"><span class="n">08</span>Побудова та трансформація тривимірних об’єктів<span class="done">✓</span></a></li><li><a href="lecture-09.html" class="" data-page="lecture-09"><span class="n">09</span>Моделювання та текстурування<span class="done">✓</span></a></li><li><a href="lecture-10.html" class="" data-page="lecture-10"><span class="n">10</span>Основи двовимірної (2D) анімації<span class="done">✓</span></a></li><li><a href="lecture-11.html" class="" data-page="lecture-11"><span class="n">11</span>Основи тривимірної (3D) анімації<span class="done">✓</span></a></li><li><a href="lecture-12.html" class="" data-page="lecture-12"><span class="n">12</span>Анімація персонажів, ефекти та рендеринг тривимірної сцени<span class="done">✓</span></a></li></ul></details></li>
+<li><details><summary><a href="practical.html"><span class="ic">⚒</span>Практичні роботи</a></summary><ul class="sub"><li><a href="practical-01.html" class="" data-page="practical-01"><span class="n">ПР1</span>Визначення колірних моделей та форматів графічних файлів<span class="done">✓</span></a></li><li><a href="practical-02.html" class="" data-page="practical-02"><span class="n">ПР2</span>Створення та редагування растрового зображення в GIMP/Photopea<span class="done">✓</span></a></li><li><a href="practical-03.html" class="" data-page="practical-03"><span class="n">ПР3</span>Пошарова обробка та корекція растрового зображення<span class="done">✓</span></a></li><li><a href="practical-04.html" class="" data-page="practical-04"><span class="n">ПР4</span>Створення векторної ілюстрації в Inkscape<span class="done">✓</span></a></li><li><a href="practical-05.html" class="" data-page="practical-05"><span class="n">ПР5</span>Робота з текстом в редакторі Inkscape<span class="done">✓</span></a></li><li><a href="practical-06.html" class="" data-page="practical-06"><span class="n">ПР6</span>Створення текстової композиції з використанням правил типографіки<span class="done">✓</span></a></li><li><a href="practical-07.html" class="" data-page="practical-07"><span class="n">ПР7</span>Знайомство з інтерфейсом Blender. Створення геометричних примітивів<span class="done">✓</span></a></li><li><a href="practical-08.html" class="" data-page="practical-08"><span class="n">ПР8</span>Побудова та трансформація тривимірних об’єктів<span class="done">✓</span></a></li><li><a href="practical-09.html" class="" data-page="practical-09"><span class="n">ПР9</span>Моделювання та текстурування 3D-об’єкта<span class="done">✓</span></a></li><li><a href="practical-10.html" class="" data-page="practical-10"><span class="n">ПР10</span>Створення 2D-анімації за допомогою ключових кадрів<span class="done">✓</span></a></li><li><a href="practical-11.html" class="" data-page="practical-11"><span class="n">ПР11</span>Анімація персонажів та рендеринг тривимірної сцени<span class="done">✓</span></a></li></ul></details></li>
+<li><a href="self-study.html"><span class="ic">✎</span>Самостійна робота</a></li>
+<li><a href="control-work.html"><span class="ic">◎</span>Контрольна робота</a></li>
+<li><a href="glossary.html"><span class="ic">Аа</span>Глосарій</a></li>
+<li><a href="sources.html"><span class="ic">❏</span>Використані джерела</a></li>
+<li><a href="author.html"><span class="ic">☺</span>Укладач</a></li>
+</ul><div class="side-foot">Спеціальність 015 Професійна освіта (015.39 Цифрові технології) / А5.39<br>Фаховий молодший бакалавр</div></aside>
+<div class="scrim"></div>
+<div class="content" id="content">
+<header class="hero home-hero">
+  <img class="hero-net" src="assets/img/hero-net.svg" alt="" aria-hidden="true">
+  <div class="pix" aria-hidden="true"><i class="f"></i><i class=""></i><i class="p"></i><i class=""></i><i class="f"></i><i class="f"></i><i class=""></i><i class="y"></i><i class=""></i><i class="f"></i><i class=""></i><i class="f"></i><i class="p"></i><i class=""></i><i class="f"></i><i class="f"></i></div>
+  <div class="hero-inner">
+    <span class="eyebrow">Електронний посібник · ІІ курс, ІІІ семестр</span>
+    <h1>Комп’ютерна графіка <span class="hl">та анімація</span></h1>
+    <p class="theme">Київський професійно-педагогічний фаховий коледж імені Антона Макаренка · циклова комісія інформаційних технологій, математики та документознавства</p>
+    <div class="meta-row"><a class="meta-chip" href="lecture-01.html">▶ Почати з лекції 1</a><a class="meta-chip" href="author.html">Укладач: <b>Антоніна Горбенко</b></a></div>
+  </div>
+</header>
+
+<main>
+<p class="lead">Електронний посібник для здобувачів освіти спеціальності 015 Професійна освіта (015.39 Цифрові технології) / А5 Професійна освіта (А5.39 Цифрові технології). Тут зібрано все для вивчення дисципліни: лекції, практичні роботи, самостійна та контрольна роботи, критерії оцінювання.</p>
+<div class="stats">
+  <div class="stat"><b>90</b><span>годин / 3 кредити ЄКТС</span></div>
+  <div class="stat"><b>12</b><span>лекцій · 24 год</span></div>
+  <div class="stat"><b>11</b><span>практичних робіт · 21 год</span></div>
+  <div class="stat"><b>45</b><span>год самостійної роботи</span></div>
+</div>
+<h2 class="section-h">Розділи посібника</h2>
+<div class="tiles"><a class="tile" href="annotation.html"><span class="ti c1">✦</span><b>Анотація</b><span>Мета, завдання й результати навчання</span></a><a class="tile" href="program.html"><span class="ti c3">☷</span><b>Навчальна програма</b><span>Теми, години, компетентності</span></a><a class="tile" href="criteria.html"><span class="ti c4">★</span><b>Критерії оцінювання</b><span>Бали, шкала ECTS, політика курсу</span></a><a class="tile" href="theory.html"><span class="ti c2">▤</span><b>Теоретичний матеріал</b><span>12 лекцій з тестами та завданнями</span></a><a class="tile" href="practical.html"><span class="ti c5">⚒</span><b>Практичні роботи</b><span>11 робіт, 4 рівні складності</span></a><a class="tile" href="self-study.html"><span class="ti c6">✎</span><b>Самостійна робота</b><span>Завдання за темами й реферати</span></a><a class="tile" href="control-work.html"><span class="ti c8">◎</span><b>Контрольна робота</b><span>30 варіантів для заочної форми</span></a><a class="tile" href="glossary.html"><span class="ti c7">Аа</span><b>Глосарій</b><span>Ключові поняття курсу від А до Я</span></a></div>
+<div class="callout"><span class="ci">?</span><div><p><b>Як працювати з посібником.</b> Прочитайте лекцію, пройдіть тести в блоці «Перевірте себе», виконайте відповідну практичну роботу, а потім — завдання самостійної роботи. Прогрес зберігається в браузері, а пройдені сторінки позначаються ✓ у меню.</p></div></div>
+<h2 class="section-h" style="margin-top:34px">Зміст курсу</h2>
+<h3 class="module-h"><span class="tag">МОДУЛЬ 1</span>Растрова та векторна графіка</h3><div class="catalog"><a href="lecture-01.html" data-page="lecture-01"><span class="num">01</span><span class="tt"><b>Поняття про комп’ютерну графіку та її види</b><span>Основні поняття комп’ютерної графіки, види зображень, природа світла й кольору, колірні моделі.</span></span><span class="go">→</span></a><a href="lecture-02.html" data-page="lecture-02"><span class="num">02</span><span class="tt"><b>Програмне забезпечення для створення та обробки зображень растрової графіки</b><span>Характеристики растрових зображень, редактори GIMP і Photopea, шари, ретуш і тонова корекція.</span></span><span class="go">→</span></a><a href="lecture-03.html" data-page="lecture-03"><span class="num">03</span><span class="tt"><b>Інструменти пошарової обробки та корекції зображень у растровій графіці</b><span>Шари та керування ними, виділення, художні й коригувальні фільтри, робота з текстом.</span></span><span class="go">→</span></a><a href="lecture-04.html" data-page="lecture-04"><span class="num">04</span><span class="tt"><b>Програмне забезпечення для створення та обробки зображень векторної графіки</b><span>Редактори Inkscape і Vectorpea, криві Безьє, інструменти малювання, трансформації, заливка та обведення.</span></span><span class="go">→</span></a><a href="lecture-05.html" data-page="lecture-05"><span class="num">05</span><span class="tt"><b>Композиція, шари та спецефекти у векторній графіці</b><span>Принципи композиції, групи й шари Inkscape, маски, булеві операції та ефекти.</span></span><span class="go">→</span></a><a href="lecture-06.html" data-page="lecture-06"><span class="num">06</span><span class="tt"><b>Типографіка в графічному дизайні</b><span>Історія типографіки, шрифт і гарнітура, будова символів, класифікація шрифтів.</span></span><span class="go">→</span></a></div><h3 class="module-h"><span class="tag">МОДУЛЬ 2</span>Тривимірна графіка та анімація</h3><div class="catalog"><a href="lecture-07.html" data-page="lecture-07"><span class="num">07</span><span class="tt"><b>Поняття тривимірної графіки та інтерфейс редактора Blender</b><span>Історія та сфери 3D-графіки, підходи до моделювання, тривимірний друк, інтерфейс Blender.</span></span><span class="go">→</span></a><a href="lecture-08.html" data-page="lecture-08"><span class="num">08</span><span class="tt"><b>Побудова та трансформація тривимірних об’єктів</b><span>Об’єкти сцени, системи координат, трансформації, Edit Mode, модифікатори, якість сітки.</span></span><span class="go">→</span></a><a href="lecture-09.html" data-page="lecture-09"><span class="num">09</span><span class="tt"><b>Моделювання та текстурування</b><span>Етапи створення моделі, методи моделювання, матеріали й шейдери, текстури та UV-розгортка.</span></span><span class="go">→</span></a><a href="lecture-10.html" data-page="lecture-10"><span class="num">10</span><span class="tt"><b>Основи двовимірної (2D) анімації</b><span>Види анімації, кадри й таймінг, 12 принципів анімації, Grease Pencil і ключові кадри.</span></span><span class="go">→</span></a><a href="lecture-11.html" data-page="lecture-11"><span class="num">11</span><span class="tt"><b>Основи тривимірної (3D) анімації</b><span>Ключові кадри в Blender, рух по траєкторії, обмеження, деформаційна та скелетна анімація, симуляції.</span></span><span class="go">→</span></a><a href="lecture-12.html" data-page="lecture-12"><span class="num">12</span><span class="tt"><b>Анімація персонажів, ефекти та рендеринг тривимірної сцени</b><span>Анімація персонажа, візуальні ефекти, освітлення, камера, рендеринг і композитинг.</span></span><span class="go">→</span></a></div>
+</main>
+<footer>
+  <span class="addr">© 2026 <b>Київський професійно-педагогічний фаховий коледж імені Антона Макаренка</b> · 01135 м. Київ, вул. В. Чорновола, 24</span>
+  
+</footer>
+</div>
+</div>
+<button class="to-top" type="button" aria-label="Нагору">↑</button>
+<script src="assets/js/course.js"></script>
+</body>
+</html>

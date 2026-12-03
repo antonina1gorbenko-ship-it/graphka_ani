@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Лекція 4. Програмне забезпечення для створення та обробки зображень векторної графіки · Комп’ютерна графіка та анімація</title>
+<meta name="description" content="Електронний посібник «Комп’ютерна графіка та анімація»: Лекція 4. Програмне забезпечення для створення та обробки зображень векторної графіки">
+<meta name="theme-color" content="#4A1FA8">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>try{var t=localStorage.getItem('kga-theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+</head>
+<body data-page="lecture-04">
+<a class="skip" href="#content">Перейти до змісту</a>
+
+<div class="course-bar">
+  <div class="course-bar-inner">
+    <button class="bar-btn menu-btn" id="menuToggle" type="button" aria-controls="sidebar" aria-expanded="false">☰ <span class="lbl">Меню</span></button>
+    <a class="course-home" href="index.html" title="На головну сторінку">
+      <span class="logo">КГА</span><span class="t">Комп’ютерна графіка та анімація<small>Електронний посібник</small></span>
+    </a>
+    <div class="course-actions">
+      <button class="bar-btn" id="themeToggle" type="button" aria-label="Змінити тему оформлення">◐ <span class="lbl">Тема</span></button>
+    </div>
+  </div>
+</div>
+
+<div class="layout">
+<aside class="sidebar" id="sidebar" aria-label="Розділи посібника">
+<div class="side-title">Розділи посібника</div><ul class="side-nav">
+<li><a href="index.html"><span class="ic">⌂</span>Головна</a></li>
+<li><a href="annotation.html"><span class="ic">✦</span>Анотація</a></li>
+<li><a href="program.html"><span class="ic">☷</span>Навчальна програма</a></li>
+<li><a href="criteria.html"><span class="ic">★</span>Критерії оцінювання</a></li>
+<li><details open><summary><a href="theory.html"><span class="ic">▤</span>Теоретичний матеріал</a></summary><ul class="sub"><li><a href="lecture-01.html" class="" data-page="lecture-01"><span class="n">01</span>Поняття про комп’ютерну графіку та її види<span class="done">✓</span></a></li><li><a href="lecture-02.html" class="" data-page="lecture-02"><span class="n">02</span>Програмне забезпечення для створення та обробки зображень растрової графіки<span class="done">✓</span></a></li><li><a href="lecture-03.html" class="" data-page="lecture-03"><span class="n">03</span>Інструменти пошарової обробки та корекції зображень у растровій графіці<span class="done">✓</span></a></li><li><a href="lecture-04.html" class="active" data-page="lecture-04"><span class="n">04</span>Програмне забезпечення для створення та обробки зображень векторної графіки<span class="done">✓</span></a></li><li><a href="lecture-05.html" class="" data-page="lecture-05"><span class="n">05</span>Композиція, шари та спецефекти у векторній графіці<span class="done">✓</span></a></li><li><a href="lecture-06.html" class="" data-page="lecture-06"><span class="n">06</span>Типографіка в графічному дизайні<span class="done">✓</span></a></li><li><a href="lecture-07.html" class="" data-page="lecture-07"><span class="n">07</span>Поняття тривимірної графіки та інтерфейс редактора Blender<span class="done">✓</span></a></li><li><a href="lecture-08.html" class="" data-page="lecture-08"><span class="n">08</span>Побудова та трансформація тривимірних об’єктів<span class="done">✓</span></a></li><li><a href="lecture-09.html" class="" data-page="lecture-09"><span class="n">09</span>Моделювання та текстурування<span class="done">✓</span></a></li><li><a href="lecture-10.html" class="" data-page="lecture-10"><span class="n">10</span>Основи двовимірної (2D) анімації<span class="done">✓</span></a></li><li><a href="lecture-11.html" class="" data-page="lecture-11"><span class="n">11</span>Основи тривимірної (3D) анімації<span class="done">✓</span></a></li><li><a href="lecture-12.html" class="" data-page="lecture-12"><span class="n">12</span>Анімація персонажів, ефекти та рендеринг тривимірної сцени<span class="done">✓</span></a></li></ul></details></li>
+<li><details><summary><a href="practical.html"><span class="ic">⚒</span>Практичні роботи</a></summary><ul class="sub"><li><a href="practical-01.html" class="" data-page="practical-01"><span class="n">ПР1</span>Визначення колірних моделей та форматів графічних файлів<span class="done">✓</span></a></li><li><a href="practical-02.html" class="" data-page="practical-02"><span class="n">ПР2</span>Створення та редагування растрового зображення в GIMP/Photopea<span class="done">✓</span></a></li><li><a href="practical-03.html" class="" data-page="practical-03"><span class="n">ПР3</span>Пошарова обробка та корекція растрового зображення<span class="done">✓</span></a></li><li><a href="practical-04.html" class="" data-page="practical-04"><span class="n">ПР4</span>Створення векторної ілюстрації в Inkscape<span class="done">✓</span></a></li><li><a href="practical-05.html" class="" data-page="practical-05"><span class="n">ПР5</span>Робота з текстом в редакторі Inkscape<span class="done">✓</span></a></li><li><a href="practical-06.html" class="" data-page="practical-06"><span class="n">ПР6</span>Створення текстової композиції з використанням правил типографіки<span class="done">✓</span></a></li><li><a href="practical-07.html" class="" data-page="practical-07"><span class="n">ПР7</span>Знайомство з інтерфейсом Blender. Створення геометричних примітивів<span class="done">✓</span></a></li><li><a href="practical-08.html" class="" data-page="practical-08"><span class="n">ПР8</span>Побудова та трансформація тривимірних об’єктів<span class="done">✓</span></a></li><li><a href="practical-09.html" class="" data-page="practical-09"><span class="n">ПР9</span>Моделювання та текстурування 3D-об’єкта<span class="done">✓</span></a></li><li><a href="practical-10.html" class="" data-page="practical-10"><span class="n">ПР10</span>Створення 2D-анімації за допомогою ключових кадрів<span class="done">✓</span></a></li><li><a href="practical-11.html" class="" data-page="practical-11"><span class="n">ПР11</span>Анімація персонажів та рендеринг тривимірної сцени<span class="done">✓</span></a></li></ul></details></li>
+<li><a href="self-study.html"><span class="ic">✎</span>Самостійна робота</a></li>
+<li><a href="control-work.html"><span class="ic">◎</span>Контрольна робота</a></li>
+<li><a href="glossary.html"><span class="ic">Аа</span>Глосарій</a></li>
+<li><a href="sources.html"><span class="ic">❏</span>Використані джерела</a></li>
+<li><a href="author.html"><span class="ic">☺</span>Укладач</a></li>
+</ul><div class="side-foot">Спеціальність 015 Професійна освіта (015.39 Цифрові технології) / А5.39<br>Фаховий молодший бакалавр</div></aside>
+<div class="scrim"></div>
+<div class="content" id="content">
+<header class="hero">
+  <img class="hero-net" src="assets/img/hero-net.svg" alt="" aria-hidden="true">
+  
+  <div class="hero-inner">
+    <span class="eyebrow">Лекція 4 · Тема 4</span>
+    <h1>Програмне забезпечення для створення та обробки зображень векторної <span class="hl">графіки</span></h1>
+    <p class="theme">Редактори Inkscape і Vectorpea, криві Безьє, інструменти малювання, трансформації, заливка та обведення.</p>
+    <div class="meta-row"><span class="meta-chip">◷ <b>2 год</b> лекція</span><span class="meta-chip">Змістовий модуль <b>1</b></span><a class="meta-chip" href="practical-04.html">⚒ Практична робота <b>№ 4</b></a><a class="meta-chip" href="self-study.html#t4">✎ Самостійна робота</a></div>
+  </div>
+</header>
+<nav class="toc-bar" aria-label="Зміст сторінки">
+  <div class="toc-inner"><a href="#s1" data-toc="s1">1. Векторні графічні…</a><a href="#s2" data-toc="s2">2. Основи побудови векторних…</a><a href="#s3" data-toc="s3">3. Інструменти малювання та…</a><a href="#s4" data-toc="s4">4. Масштабування та…</a><a href="#s5" data-toc="s5">5. Заливка та обведення форм</a><a href="#s6" data-toc="s6">6. Збереження та експорт</a><a href="#check" data-toc="check">Перевірка</a><a href="#summary" data-toc="summary">Підсумок</a><a href="#literature" data-toc="literature">Література</a><span class="toc-progress" id="tocProgress">прогрес: <b>0%</b></span></div>
+  <div class="progress-track"><div class="fill" id="progressFill"></div></div>
+</nav>
+<main><div class="goal"><h2>Мета лекції</h2><p>Опанувати інтерфейс і базові інструменти векторних графічних редакторів Inkscape та Vectorpea для створення векторних ілюстрацій.</p>
+<p style="margin-top:10px;color:var(--muted);font-size:15px">Тривалість лекції — 2 год. Самостійна робота: 4 год. (денна форма) / 5 год. (заочна форма).</p></div><section class="topic" id="s1">
+  <div class="topic-head"><span class="topic-num">01</span><h2>Векторні графічні редактори Inkscape і Vectorpea</h2></div>
+  <p><strong>Inkscape</strong> — безкоштовний векторний графічний редактор з відкритим кодом, який працює у Windows, macOS і Linux. Його рідний формат — <strong>SVG</strong> (Scalable Vector Graphics), відкритий стандарт на основі мови розмітки XML, який розуміють усі сучасні браузери. В Inkscape створюють логотипи, іконки, ілюстрації, схеми, інфографіку, макети для друку та лазерного різання.</p><p><strong>Vectorpea</strong> — онлайн-редактор векторної графіки від автора Photopea, українського розробника Івана Куцкіра. Він працює безпосередньо в браузері, не потребує встановлення та відкриває файли SVG, AI, PDF, EPS. Vectorpea зручно використовувати на заняттях, коли на комп’ютері немає встановленого редактора, а також для швидкого редагування готових векторних файлів.</p><p>Інтерфейс Inkscape складається з таких основних зон:</p><ul>
+<li><strong>рядок меню</strong> — команди для роботи з файлом, об’єктами, контурами, текстом і фільтрами;</li>
+<li><strong>панель команд</strong> — кнопки для створення, відкриття, збереження й експорту;</li>
+<li><strong>панель інструментів</strong> (ліворуч) — інструменти виділення, малювання, фігур, тексту, градієнтів;</li>
+<li><strong>панель параметрів інструмента</strong> — змінюється залежно від активного інструмента;</li>
+<li><strong>полотно</strong> — робоча область зі сторінкою документа;</li>
+<li><strong>палітра кольорів</strong> (знизу) та <strong>рядок стану</strong> з інформацією про виділений об’єкт;</li>
+<li><strong>панелі-діалоги</strong> (праворуч): «Заливка та обведення», «Шари та об’єкти», «Вирівняти й розподілити», «Трансформація».</li>
+</ul><p>Під час створення нового документа (<strong>Файл → Властивості документа</strong>, <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>D</kbd>) задають розмір сторінки (A4, візитка 90×50 мм, банер у пікселях), одиниці вимірювання та орієнтацію. Для екранних матеріалів зручніше працювати в пікселях, для поліграфії — у міліметрах.</p>
+  
+</section><section class="topic" id="s2">
+  <div class="topic-head"><span class="topic-num">02</span><h2>Основи побудови векторних об’єктів. Криві Безьє</h2></div>
+  <p>Векторне зображення складається з об’єктів — контурів, фігур і текстів. Кожен об’єкт описано математично: координатами опорних точок, формою сегментів між ними, кольором заливки та параметрами обведення. Саме тому векторні об’єкти масштабуються без втрати якості — програма щоразу перераховує форму під потрібний розмір.</p><p>Основою довільних контурів є <strong>криві Безьє</strong>. Кожен сегмент такої кривої визначається двома <strong>вузлами</strong> (опорними точками) і <strong>керувальними точками</strong> («вусиками»), які задають напрямок і вигин кривої. Чим довший «вусик», тим сильніше крива відхиляється в його бік.</p><p>У редакторі вузлів (<kbd>N</kbd>) розрізняють такі типи вузлів:</p><ul>
+<li><strong>гострий</strong> (кутовий) — «вусики» рухаються незалежно, утворюючи злам;</li>
+<li><strong>згладжений</strong> — «вусики» лежать на одній прямій, перехід плавний;</li>
+<li><strong>симетричний</strong> — «вусики» однакової довжини й лежать на одній прямій;</li>
+<li><strong>автозгладжений</strong> — програма сама підбирає плавну форму.</li>
+</ul><p>Добре побудований контур містить мінімум вузлів: зайві точки ускладнюють редагування та роблять лінію «нерівною». Вузли додають подвійним клацанням по контуру, видаляють клавішею <kbd>Delete</kbd>, а команда <strong>Контур → Спростити</strong> (<kbd>Ctrl</kbd>+<kbd>L</kbd>) автоматично зменшує їх кількість.</p>
+  
+</section><section class="topic" id="s3">
+  <div class="topic-head"><span class="topic-num">03</span><h2>Інструменти малювання та геометричні примітиви</h2></div>
+  <p>Панель інструментів Inkscape містить кілька груп інструментів, які варто опанувати в першу чергу:</p><div><div class="table-wrap"><table>
+<thead><tr><th>Інструмент</th><th>Клавіша</th><th>Призначення</th></tr></thead>
+<tbody>
+<tr><td>Вибір і трансформація</td><td><kbd>S</kbd></td><td>виділення, переміщення, масштабування та обертання об’єктів</td></tr>
+<tr><td>Редагування вузлів</td><td><kbd>N</kbd></td><td>зміна форми контуру, робота з вузлами й «вусиками»</td></tr>
+<tr><td>Прямокутник</td><td><kbd>R</kbd></td><td>прямокутники й квадрати, зокрема із заокругленими кутами</td></tr>
+<tr><td>Еліпс</td><td><kbd>E</kbd></td><td>кола, еліпси, дуги та сектори</td></tr>
+<tr><td>Зірка / багатокутник</td><td><kbd>*</kbd></td><td>правильні багатокутники та зірки з налаштуванням кількості кутів</td></tr>
+<tr><td>Спіраль</td><td><kbd>I</kbd></td><td>спіралі з довільною кількістю витків</td></tr>
+<tr><td>Перо (криві Безьє)</td><td><kbd>B</kbd></td><td>точне малювання контурів вузол за вузлом</td></tr>
+<tr><td>Олівець</td><td><kbd>P</kbd></td><td>довільне малювання «від руки» зі згладжуванням</td></tr>
+<tr><td>Каліграфічне перо</td><td><kbd>C</kbd></td><td>штрихи змінної товщини, імітація пензля</td></tr>
+<tr><td>Текст</td><td><kbd>T</kbd></td><td>написи та текстові блоки</td></tr>
+</tbody></table></div></div><p><strong>Перо</strong> використовують, коли потрібна точна форма: клацання створює гострий вузол, клацання з протягуванням — згладжений вузол з «вусиками». Контур замикають клацанням по першому вузлу, а завершують незамкнений контур клавішею <kbd>Enter</kbd> або правою кнопкою миші. <strong>Олівець</strong> зручний для ескізів і живих ліній; параметр «Згладжування» на панелі інструмента визначає, наскільки рівною буде лінія.</p><p>Геометричні примітиви (прямокутник, еліпс, зірка, спіраль) мають власні параметри, які можна змінювати й після створення. Щоб редагувати їх як звичайні криві, примітив перетворюють на контур: <strong>Контур → Об’єкт у контур</strong> (<kbd>Shift</kbd>+<kbd>Ctrl</kbd>+<kbd>C</kbd>).</p>
+  <div class="box test" id="test-1">
+  <div class="box-title"><span class="box-tag">ТЕСТ 1</span> Перевірте себе<span class="box-check">✓</span></div>
+  <div class="test-q">На чому ґрунтується побудова довільних контурів у векторних редакторах?</div>
+  <div class="quiz" data-correct="1" data-explain="Форму кривої Безьє задають вузли та «вусики» керувальних точок."><button class="test-opt" type="button">На пікселях</button><button class="test-opt" type="button">На кривих Безьє з вузлами та керувальними точками</button><button class="test-opt" type="button">На фракталах</button><button class="test-opt" type="button">На полігонах</button><div class="test-feedback" aria-live="polite"></div></div>
+</div>
+</section><section class="topic" id="s4">
+  <div class="topic-head"><span class="topic-num">04</span><h2>Масштабування та трансформація об’єктів</h2></div>
+  <p>Інструмент <strong>Вибір</strong> має два режими маркерів: перше клацання по об’єкту показує стрілки масштабування, друге — стрілки обертання й нахилу. Під час масштабування утримують <kbd>Ctrl</kbd>, щоб зберегти пропорції; під час обертання <kbd>Ctrl</kbd> обмежує кут кроком 15°.</p><p>Основні трансформації:</p><ul>
+<li><strong>переміщення</strong> — перетягування або клавіші-стрілки;</li>
+<li><strong>масштабування</strong> — маркери на кутах і сторонах рамки або клавіші <kbd>&lt;</kbd> / <kbd>&gt;</kbd>;</li>
+<li><strong>обертання</strong> — кутові маркери в режимі обертання або клавіші <kbd>[</kbd> / <kbd>]</kbd>;</li>
+<li><strong>нахил</strong> — бічні маркери в режимі обертання;</li>
+<li><strong>дзеркальне відображення</strong> — клавіші <kbd>H</kbd> (по горизонталі) та <kbd>V</kbd> (по вертикалі).</li>
+</ul><p>Для точних значень використовують діалог <strong>Об’єкт → Трансформація</strong> (<kbd>Shift</kbd>+<kbd>Ctrl</kbd>+<kbd>M</kbd>) та поля X, Y, W, H на панелі параметрів. Діалог <strong>Вирівняти й розподілити</strong> (<kbd>Shift</kbd>+<kbd>Ctrl</kbd>+<kbd>A</kbd>) розміщує кілька об’єктів по центру, по краях або з рівними проміжками — без цього не обійтися під час створення логотипів і іконок.</p><p>Головна перевага векторної графіки полягає саме в трансформаціях без втрати якості: той самий логотип можна надрукувати на візитці й на банері розміром кілька метрів.</p>
+  
+</section><section class="topic" id="s5">
+  <div class="topic-head"><span class="topic-num">05</span><h2>Заливка та обведення форм</h2></div>
+  <p>Колір об’єкта задають у діалозі <strong>Заливка та обведення</strong> (<kbd>Shift</kbd>+<kbd>Ctrl</kbd>+<kbd>F</kbd>). Він має три вкладки: <strong>Заливка</strong>, <strong>Колір обведення</strong> і <strong>Стиль обведення</strong>. Для заливки доступні: відсутність заливки, суцільний колір, лінійний і радіальний градієнт, сітчастий градієнт, візерунок.</p><p>Швидкий спосіб: клацання по кольору палітри внизу вікна змінює заливку, <kbd>Shift</kbd>+клацання — колір обведення. Колір можна задавати в моделях RGB, HSL, CMYK або шістнадцятковим кодом (наприклад, <code>#7C3AED</code>), а прозорість — каналом A (альфа).</p><p>У вкладці «Стиль обведення» налаштовують товщину лінії, форму з’єднань і кінців, пунктир та маркери (стрілки). <strong>Градієнт</strong> редагують інструментом <kbd>G</kbd> безпосередньо на полотні: перетягують опорні точки й додають нові колірні зупинки.</p><p>Порядок об’єктів на полотні визначає, які елементи перекривають інші: <kbd>Home</kbd> / <kbd>End</kbd> піднімають об’єкт нагору чи опускають донизу, <kbd>Page Up</kbd> / <kbd>Page Down</kbd> — на один рівень.</p>
+  
+</section><section class="topic" id="s6">
+  <div class="topic-head"><span class="topic-num">06</span><h2>Збереження та експорт</h2></div>
+  <p>Робочий файл зберігають у форматі <strong>Inkscape SVG</strong> — він містить шари, напрямні та службові дані редактора. Для публікації на сайті краще зберегти копію як <strong>Оптимізований SVG</strong> або <strong>Звичайний SVG</strong>.</p><p>Растрову копію створюють у діалозі <strong>Файл → Експортувати</strong> (<kbd>Shift</kbd>+<kbd>Ctrl</kbd>+<kbd>E</kbd>): обирають область (сторінка, рисунок, виділення), розмір у пікселях або роздільну здатність (96 dpi — для екрана, 300 dpi — для друку) і формат PNG, JPG чи WebP. Для друкарні макет зберігають у PDF, попередньо перевівши текст у криві (<strong>Контур → Об’єкт у контур</strong>), щоб шрифти не замінилися на іншому комп’ютері.</p>
+  
+</section><section class="topic" id="check">
+  <div class="topic-head"><span class="topic-num">?</span><h2>Перевірте себе</h2></div>
+  <div class="box test" id="test-2">
+  <div class="box-title"><span class="box-tag">ТЕСТ 2</span> Перевірте себе<span class="box-check">✓</span></div>
+  <div class="test-q">Який рідний формат файлів Inkscape?</div>
+  <div class="quiz" data-correct="2" data-explain="Inkscape зберігає роботи у форматі SVG — відкритому векторному форматі на основі XML."><button class="test-opt" type="button">PSD</button><button class="test-opt" type="button">XCF</button><button class="test-opt" type="button">SVG</button><button class="test-opt" type="button">BLEND</button><div class="test-feedback" aria-live="polite"></div></div>
+</div><div class="box test" id="test-3">
+  <div class="box-title"><span class="box-tag">ТЕСТ 3</span> Перевірте себе<span class="box-check">✓</span></div>
+  <div class="test-q">Що станеться з векторним логотипом, якщо збільшити його в 10 разів?</div>
+  <div class="quiz" data-correct="1" data-explain="Програма перераховує математичний опис форм, тому якість не втрачається."><button class="test-opt" type="button">З’являться «сходинки» пікселів</button><button class="test-opt" type="button">Він залишиться чітким</button><button class="test-opt" type="button">Файл стане в 10 разів більшим</button><button class="test-opt" type="button">Зникнуть кольори</button><div class="test-feedback" aria-live="polite"></div></div>
+</div>
+  <div class="box task" id="task-1">
+  <div class="box-title"><span class="box-tag">ЗАВДАННЯ 1</span> Самостійна робота за темою<span class="box-check">✓</span><span class="box-progress" data-progress></span></div>
+  <ol><li>Встановити Inkscape (або відкрити Vectorpea online) та створити ілюстрацію з геометричних фігур (прямокутник, еліпс, зірка, багатокутник).</li><li>Створити довільний контур за допомогою інструмента «перо», застосувавши редагування опорних точок кривої Безьє.</li><li>Виконати трансформацію (масштабування, поворот, дзеркальне відображення) для трьох різних об’єктів.</li><li>Створити простий логотип (для себе, групи або вигаданої компанії) із застосуванням заливки кольором і градієнта.</li><li>Зберегти готову роботу у форматі SVG та експортувати її в PNG для перегляду.</li></ol>
+  <p class="hint">Позначайте виконані кроки галочкою — прогрес збережеться в браузері. Результати (конспект і файли) здавайте в <b>Google Classroom</b> і будьте готові до усного захисту.</p>
+</div>
+</section><section class="topic" id="summary">
+  <div class="topic-head"><span class="topic-num">✓</span><h2>Ключові поняття та самоперевірка</h2></div>
+  <h3 class="sub-h" style="margin-top:0">Ключові поняття</h3>
+  <dl class="glossary"><div class="term"><dt>Векторне зображення</dt><dd>зображення, описане математичними об’єктами — точками, лініями, кривими та фігурами.</dd></div><div class="term"><dt>Крива Безьє</dt><dd>крива, форму якої задають вузли та керувальні точки («вусики»).</dd></div><div class="term"><dt>Вузол</dt><dd>опорна точка контуру; буває гострим, згладженим або симетричним.</dd></div><div class="term"><dt>Заливка й обведення</dt><dd>колір (градієнт, візерунок) внутрішньої частини фігури та параметри її контуру.</dd></div><div class="term"><dt>SVG</dt><dd>відкритий векторний формат на основі XML, рідний формат Inkscape.</dd></div></dl>
+  <h3 class="sub-h">Питання для самоперевірки</h3>
+  <ol class="questions"><li>Які можливості мають редактори Inkscape і Vectorpea та чим вони відрізняються?</li><li>У чому полягає принцип побудови векторного зображення на основі кривих Безьє?</li><li>Які типи вузлів розрізняють і як змінити тип вузла?</li><li>Які інструменти малювання є в Inkscape і чим відрізняються «перо» та «олівець»?</li><li>Чому векторні об’єкти можна масштабувати без втрати якості?</li><li>Як виконати точну трансформацію та вирівнювання кількох об’єктів?</li><li>Як налаштувати заливку, обведення та градієнт форми?</li><li>У яких форматах зберігають і експортують векторну роботу та навіщо переводити текст у криві?</li></ol>
+</section><section class="lit end" id="literature"><h2>Література <span>до теми</span></h2><ol><li>Романюк О. Н., Романюк О. В., Чехместрук Р. Ю. Комп’ютерна графіка : електронний навч. посіб. Вінниця : ВНТУ, 2023. 147 с. URL: <a href="https://ir.lib.vntu.edu.ua/handle/123456789/37689" target="_blank" rel="noopener">ir.lib.vntu.edu.ua</a> (дата звернення: 26.08.2026).</li><li>Комп’ютерна графіка : навч. посіб. : у 2 кн. Кн. 1 / уклад. О. В. Тотосько, А. Г. Микитишин, П. Д. Стухляк. Тернопіль : ТНТУ ім. І. Пулюя, 2017. 304 с. URL: <a href="https://elartu.tntu.edu.ua/bitstream/lib/22337/1/Komp_graf_knyga_1.pdf" target="_blank" rel="noopener">elartu.tntu.edu.ua</a> (дата звернення: 26.08.2026).</li><li>Inkscape. Офіційна документація. URL: <a href="https://inkscape.org/uk/learn/" target="_blank" rel="noopener">inkscape.org/uk/learn</a> (дата звернення: 26.08.2026).</li></ol></section></main><nav class="lecture-nav" aria-label="Навігація між сторінками"><a class="prev" href="lecture-03.html"><small>← Лекція 3</small><b>Інструменти пошарової обробки та корекції зображень у растровій графіці</b></a><a class="next" href="lecture-05.html"><small>Лекція 5 →</small><b>Композиція, шари та спецефекти у векторній графіці</b></a></nav>
+<footer>
+  <span class="addr">© 2026 <b>Київський професійно-педагогічний фаховий коледж імені Антона Макаренка</b> · 01135 м. Київ, вул. В. Чорновола, 24</span>
+  <button class="reset-btn" id="resetBtn" type="button">↺ скинути прогрес</button>
+</footer>
+</div>
+</div>
+<button class="to-top" type="button" aria-label="Нагору">↑</button>
+<script src="assets/js/course.js"></script>
+<script src="assets/js/lecture.js"></script>
+</body>
+</html>
